@@ -5,12 +5,36 @@
   <link rel="self" type="application/atom+xml" href="https://ransom.privtools.eu/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
   <id>https://ransom.privtools.eu/</id>
-  <updated>2026-11-27T16:10:45Z</updated>
+  <updated>2026-11-28T03:44:02Z</updated>
   <author>
     <name>privtools</name>
     <uri>https://privtools.eu</uri>
   </author>
   <icon>https://ransom.privtools.eu/img/icon-192.png</icon>
+  <entry>
+    <title>Thomas More University of Applied Sciences — Qilin</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/qilin/"/>
+    <id>tag:ransom.privtools.eu,2026-11-28:a84326c6de8a4281</id>
+    <updated>2026-11-28T03:44:02Z</updated>
+    <summary>Qilin listed Thomas More University of Applied Sciences (Belgium) on its leak site. Sector: Education.</summary>
+    <category term="Qilin"/>
+  </entry>
+  <entry>
+    <title>Samlut and Company, P.A. — Incransom</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/incransom/"/>
+    <id>tag:ransom.privtools.eu,2026-11-27:a9e4f995480cb416</id>
+    <updated>2026-11-27T23:00:19Z</updated>
+    <summary>Incransom listed Samlut and Company, P.A. (United States) on its leak site. Sector: Professional Services.</summary>
+    <category term="Incransom"/>
+  </entry>
+  <entry>
+    <title>Cinelandia S.p.A — Incransom</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/incransom/"/>
+    <id>tag:ransom.privtools.eu,2026-11-27:fc276b34d890fe10</id>
+    <updated>2026-11-27T21:46:09Z</updated>
+    <summary>Incransom listed Cinelandia S.p.A (Italy) on its leak site. Sector: Hospitality.</summary>
+    <category term="Incransom"/>
+  </entry>
   <entry>
     <title>Brit Ltd / Brit Insurance (britinsurance.com) — Incransom</title>
     <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/incransom/"/>
@@ -386,29 +410,5 @@
     <updated>2026-11-26T02:05:56Z</updated>
     <summary>Everest listed Nucleon EDR on its leak site. Sector: Technology.</summary>
     <category term="Everest"/>
-  </entry>
-  <entry>
-    <title>Restaurant Brands International, Inc. — Inception</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/inception/"/>
-    <id>tag:ransom.privtools.eu,2026-11-26:a7ca4eb59e638416</id>
-    <updated>2026-11-26T01:52:28Z</updated>
-    <summary>Inception listed Restaurant Brands International, Inc. (Canada) on its leak site. Sector: Hospitality.</summary>
-    <category term="Inception"/>
-  </entry>
-  <entry>
-    <title>Golden State College &amp; Milan Institute — Dark Project</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/dark-project/"/>
-    <id>tag:ransom.privtools.eu,2026-11-26:0fce83831a9d0c3a</id>
-    <updated>2026-11-26T00:50:57Z</updated>
-    <summary>Dark Project listed Golden State College &amp; Milan Institute (United States) on its leak site. Sector: Education.</summary>
-    <category term="Dark Project"/>
-  </entry>
-  <entry>
-    <title>Tessilopera — Medusalocker</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/medusalocker/"/>
-    <id>tag:ransom.privtools.eu,2026-11-25:78b6a04fd5ead2e2</id>
-    <updated>2026-11-25T23:03:35Z</updated>
-    <summary>Medusalocker listed Tessilopera (Italy) on its leak site.</summary>
-    <category term="Medusalocker"/>
   </entry>
 </feed>
