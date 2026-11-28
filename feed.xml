@@ -5,12 +5,68 @@
   <link rel="self" type="application/atom+xml" href="https://ransom.privtools.eu/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
   <id>https://ransom.privtools.eu/</id>
-  <updated>2026-11-28T03:44:02Z</updated>
+  <updated>2026-11-28T14:52:10Z</updated>
   <author>
     <name>privtools</name>
     <uri>https://privtools.eu</uri>
   </author>
   <icon>https://ransom.privtools.eu/img/icon-192.png</icon>
+  <entry>
+    <title>Dirjen Imigrasi Hendarsam Marantoko membantah — HYFLOCK</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/hyflock/"/>
+    <id>tag:ransom.privtools.eu,2026-11-28:ffcd3ffd2f840934</id>
+    <updated>2026-11-28T14:52:10Z</updated>
+    <summary>HYFLOCK listed Dirjen Imigrasi Hendarsam Marantoko membantah (Indonesia) on its leak site. Sector: Government &amp; Defense.</summary>
+    <category term="HYFLOCK"/>
+  </entry>
+  <entry>
+    <title>Servicios Integrales de Salud SiSalud — Rhysida</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/rhysida/"/>
+    <id>tag:ransom.privtools.eu,2026-11-28:7cf974526f669161</id>
+    <updated>2026-11-28T13:44:57Z</updated>
+    <summary>Rhysida listed Servicios Integrales de Salud SiSalud (Mexico) on its leak site. Sector: Healthcare.</summary>
+    <category term="Rhysida"/>
+  </entry>
+  <entry>
+    <title>GAIA Group Srl — Payload</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/payload/"/>
+    <id>tag:ransom.privtools.eu,2026-11-28:8b13c19a7debd1f1</id>
+    <updated>2026-11-28T12:27:40Z</updated>
+    <summary>Payload listed GAIA Group Srl (Italy) on its leak site.</summary>
+    <category term="Payload"/>
+  </entry>
+  <entry>
+    <title>Marietta Dermatology Associates, PA — Pear</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/pear/"/>
+    <id>tag:ransom.privtools.eu,2026-11-28:fd9c3c8267e8584d</id>
+    <updated>2026-11-28T09:51:37Z</updated>
+    <summary>Pear listed Marietta Dermatology Associates, PA (United States) on its leak site. Sector: Healthcare.</summary>
+    <category term="Pear"/>
+  </entry>
+  <entry>
+    <title>Konicom, Inc. — Pear</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/pear/"/>
+    <id>tag:ransom.privtools.eu,2026-11-28:f457b9bd2ce8d44a</id>
+    <updated>2026-11-28T09:51:04Z</updated>
+    <summary>Pear listed Konicom, Inc. (United States) on its leak site.</summary>
+    <category term="Pear"/>
+  </entry>
+  <entry>
+    <title>McGlynn &amp; McGlynn — Pear</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/pear/"/>
+    <id>tag:ransom.privtools.eu,2026-11-28:27d983150b4b5017</id>
+    <updated>2026-11-28T09:50:31Z</updated>
+    <summary>Pear listed McGlynn &amp; McGlynn (United States) on its leak site. Sector: Professional Services.</summary>
+    <category term="Pear"/>
+  </entry>
+  <entry>
+    <title>Multotec — Rhysida</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/rhysida/"/>
+    <id>tag:ransom.privtools.eu,2026-11-28:443ce2b57160675e</id>
+    <updated>2026-11-28T08:41:39Z</updated>
+    <summary>Rhysida listed Multotec (South Africa) on its leak site. Sector: Manufacturing.</summary>
+    <category term="Rhysida"/>
+  </entry>
   <entry>
     <title>Thomas More University of Applied Sciences — Qilin</title>
     <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/qilin/"/>
@@ -354,61 +410,5 @@
     <updated>2026-11-26T12:22:01Z</updated>
     <summary>Rhysida listed Groupe Antilles-Glaces (Guadeloupe) on its leak site. Sector: Agriculture and Food Production.</summary>
     <category term="Rhysida"/>
-  </entry>
-  <entry>
-    <title>Jackson District Library — Rhysida</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/rhysida/"/>
-    <id>tag:ransom.privtools.eu,2026-11-26:26216910516f8f65</id>
-    <updated>2026-11-26T12:21:17Z</updated>
-    <summary>Rhysida listed Jackson District Library (United States) on its leak site. Sector: Education.</summary>
-    <category term="Rhysida"/>
-  </entry>
-  <entry>
-    <title>A**** S*** — Netrunner</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/netrunner/"/>
-    <id>tag:ransom.privtools.eu,2026-11-26:59e929a1ed4ba55f</id>
-    <updated>2026-11-26T10:17:09Z</updated>
-    <summary>Netrunner listed A**** S*** on its leak site.</summary>
-    <category term="Netrunner"/>
-  </entry>
-  <entry>
-    <title>Koch Law Firm — Rhysida</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/rhysida/"/>
-    <id>tag:ransom.privtools.eu,2026-11-26:2d8f66d3faf303da</id>
-    <updated>2026-11-26T09:39:16Z</updated>
-    <summary>Rhysida listed Koch Law Firm on its leak site. Sector: Professional Services.</summary>
-    <category term="Rhysida"/>
-  </entry>
-  <entry>
-    <title>Grua, Freeman, Tupper &amp; Young, PLC — Rhysida</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/rhysida/"/>
-    <id>tag:ransom.privtools.eu,2026-11-26:df8bee268ecf536d</id>
-    <updated>2026-11-26T09:38:24Z</updated>
-    <summary>Rhysida listed Grua, Freeman, Tupper &amp; Young, PLC on its leak site. Sector: Professional Services.</summary>
-    <category term="Rhysida"/>
-  </entry>
-  <entry>
-    <title>Indonesia&#39;s national passport database — HYFLOCK</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/hyflock/"/>
-    <id>tag:ransom.privtools.eu,2026-11-26:ad0bcc730841bcc1</id>
-    <updated>2026-11-26T08:53:07Z</updated>
-    <summary>HYFLOCK listed Indonesia&#39;s national passport database (Indonesia) on its leak site. Sector: Government &amp; Defense.</summary>
-    <category term="HYFLOCK"/>
-  </entry>
-  <entry>
-    <title>Koh Young Technology — Everest</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/everest/"/>
-    <id>tag:ransom.privtools.eu,2026-11-26:4b951fb3f847cda7</id>
-    <updated>2026-11-26T02:06:32Z</updated>
-    <summary>Everest listed Koh Young Technology (South Korea) on its leak site. Sector: Manufacturing.</summary>
-    <category term="Everest"/>
-  </entry>
-  <entry>
-    <title>Nucleon EDR — Everest</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/everest/"/>
-    <id>tag:ransom.privtools.eu,2026-11-26:9de14c40b803f158</id>
-    <updated>2026-11-26T02:05:56Z</updated>
-    <summary>Everest listed Nucleon EDR on its leak site. Sector: Technology.</summary>
-    <category term="Everest"/>
   </entry>
 </feed>
