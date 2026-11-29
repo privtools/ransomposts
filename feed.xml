@@ -5,12 +5,44 @@
   <link rel="self" type="application/atom+xml" href="https://ransom.privtools.eu/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
   <id>https://ransom.privtools.eu/</id>
-  <updated>2026-11-28T14:52:10Z</updated>
+  <updated>2026-11-28T22:42:33Z</updated>
   <author>
     <name>privtools</name>
     <uri>https://privtools.eu</uri>
   </author>
   <icon>https://ransom.privtools.eu/img/icon-192.png</icon>
+  <entry>
+    <title>Gibson Hill, P.C. law firm (Houston, Texas) — Rhysida</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/rhysida/"/>
+    <id>tag:ransom.privtools.eu,2026-11-28:d25f7c356e1b0285</id>
+    <updated>2026-11-28T22:42:33Z</updated>
+    <summary>Rhysida listed Gibson Hill, P.C. law firm (Houston, Texas) (United States) on its leak site. Sector: Professional Services.</summary>
+    <category term="Rhysida"/>
+  </entry>
+  <entry>
+    <title>netprevencion.app — Puppeteer</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
+    <id>tag:ransom.privtools.eu,2026-11-28:45ba0222bf7845e6</id>
+    <updated>2026-11-28T16:54:55Z</updated>
+    <summary>Puppeteer listed netprevencion.app (Argentina) on its leak site. Sector: Technology.</summary>
+    <category term="Puppeteer"/>
+  </entry>
+  <entry>
+    <title>Chaparral Software — Rhysida</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/rhysida/"/>
+    <id>tag:ransom.privtools.eu,2026-11-28:26ab7c8170a2819b</id>
+    <updated>2026-11-28T16:08:41Z</updated>
+    <summary>Rhysida listed Chaparral Software on its leak site. Sector: Technology.</summary>
+    <category term="Rhysida"/>
+  </entry>
+  <entry>
+    <title>Decor-rest Furniture — Qilin</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/qilin/"/>
+    <id>tag:ransom.privtools.eu,2026-11-28:6f8cd42084b3991b</id>
+    <updated>2026-11-28T16:07:37Z</updated>
+    <summary>Qilin listed Decor-rest Furniture (Canada) on its leak site. Sector: Retail &amp; E-Commerce.</summary>
+    <category term="Qilin"/>
+  </entry>
   <entry>
     <title>Dirjen Imigrasi Hendarsam Marantoko membantah — HYFLOCK</title>
     <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/hyflock/"/>
@@ -378,37 +410,5 @@
     <updated>2026-11-26T13:54:08Z</updated>
     <summary>Orova listed E Xing Precision Design (Singapore) on its leak site. Sector: Manufacturing.</summary>
     <category term="Orova"/>
-  </entry>
-  <entry>
-    <title>Visual Birds Studio — Orova</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/orova/"/>
-    <id>tag:ransom.privtools.eu,2026-11-26:6d411f63dfed1b87</id>
-    <updated>2026-11-26T13:53:25Z</updated>
-    <summary>Orova listed Visual Birds Studio (India) on its leak site. Sector: Technology.</summary>
-    <category term="Orova"/>
-  </entry>
-  <entry>
-    <title>Nelson Jewellery Arts — Orova</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/orova/"/>
-    <id>tag:ransom.privtools.eu,2026-11-26:b7318a06cc63a387</id>
-    <updated>2026-11-26T13:52:43Z</updated>
-    <summary>Orova listed Nelson Jewellery Arts (Hong Kong) on its leak site. Sector: Retail &amp; E-Commerce.</summary>
-    <category term="Orova"/>
-  </entry>
-  <entry>
-    <title>HealthMetrics Sdn Bhd — Orova</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/orova/"/>
-    <id>tag:ransom.privtools.eu,2026-11-26:3a6fd812ba4a168f</id>
-    <updated>2026-11-26T13:52:08Z</updated>
-    <summary>Orova listed HealthMetrics Sdn Bhd (Indonesia) on its leak site. Sector: Healthcare.</summary>
-    <category term="Orova"/>
-  </entry>
-  <entry>
-    <title>Groupe Antilles-Glaces — Rhysida</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/rhysida/"/>
-    <id>tag:ransom.privtools.eu,2026-11-26:fc9c9e9ce5523b64</id>
-    <updated>2026-11-26T12:22:01Z</updated>
-    <summary>Rhysida listed Groupe Antilles-Glaces (Guadeloupe) on its leak site. Sector: Agriculture and Food Production.</summary>
-    <category term="Rhysida"/>
   </entry>
 </feed>
