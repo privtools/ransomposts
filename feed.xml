@@ -5,12 +5,108 @@
   <link rel="self" type="application/atom+xml" href="https://ransom.privtools.eu/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
   <id>https://ransom.privtools.eu/</id>
-  <updated>2026-11-28T22:42:33Z</updated>
+  <updated>2026-11-29T16:21:34Z</updated>
   <author>
     <name>privtools</name>
     <uri>https://privtools.eu</uri>
   </author>
   <icon>https://ransom.privtools.eu/img/icon-192.png</icon>
+  <entry>
+    <title>cfm.com.mx — Eclipse</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/eclipse/"/>
+    <id>tag:ransom.privtools.eu,2026-11-29:b00dc525a05adc30</id>
+    <updated>2026-11-29T16:21:34Z</updated>
+    <summary>Eclipse listed cfm.com.mx (Mexico) on its leak site. Sector: Energy &amp; Utilities.</summary>
+    <category term="Eclipse"/>
+  </entry>
+  <entry>
+    <title>Ghana Civil Aviation Authority — Eclipse</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/eclipse/"/>
+    <id>tag:ransom.privtools.eu,2026-11-29:e453b49ed684462a</id>
+    <updated>2026-11-29T13:51:51Z</updated>
+    <summary>Eclipse listed Ghana Civil Aviation Authority (Ghana) on its leak site. Sector: Government &amp; Defense.</summary>
+    <category term="Eclipse"/>
+  </entry>
+  <entry>
+    <title>Garcia Law, LLC — Rhysida</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/rhysida/"/>
+    <id>tag:ransom.privtools.eu,2026-11-29:2b1fcd702322b740</id>
+    <updated>2026-11-29T13:19:04Z</updated>
+    <summary>Rhysida listed Garcia Law, LLC (United States) on its leak site. Sector: Professional Services.</summary>
+    <category term="Rhysida"/>
+  </entry>
+  <entry>
+    <title>Legacy Group Holdings — Qilin</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/qilin/"/>
+    <id>tag:ransom.privtools.eu,2026-11-29:d4f7278263d930f7</id>
+    <updated>2026-11-29T13:16:14Z</updated>
+    <summary>Qilin listed Legacy Group Holdings (Australia) on its leak site.</summary>
+    <category term="Qilin"/>
+  </entry>
+  <entry>
+    <title>WRLD Capital Holdings Inc. — Qilin</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/qilin/"/>
+    <id>tag:ransom.privtools.eu,2026-11-29:25121940e39eda1d</id>
+    <updated>2026-11-29T13:15:44Z</updated>
+    <summary>Qilin listed WRLD Capital Holdings Inc. (United States) on its leak site. Sector: Financial Services.</summary>
+    <category term="Qilin"/>
+  </entry>
+  <entry>
+    <title>Foxxcon — Whitearmor</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/whitearmor/"/>
+    <id>tag:ransom.privtools.eu,2026-11-29:f3feca85a6e9ba0d</id>
+    <updated>2026-11-29T12:58:39Z</updated>
+    <summary>Whitearmor listed Foxxcon on its leak site. Sector: Technology.</summary>
+    <category term="Whitearmor"/>
+  </entry>
+  <entry>
+    <title>Cansure — Beast</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/beast/"/>
+    <id>tag:ransom.privtools.eu,2026-11-29:070aa0bab5095786</id>
+    <updated>2026-11-29T12:15:25Z</updated>
+    <summary>Beast listed Cansure (Canada) on its leak site. Sector: Healthcare.</summary>
+    <category term="Beast"/>
+  </entry>
+  <entry>
+    <title>GMG Group — Rhysida</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/rhysida/"/>
+    <id>tag:ransom.privtools.eu,2026-11-29:e76b2cd9cc9b7bf1</id>
+    <updated>2026-11-29T10:26:36Z</updated>
+    <summary>Rhysida listed GMG Group (United Kingdom) on its leak site.</summary>
+    <category term="Rhysida"/>
+  </entry>
+  <entry>
+    <title>Unknown - China — Vexy Ransomware</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/vexy-ransomware/"/>
+    <id>tag:ransom.privtools.eu,2026-11-29:f2c29a684952215b</id>
+    <updated>2026-11-29T10:05:29Z</updated>
+    <summary>Vexy Ransomware listed Unknown - China (China) on its leak site.</summary>
+    <category term="Vexy Ransomware"/>
+  </entry>
+  <entry>
+    <title>Unknown - Bulgaria — Vexy Ransomware</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/vexy-ransomware/"/>
+    <id>tag:ransom.privtools.eu,2026-11-29:e76f279756d6f0da</id>
+    <updated>2026-11-29T10:05:09Z</updated>
+    <summary>Vexy Ransomware listed Unknown - Bulgaria (Bulgaria) on its leak site.</summary>
+    <category term="Vexy Ransomware"/>
+  </entry>
+  <entry>
+    <title>Unknown - Germany — Vexy Ransomware</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/vexy-ransomware/"/>
+    <id>tag:ransom.privtools.eu,2026-11-29:2618ba9d32b223d8</id>
+    <updated>2026-11-29T10:04:49Z</updated>
+    <summary>Vexy Ransomware listed Unknown - Germany (Germany) on its leak site.</summary>
+    <category term="Vexy Ransomware"/>
+  </entry>
+  <entry>
+    <title>Unknown - Italy — Vexy Ransomware</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/vexy-ransomware/"/>
+    <id>tag:ransom.privtools.eu,2026-11-29:2e783254f85788cd</id>
+    <updated>2026-11-29T10:04:29Z</updated>
+    <summary>Vexy Ransomware listed Unknown - Italy (Italy) on its leak site.</summary>
+    <category term="Vexy Ransomware"/>
+  </entry>
   <entry>
     <title>Gibson Hill, P.C. law firm (Houston, Texas) — Rhysida</title>
     <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/rhysida/"/>
@@ -314,101 +410,5 @@
     <updated>2026-11-26T22:54:41Z</updated>
     <summary>Medusalocker listed babaiai on its leak site. Sector: Technology.</summary>
     <category term="Medusalocker"/>
-  </entry>
-  <entry>
-    <title>FYE — Anubis</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/anubis/"/>
-    <id>tag:ransom.privtools.eu,2026-11-26:004d1ae8467de53c</id>
-    <updated>2026-11-26T21:22:20Z</updated>
-    <summary>Anubis listed FYE (United States) on its leak site. Sector: Retail &amp; E-Commerce.</summary>
-    <category term="Anubis"/>
-  </entry>
-  <entry>
-    <title>GoDaddy — Inception</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/inception/"/>
-    <id>tag:ransom.privtools.eu,2026-11-26:8d0a859afe1d4443</id>
-    <updated>2026-11-26T18:22:01Z</updated>
-    <summary>Inception listed GoDaddy (United States) on its leak site. Sector: Technology.</summary>
-    <category term="Inception"/>
-  </entry>
-  <entry>
-    <title>Sweet Darling Sales — Qilin</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/qilin/"/>
-    <id>tag:ransom.privtools.eu,2026-11-26:a061654e9b3faa2a</id>
-    <updated>2026-11-26T16:20:17Z</updated>
-    <summary>Qilin listed Sweet Darling Sales (United States) on its leak site. Sector: Retail &amp; E-Commerce.</summary>
-    <category term="Qilin"/>
-  </entry>
-  <entry>
-    <title>Arlberger Bergbahnen AG — Aurora</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/aurora/"/>
-    <id>tag:ransom.privtools.eu,2026-11-26:1bd5bacbbfc80fe3</id>
-    <updated>2026-11-26T15:55:38Z</updated>
-    <summary>Aurora listed Arlberger Bergbahnen AG (Austria) on its leak site. Sector: Hospitality.</summary>
-    <category term="Aurora"/>
-  </entry>
-  <entry>
-    <title>AIM Consulting SA — Aurora</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/aurora/"/>
-    <id>tag:ransom.privtools.eu,2026-11-26:62c15c7e74f2db4a</id>
-    <updated>2026-11-26T15:54:52Z</updated>
-    <summary>Aurora listed AIM Consulting SA on its leak site. Sector: Professional Services.</summary>
-    <category term="Aurora"/>
-  </entry>
-  <entry>
-    <title>Paramount — Inception</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/inception/"/>
-    <id>tag:ransom.privtools.eu,2026-11-26:3a7f07c68be77d9f</id>
-    <updated>2026-11-26T15:24:01Z</updated>
-    <summary>Inception listed Paramount (United States) on its leak site.</summary>
-    <category term="Inception"/>
-  </entry>
-  <entry>
-    <title>Verisk — Inception</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/inception/"/>
-    <id>tag:ransom.privtools.eu,2026-11-26:a8fcf7fbfa99bf87</id>
-    <updated>2026-11-26T15:23:41Z</updated>
-    <summary>Inception listed Verisk (United States) on its leak site. Sector: Financial Services.</summary>
-    <category term="Inception"/>
-  </entry>
-  <entry>
-    <title>McDonald&#39;s — Inception</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/inception/"/>
-    <id>tag:ransom.privtools.eu,2026-11-26:f863b6f92cbb4307</id>
-    <updated>2026-11-26T15:23:21Z</updated>
-    <summary>Inception listed McDonald&#39;s (United States) on its leak site. Sector: Retail &amp; E-Commerce.</summary>
-    <category term="Inception"/>
-  </entry>
-  <entry>
-    <title>Mattel — Inception</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/inception/"/>
-    <id>tag:ransom.privtools.eu,2026-11-26:15361f5de780c867</id>
-    <updated>2026-11-26T15:23:02Z</updated>
-    <summary>Inception listed Mattel (United States) on its leak site. Sector: Manufacturing.</summary>
-    <category term="Inception"/>
-  </entry>
-  <entry>
-    <title>Exceptional Healthcare Inc. — Metaencryptor</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/metaencryptor/"/>
-    <id>tag:ransom.privtools.eu,2026-11-26:36cff6049fb9b658</id>
-    <updated>2026-11-26T14:47:48Z</updated>
-    <summary>Metaencryptor listed Exceptional Healthcare Inc. (United States) on its leak site. Sector: Healthcare.</summary>
-    <category term="Metaencryptor"/>
-  </entry>
-  <entry>
-    <title>Technology Investment Joint Stock CompanyTACORP — Orova</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/orova/"/>
-    <id>tag:ransom.privtools.eu,2026-11-26:9eb6993bcf3e45fa</id>
-    <updated>2026-11-26T13:54:51Z</updated>
-    <summary>Orova listed Technology Investment Joint Stock CompanyTACORP (Vietnam) on its leak site. Sector: Technology.</summary>
-    <category term="Orova"/>
-  </entry>
-  <entry>
-    <title>E Xing Precision Design — Orova</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/orova/"/>
-    <id>tag:ransom.privtools.eu,2026-11-26:fe558baa8025e08d</id>
-    <updated>2026-11-26T13:54:08Z</updated>
-    <summary>Orova listed E Xing Precision Design (Singapore) on its leak site. Sector: Manufacturing.</summary>
-    <category term="Orova"/>
   </entry>
 </feed>
