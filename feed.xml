@@ -5,410 +5,410 @@
   <link rel="self" type="application/atom+xml" href="https://ransom.privtools.eu/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
   <id>https://ransom.privtools.eu/</id>
-  <updated>2026-11-30T11:05:57Z</updated>
+  <updated>2026-12-01T19:14:44Z</updated>
   <author>
     <name>privtools</name>
     <uri>https://privtools.eu</uri>
   </author>
   <icon>https://ransom.privtools.eu/img/icon-192.png</icon>
   <entry>
-    <title>The Atlas Group — Aurora</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/aurora/"/>
-    <id>tag:ransom.privtools.eu,2026-11-30:c96e258d7abb2b2c</id>
-    <updated>2026-11-30T11:05:57Z</updated>
-    <summary>Aurora listed The Atlas Group on its leak site.</summary>
-    <category term="Aurora"/>
+    <title>Praxis EMR — Qilin</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/qilin/"/>
+    <id>tag:ransom.privtools.eu,2026-12-01:05c642042a10902b</id>
+    <updated>2026-12-01T19:14:44Z</updated>
+    <summary>Qilin listed Praxis EMR (United States) on its leak site. Sector: Healthcare.</summary>
+    <category term="Qilin"/>
   </entry>
   <entry>
-    <title>ICO ASIAPCIFIC / ICO International Group — Panzer</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/panzer/"/>
-    <id>tag:ransom.privtools.eu,2026-11-30:511e83d72f0c4d24</id>
-    <updated>2026-11-30T11:00:39Z</updated>
-    <summary>Panzer listed ICO ASIAPCIFIC / ICO International Group (Singapore) on its leak site.</summary>
-    <category term="Panzer"/>
+    <title>B... P... — SilentRansomGroup</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/silentransomgroup/"/>
+    <id>tag:ransom.privtools.eu,2026-12-01:6097102c3e581f8b</id>
+    <updated>2026-12-01T18:01:20Z</updated>
+    <summary>SilentRansomGroup listed B... P... (United Kingdom) on its leak site. Sector: Energy &amp; Utilities.</summary>
+    <category term="SilentRansomGroup"/>
   </entry>
   <entry>
-    <title>private(negotiating) — Black X</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/black-x/"/>
-    <id>tag:ransom.privtools.eu,2026-11-30:1e9cc0b0f0db8730</id>
-    <updated>2026-11-30T10:02:26Z</updated>
-    <summary>Black X listed private(negotiating) (Iran) on its leak site.</summary>
-    <category term="Black X"/>
+    <title>iBUYPOWER — Takahashi</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
+    <id>tag:ransom.privtools.eu,2026-12-01:3b84907106c474f5</id>
+    <updated>2026-12-01T16:29:31Z</updated>
+    <summary>Takahashi listed iBUYPOWER (United States) on its leak site. Sector: Technology.</summary>
+    <category term="Takahashi"/>
   </entry>
   <entry>
-    <title>Tozin International Co., Ltd. Data Breach — HYFLOCK</title>
+    <title>Integra Chile — Wallstreet</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/wallstreet/"/>
+    <id>tag:ransom.privtools.eu,2026-12-01:3d1f07331724a897</id>
+    <updated>2026-12-01T16:09:46Z</updated>
+    <summary>Wallstreet listed Integra Chile (Chile) on its leak site.</summary>
+    <category term="Wallstreet"/>
+  </entry>
+  <entry>
+    <title>Gulf Agency Company — Wallstreet</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/wallstreet/"/>
+    <id>tag:ransom.privtools.eu,2026-12-01:5846b9050efc5e29</id>
+    <updated>2026-12-01T16:09:27Z</updated>
+    <summary>Wallstreet listed Gulf Agency Company (United Arab Emirates) on its leak site.</summary>
+    <category term="Wallstreet"/>
+  </entry>
+  <entry>
+    <title>The Dureco AG — Booba Project</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/booba-project/"/>
+    <id>tag:ransom.privtools.eu,2026-12-01:e6ed34968f793581</id>
+    <updated>2026-12-01T15:52:24Z</updated>
+    <summary>Booba Project listed The Dureco AG (Switzerland) on its leak site. Sector: Manufacturing.</summary>
+    <category term="Booba Project"/>
+  </entry>
+  <entry>
+    <title>Biological Dynamics — Booba Project</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/booba-project/"/>
+    <id>tag:ransom.privtools.eu,2026-12-01:5502e1b91645afc3</id>
+    <updated>2026-12-01T15:52:03Z</updated>
+    <summary>Booba Project listed Biological Dynamics (United States) on its leak site. Sector: Healthcare.</summary>
+    <category term="Booba Project"/>
+  </entry>
+  <entry>
+    <title>CSI Engineering, Inc. — Booba Project</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/booba-project/"/>
+    <id>tag:ransom.privtools.eu,2026-12-01:4081ed88795a7010</id>
+    <updated>2026-12-01T15:51:42Z</updated>
+    <summary>Booba Project listed CSI Engineering, Inc. (United States) on its leak site. Sector: Manufacturing.</summary>
+    <category term="Booba Project"/>
+  </entry>
+  <entry>
+    <title>DIECOM — Booba Project</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/booba-project/"/>
+    <id>tag:ransom.privtools.eu,2026-12-01:e3fba87daaacf1ee</id>
+    <updated>2026-12-01T15:51:21Z</updated>
+    <summary>Booba Project listed DIECOM (Dominican Republic) on its leak site. Sector: Manufacturing.</summary>
+    <category term="Booba Project"/>
+  </entry>
+  <entry>
+    <title>SDI Diagnostic Imaging — Booba Project</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/booba-project/"/>
+    <id>tag:ransom.privtools.eu,2026-12-01:13a1c0a1dfe2a831</id>
+    <updated>2026-12-01T15:51:00Z</updated>
+    <summary>Booba Project listed SDI Diagnostic Imaging (United States) on its leak site. Sector: Healthcare.</summary>
+    <category term="Booba Project"/>
+  </entry>
+  <entry>
+    <title>Batten &amp; Shaw, Inc. — Interlock</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/interlock/"/>
+    <id>tag:ransom.privtools.eu,2026-12-01:3ee185a25bcdf453</id>
+    <updated>2026-12-01T15:13:58Z</updated>
+    <summary>Interlock listed Batten &amp; Shaw, Inc. (United States) on its leak site. Sector: Professional Services.</summary>
+    <category term="Interlock"/>
+  </entry>
+  <entry>
+    <title>First Baptist Church of Durham — Interlock</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/interlock/"/>
+    <id>tag:ransom.privtools.eu,2026-12-01:cf157069afd8465b</id>
+    <updated>2026-12-01T15:13:18Z</updated>
+    <summary>Interlock listed First Baptist Church of Durham (United States) on its leak site.</summary>
+    <category term="Interlock"/>
+  </entry>
+  <entry>
+    <title>Mandom (Malaysia) Sdn. Bhd — Deadlock</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/deadlock/"/>
+    <id>tag:ransom.privtools.eu,2026-12-01:f173328c5889c924</id>
+    <updated>2026-12-01T14:51:00Z</updated>
+    <summary>Deadlock listed Mandom (Malaysia) Sdn. Bhd (Malaysia) on its leak site. Sector: Manufacturing.</summary>
+    <category term="Deadlock"/>
+  </entry>
+  <entry>
+    <title>Farmers Oil — Qilin</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/qilin/"/>
+    <id>tag:ransom.privtools.eu,2026-12-01:320789210b0ce7c7</id>
+    <updated>2026-12-01T13:17:07Z</updated>
+    <summary>Qilin listed Farmers Oil (United States) on its leak site. Sector: Agriculture and Food Production.</summary>
+    <category term="Qilin"/>
+  </entry>
+  <entry>
+    <title>Grupo GIM — Qilin</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/qilin/"/>
+    <id>tag:ransom.privtools.eu,2026-12-01:9bf644ed8c749334</id>
+    <updated>2026-12-01T13:16:28Z</updated>
+    <summary>Qilin listed Grupo GIM (Mexico) on its leak site.</summary>
+    <category term="Qilin"/>
+  </entry>
+  <entry>
+    <title>TFYLLC — Play</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/play/"/>
+    <id>tag:ransom.privtools.eu,2026-12-01:f0fea32a73d34594</id>
+    <updated>2026-12-01T13:15:46Z</updated>
+    <summary>Play listed TFYLLC (United States) on its leak site.</summary>
+    <category term="Play"/>
+  </entry>
+  <entry>
+    <title>Midtown Signs — Play</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/play/"/>
+    <id>tag:ransom.privtools.eu,2026-12-01:abbd737444bfe21f</id>
+    <updated>2026-12-01T13:15:11Z</updated>
+    <summary>Play listed Midtown Signs (United States) on its leak site. Sector: Retail &amp; E-Commerce.</summary>
+    <category term="Play"/>
+  </entry>
+  <entry>
+    <title>Aria Systems — Play</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/play/"/>
+    <id>tag:ransom.privtools.eu,2026-12-01:6ffea05d2b317468</id>
+    <updated>2026-12-01T13:14:37Z</updated>
+    <summary>Play listed Aria Systems (United States) on its leak site. Sector: Technology.</summary>
+    <category term="Play"/>
+  </entry>
+  <entry>
+    <title>Signworx LLC — Play</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/play/"/>
+    <id>tag:ransom.privtools.eu,2026-12-01:c0a83192c02b432d</id>
+    <updated>2026-12-01T13:14:02Z</updated>
+    <summary>Play listed Signworx LLC (United States) on its leak site.</summary>
+    <category term="Play"/>
+  </entry>
+  <entry>
+    <title>Master Chemical — Akira</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/akira/"/>
+    <id>tag:ransom.privtools.eu,2026-12-01:e1f36e8a2b10ebbc</id>
+    <updated>2026-12-01T12:27:46Z</updated>
+    <summary>Akira listed Master Chemical (United States) on its leak site. Sector: Manufacturing.</summary>
+    <category term="Akira"/>
+  </entry>
+  <entry>
+    <title>Sicoma OMG — Akira</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/akira/"/>
+    <id>tag:ransom.privtools.eu,2026-12-01:d643a49731275e30</id>
+    <updated>2026-12-01T12:27:26Z</updated>
+    <summary>Akira listed Sicoma OMG (Italy) on its leak site. Sector: Manufacturing.</summary>
+    <category term="Akira"/>
+  </entry>
+  <entry>
+    <title>Gen Lab del Perú SAC — Akira</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/akira/"/>
+    <id>tag:ransom.privtools.eu,2026-12-01:88269aead30c1322</id>
+    <updated>2026-12-01T12:04:03Z</updated>
+    <summary>Akira listed Gen Lab del Perú SAC (Peru) on its leak site. Sector: Healthcare.</summary>
+    <category term="Akira"/>
+  </entry>
+  <entry>
+    <title>Allied Media — Play</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/play/"/>
+    <id>tag:ransom.privtools.eu,2026-12-01:2c90174b7ddc1292</id>
+    <updated>2026-12-01T11:55:00Z</updated>
+    <summary>Play listed Allied Media (New Zealand) on its leak site.</summary>
+    <category term="Play"/>
+  </entry>
+  <entry>
+    <title>Kirby, Mathews &amp; Walrath — Play</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/play/"/>
+    <id>tag:ransom.privtools.eu,2026-12-01:1d2a8089625511d7</id>
+    <updated>2026-12-01T11:54:25Z</updated>
+    <summary>Play listed Kirby, Mathews &amp; Walrath (United States) on its leak site. Sector: Professional Services.</summary>
+    <category term="Play"/>
+  </entry>
+  <entry>
+    <title>Canadian Music Centre — Play</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/play/"/>
+    <id>tag:ransom.privtools.eu,2026-12-01:e6e40e5e4b832076</id>
+    <updated>2026-12-01T11:53:51Z</updated>
+    <summary>Play listed Canadian Music Centre (Canada) on its leak site. Sector: Education.</summary>
+    <category term="Play"/>
+  </entry>
+  <entry>
+    <title>angleritech — Incransom</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/incransom/"/>
+    <id>tag:ransom.privtools.eu,2026-12-01:d47e78e91f18461b</id>
+    <updated>2026-12-01T11:51:21Z</updated>
+    <summary>Incransom listed angleritech (India) on its leak site. Sector: Technology.</summary>
+    <category term="Incransom"/>
+  </entry>
+  <entry>
+    <title>NXTDIGITAL Limited — Osiris</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/osiris/"/>
+    <id>tag:ransom.privtools.eu,2026-12-01:169f8bf91ab07e01</id>
+    <updated>2026-12-01T10:16:23Z</updated>
+    <summary>Osiris listed NXTDIGITAL Limited (India) on its leak site. Sector: Technology.</summary>
+    <category term="Osiris"/>
+  </entry>
+  <entry>
+    <title>HEB Construction — Takahashi</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
+    <id>tag:ransom.privtools.eu,2026-12-01:4432842078fa7060</id>
+    <updated>2026-12-01T07:59:04Z</updated>
+    <summary>Takahashi listed HEB Construction on its leak site. Sector: Manufacturing.</summary>
+    <category term="Takahashi"/>
+  </entry>
+  <entry>
+    <title>Company #288 — N0n</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/n0n/"/>
+    <id>tag:ransom.privtools.eu,2026-12-01:3c6686b1525e5673</id>
+    <updated>2026-12-01T06:53:00Z</updated>
+    <summary>N0n listed Company #288 (United States) on its leak site.</summary>
+    <category term="N0n"/>
+  </entry>
+  <entry>
+    <title>blackhillsroofing — HYFLOCK</title>
     <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/hyflock/"/>
-    <id>tag:ransom.privtools.eu,2026-11-30:7ec722719d55256d</id>
-    <updated>2026-11-30T09:52:54Z</updated>
-    <summary>HYFLOCK listed Tozin International Co., Ltd. Data Breach (South Korea) on its leak site. Sector: Manufacturing.</summary>
+    <id>tag:ransom.privtools.eu,2026-12-01:1ed716966b8091bb</id>
+    <updated>2026-12-01T06:52:12Z</updated>
+    <summary>HYFLOCK listed blackhillsroofing (United States) on its leak site. Sector: Manufacturing.</summary>
     <category term="HYFLOCK"/>
   </entry>
   <entry>
-    <title>Universal Medical Products — Nightspire</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/nightspire/"/>
-    <id>tag:ransom.privtools.eu,2026-11-30:7ece23acdab6eaa0</id>
-    <updated>2026-11-30T09:19:45Z</updated>
-    <summary>Nightspire listed Universal Medical Products (United States) on its leak site. Sector: Healthcare.</summary>
-    <category term="Nightspire"/>
+    <title>Tarumã Distribuidora de Bebidas — Spacebears</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/spacebears/"/>
+    <id>tag:ransom.privtools.eu,2026-12-01:923d2a443dbeb09f</id>
+    <updated>2026-12-01T06:01:49Z</updated>
+    <summary>Spacebears listed Tarumã Distribuidora de Bebidas (Brazil) on its leak site. Sector: Retail &amp; E-Commerce.</summary>
+    <category term="Spacebears"/>
   </entry>
   <entry>
-    <title>Porter Engigoneering — Incransom</title>
+    <title>vitalitydermatology.com — Incransom</title>
     <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/incransom/"/>
-    <id>tag:ransom.privtools.eu,2026-11-30:a8a7f9d2883e5045</id>
-    <updated>2026-11-30T09:16:27Z</updated>
-    <summary>Incransom listed Porter Engigoneering (Canada) on its leak site. Sector: Manufacturing.</summary>
+    <id>tag:ransom.privtools.eu,2026-12-01:8f7d84b12b642e44</id>
+    <updated>2026-12-01T05:49:08Z</updated>
+    <summary>Incransom listed vitalitydermatology.com (United States) on its leak site. Sector: Healthcare.</summary>
     <category term="Incransom"/>
   </entry>
   <entry>
-    <title>Charles E Smith Life Communities — Thegentlemen</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/thegentlemen/"/>
-    <id>tag:ransom.privtools.eu,2026-11-30:0729d1d26d8cd519</id>
-    <updated>2026-11-30T08:27:25Z</updated>
-    <summary>Thegentlemen listed Charles E Smith Life Communities (United States) on its leak site. Sector: Healthcare.</summary>
-    <category term="Thegentlemen"/>
+    <title>axisrp.com — Incransom</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/incransom/"/>
+    <id>tag:ransom.privtools.eu,2026-12-01:5e32f8a0a6effdc9</id>
+    <updated>2026-12-01T05:48:37Z</updated>
+    <summary>Incransom listed axisrp.com (United States) on its leak site. Sector: Professional Services.</summary>
+    <category term="Incransom"/>
   </entry>
   <entry>
-    <title>Xlab Group — Thegentlemen</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/thegentlemen/"/>
-    <id>tag:ransom.privtools.eu,2026-11-30:a19a2b9b621823a0</id>
-    <updated>2026-11-30T08:27:04Z</updated>
-    <summary>Thegentlemen listed Xlab Group (Croatia) on its leak site. Sector: Technology.</summary>
-    <category term="Thegentlemen"/>
+    <title>esbci.org — Incransom</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/incransom/"/>
+    <id>tag:ransom.privtools.eu,2026-12-01:f7f116d5367dcd42</id>
+    <updated>2026-12-01T05:47:45Z</updated>
+    <summary>Incransom listed esbci.org (United States) on its leak site. Sector: Professional Services.</summary>
+    <category term="Incransom"/>
   </entry>
   <entry>
-    <title>Sports City International — Thegentlemen</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/thegentlemen/"/>
-    <id>tag:ransom.privtools.eu,2026-11-30:cf21c50660ac813e</id>
-    <updated>2026-11-30T08:26:44Z</updated>
-    <summary>Thegentlemen listed Sports City International (Taiwan) on its leak site. Sector: Retail &amp; E-Commerce.</summary>
-    <category term="Thegentlemen"/>
+    <title>https://knoch-raumausstattung.de — Incransom</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/incransom/"/>
+    <id>tag:ransom.privtools.eu,2026-12-01:e7160b8219527a70</id>
+    <updated>2026-12-01T04:17:43Z</updated>
+    <summary>Incransom listed https://knoch-raumausstattung.de (Germany) on its leak site. Sector: Retail &amp; E-Commerce.</summary>
+    <category term="Incransom"/>
   </entry>
   <entry>
-    <title>Red Sea Marine Services — Thegentlemen</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/thegentlemen/"/>
-    <id>tag:ransom.privtools.eu,2026-11-30:51a676e4e6b4ffc8</id>
-    <updated>2026-11-30T08:26:24Z</updated>
-    <summary>Thegentlemen listed Red Sea Marine Services (Saudi Arabia) on its leak site. Sector: Transportation.</summary>
-    <category term="Thegentlemen"/>
+    <title>Ningbo Gaofa — Aoqin</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/aoqin/"/>
+    <id>tag:ransom.privtools.eu,2026-12-01:1388946d7281fc01</id>
+    <updated>2026-12-01T03:50:28Z</updated>
+    <summary>Aoqin listed Ningbo Gaofa (China) on its leak site. Sector: Manufacturing.</summary>
+    <category term="Aoqin"/>
   </entry>
   <entry>
-    <title>Derevo — Thegentlemen</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/thegentlemen/"/>
-    <id>tag:ransom.privtools.eu,2026-11-30:b4e4c67d85146a4b</id>
-    <updated>2026-11-30T08:26:03Z</updated>
-    <summary>Thegentlemen listed Derevo (Mexico) on its leak site. Sector: Technology.</summary>
-    <category term="Thegentlemen"/>
+    <title>joinautopilot.com — Kotik</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
+    <id>tag:ransom.privtools.eu,2026-12-01:3419716b974757d0</id>
+    <updated>2026-12-01T03:42:30Z</updated>
+    <summary>Kotik listed joinautopilot.com (United States) on its leak site. Sector: Technology.</summary>
+    <category term="Kotik"/>
   </entry>
   <entry>
-    <title>JPARK — Thegentlemen</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/thegentlemen/"/>
-    <id>tag:ransom.privtools.eu,2026-11-30:b444fb00d5e5e9c1</id>
-    <updated>2026-11-30T08:25:42Z</updated>
-    <summary>Thegentlemen listed JPARK (Colombia) on its leak site.</summary>
-    <category term="Thegentlemen"/>
+    <title>socswireless.com — Kotik</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
+    <id>tag:ransom.privtools.eu,2026-12-01:356ce9d7ad4054f6</id>
+    <updated>2026-12-01T03:41:54Z</updated>
+    <summary>Kotik listed socswireless.com (United States) on its leak site. Sector: Technology.</summary>
+    <category term="Kotik"/>
   </entry>
   <entry>
-    <title>K J Pike Sons — Thegentlemen</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/thegentlemen/"/>
-    <id>tag:ransom.privtools.eu,2026-11-30:f5bfd62066597b91</id>
-    <updated>2026-11-30T08:25:21Z</updated>
-    <summary>Thegentlemen listed K J Pike Sons (United Kingdom) on its leak site. Sector: Manufacturing.</summary>
-    <category term="Thegentlemen"/>
+    <title>thewoundpros.com — Kotik</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
+    <id>tag:ransom.privtools.eu,2026-12-01:06f26b16a0d0c583</id>
+    <updated>2026-12-01T03:41:17Z</updated>
+    <summary>Kotik listed thewoundpros.com (United States) on its leak site. Sector: Healthcare.</summary>
+    <category term="Kotik"/>
   </entry>
   <entry>
-    <title>Reading Transport — Thegentlemen</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/thegentlemen/"/>
-    <id>tag:ransom.privtools.eu,2026-11-30:bff0b30846054300</id>
-    <updated>2026-11-30T08:25:00Z</updated>
-    <summary>Thegentlemen listed Reading Transport (United Kingdom) on its leak site. Sector: Transportation.</summary>
-    <category term="Thegentlemen"/>
+    <title>jettly.com — Kotik</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
+    <id>tag:ransom.privtools.eu,2026-12-01:9a4e8077a9e16ad7</id>
+    <updated>2026-12-01T03:38:48Z</updated>
+    <summary>Kotik listed jettly.com (Switzerland) on its leak site. Sector: Transportation.</summary>
+    <category term="Kotik"/>
   </entry>
   <entry>
-    <title>Northland Truss Systems, Inc. — Majinahanashi</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/majinahanashi/"/>
-    <id>tag:ransom.privtools.eu,2026-11-30:d8471672285ee8dc</id>
-    <updated>2026-11-30T08:24:48Z</updated>
-    <summary>Majinahanashi listed Northland Truss Systems, Inc. (United States) on its leak site. Sector: Manufacturing.</summary>
-    <category term="Majinahanashi"/>
+    <title>Whiting-Turner Contracting Company — Takahashi</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
+    <id>tag:ransom.privtools.eu,2026-12-01:1ef724ce77d6aa0d</id>
+    <updated>2026-12-01T03:30:18Z</updated>
+    <summary>Takahashi listed Whiting-Turner Contracting Company (United States) on its leak site. Sector: Manufacturing.</summary>
+    <category term="Takahashi"/>
   </entry>
   <entry>
-    <title>Safety Plus — Thegentlemen</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/thegentlemen/"/>
-    <id>tag:ransom.privtools.eu,2026-11-30:aae3cd199e4c5303</id>
-    <updated>2026-11-30T08:24:39Z</updated>
-    <summary>Thegentlemen listed Safety Plus (United States) on its leak site.</summary>
-    <category term="Thegentlemen"/>
-  </entry>
-  <entry>
-    <title>Farragut ENT — Thegentlemen</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/thegentlemen/"/>
-    <id>tag:ransom.privtools.eu,2026-11-30:66a9a3dd77d7336c</id>
-    <updated>2026-11-30T08:24:18Z</updated>
-    <summary>Thegentlemen listed Farragut ENT (United States) on its leak site. Sector: Healthcare.</summary>
-    <category term="Thegentlemen"/>
-  </entry>
-  <entry>
-    <title>BOH Electronics — Majinahanashi</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/majinahanashi/"/>
-    <id>tag:ransom.privtools.eu,2026-11-30:3dd4d0d4e3a048a7</id>
-    <updated>2026-11-30T08:24:15Z</updated>
-    <summary>Majinahanashi listed BOH Electronics (United States) on its leak site. Sector: Manufacturing.</summary>
-    <category term="Majinahanashi"/>
-  </entry>
-  <entry>
-    <title>Telkea — Thegentlemen</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/thegentlemen/"/>
-    <id>tag:ransom.privtools.eu,2026-11-30:b31b6b5109e67e78</id>
-    <updated>2026-11-30T08:23:58Z</updated>
-    <summary>Thegentlemen listed Telkea (Finland) on its leak site. Sector: Technology.</summary>
-    <category term="Thegentlemen"/>
-  </entry>
-  <entry>
-    <title>Chub Cay Resort &amp; Marina — Majinahanashi</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/majinahanashi/"/>
-    <id>tag:ransom.privtools.eu,2026-11-30:d8a2df2f6ef53d58</id>
-    <updated>2026-11-30T08:23:42Z</updated>
-    <summary>Majinahanashi listed Chub Cay Resort &amp; Marina (Bahamas) on its leak site. Sector: Hospitality.</summary>
-    <category term="Majinahanashi"/>
-  </entry>
-  <entry>
-    <title>NAVISYS — Thegentlemen</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/thegentlemen/"/>
-    <id>tag:ransom.privtools.eu,2026-11-30:e84db30646e4c106</id>
-    <updated>2026-11-30T08:23:36Z</updated>
-    <summary>Thegentlemen listed NAVISYS (Czechia) on its leak site. Sector: Technology.</summary>
-    <category term="Thegentlemen"/>
-  </entry>
-  <entry>
-    <title>Perry Local Schools — Thegentlemen</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/thegentlemen/"/>
-    <id>tag:ransom.privtools.eu,2026-11-30:033b52047cfbcfde</id>
-    <updated>2026-11-30T08:23:15Z</updated>
-    <summary>Thegentlemen listed Perry Local Schools (United States) on its leak site. Sector: Education.</summary>
-    <category term="Thegentlemen"/>
-  </entry>
-  <entry>
-    <title>Route2Health — Thegentlemen</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/thegentlemen/"/>
-    <id>tag:ransom.privtools.eu,2026-11-30:84bb06cd8c6cefe6</id>
-    <updated>2026-11-30T08:22:55Z</updated>
-    <summary>Thegentlemen listed Route2Health (United States) on its leak site. Sector: Healthcare.</summary>
-    <category term="Thegentlemen"/>
-  </entry>
-  <entry>
-    <title>Masdar al Hayat for Food Industries — Thegentlemen</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/thegentlemen/"/>
-    <id>tag:ransom.privtools.eu,2026-11-30:6d919787d1d137cf</id>
-    <updated>2026-11-30T08:22:34Z</updated>
-    <summary>Thegentlemen listed Masdar al Hayat for Food Industries (Saudi Arabia) on its leak site. Sector: Agriculture and Food Production.</summary>
-    <category term="Thegentlemen"/>
-  </entry>
-  <entry>
-    <title>Real Time Data Services — Thegentlemen</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/thegentlemen/"/>
-    <id>tag:ransom.privtools.eu,2026-11-30:bd9ec7c8c061c66d</id>
-    <updated>2026-11-30T08:22:13Z</updated>
-    <summary>Thegentlemen listed Real Time Data Services (India) on its leak site. Sector: Technology.</summary>
-    <category term="Thegentlemen"/>
-  </entry>
-  <entry>
-    <title>Washington Mills — Payoutsking</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/payoutsking/"/>
-    <id>tag:ransom.privtools.eu,2026-11-30:d3c78102aa2aab1c</id>
-    <updated>2026-11-30T08:22:02Z</updated>
-    <summary>Payoutsking listed Washington Mills (United States) on its leak site. Sector: Manufacturing.</summary>
-    <category term="Payoutsking"/>
-  </entry>
-  <entry>
-    <title>PRO Building Systems — Thegentlemen</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/thegentlemen/"/>
-    <id>tag:ransom.privtools.eu,2026-11-30:08de5ce5be38fc76</id>
-    <updated>2026-11-30T08:21:52Z</updated>
-    <summary>Thegentlemen listed PRO Building Systems (United States) on its leak site. Sector: Manufacturing.</summary>
-    <category term="Thegentlemen"/>
-  </entry>
-  <entry>
-    <title>Hospital Sagrada Familia — Thegentlemen</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/thegentlemen/"/>
-    <id>tag:ransom.privtools.eu,2026-11-30:79bda65775fedd73</id>
-    <updated>2026-11-30T08:21:31Z</updated>
-    <summary>Thegentlemen listed Hospital Sagrada Familia (Colombia) on its leak site. Sector: Healthcare.</summary>
-    <category term="Thegentlemen"/>
-  </entry>
-  <entry>
-    <title>Grupo Procuradoria — Thegentlemen</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/thegentlemen/"/>
-    <id>tag:ransom.privtools.eu,2026-11-30:51f2bc0405c8b5cb</id>
-    <updated>2026-11-30T08:21:11Z</updated>
-    <summary>Thegentlemen listed Grupo Procuradoria (Brazil) on its leak site. Sector: Government &amp; Defense.</summary>
-    <category term="Thegentlemen"/>
-  </entry>
-  <entry>
-    <title>York Building Products — Payoutsking</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/payoutsking/"/>
-    <id>tag:ransom.privtools.eu,2026-11-30:319267c895f7dcf6</id>
-    <updated>2026-11-30T08:21:02Z</updated>
-    <summary>Payoutsking listed York Building Products (United States) on its leak site. Sector: Manufacturing.</summary>
-    <category term="Payoutsking"/>
-  </entry>
-  <entry>
-    <title>Kapperman White Eyecare — Thegentlemen</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/thegentlemen/"/>
-    <id>tag:ransom.privtools.eu,2026-11-30:a1ea8b64eacf1563</id>
-    <updated>2026-11-30T08:20:50Z</updated>
-    <summary>Thegentlemen listed Kapperman White Eyecare (United States) on its leak site. Sector: Healthcare.</summary>
-    <category term="Thegentlemen"/>
-  </entry>
-  <entry>
-    <title>The Village at Skyline Pines — Thegentlemen</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/thegentlemen/"/>
-    <id>tag:ransom.privtools.eu,2026-11-30:fbcf36e0837e29bd</id>
-    <updated>2026-11-30T08:20:29Z</updated>
-    <summary>Thegentlemen listed The Village at Skyline Pines (United States) on its leak site. Sector: Hospitality.</summary>
-    <category term="Thegentlemen"/>
-  </entry>
-  <entry>
-    <title>Ocvel Contabilidade — Thegentlemen</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/thegentlemen/"/>
-    <id>tag:ransom.privtools.eu,2026-11-30:eeee1f42d229d151</id>
-    <updated>2026-11-30T08:20:08Z</updated>
-    <summary>Thegentlemen listed Ocvel Contabilidade (Brazil) on its leak site. Sector: Professional Services.</summary>
-    <category term="Thegentlemen"/>
-  </entry>
-  <entry>
-    <title>T****. — Payoutsking</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/payoutsking/"/>
-    <id>tag:ransom.privtools.eu,2026-11-30:7b6bc27d0cd676ca</id>
-    <updated>2026-11-30T08:20:01Z</updated>
-    <summary>Payoutsking listed T****. (United States) on its leak site.</summary>
-    <category term="Payoutsking"/>
-  </entry>
-  <entry>
-    <title>Siemens Healthineers — Thegentlemen</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/thegentlemen/"/>
-    <id>tag:ransom.privtools.eu,2026-11-30:585c5dcdb813ee6c</id>
-    <updated>2026-11-30T08:19:47Z</updated>
-    <summary>Thegentlemen listed Siemens Healthineers (Germany) on its leak site. Sector: Healthcare.</summary>
-    <category term="Thegentlemen"/>
-  </entry>
-  <entry>
-    <title>Leffman Law Firm — Thegentlemen</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/thegentlemen/"/>
-    <id>tag:ransom.privtools.eu,2026-11-30:becef9f27e39b5e8</id>
-    <updated>2026-11-30T08:19:26Z</updated>
-    <summary>Thegentlemen listed Leffman Law Firm (United States) on its leak site. Sector: Professional Services.</summary>
-    <category term="Thegentlemen"/>
-  </entry>
-  <entry>
-    <title>NADDIC GAMES — Thegentlemen</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/thegentlemen/"/>
-    <id>tag:ransom.privtools.eu,2026-11-30:ebb0ddffb2ab64ae</id>
-    <updated>2026-11-30T08:19:05Z</updated>
-    <summary>Thegentlemen listed NADDIC GAMES (Romania) on its leak site. Sector: Technology.</summary>
-    <category term="Thegentlemen"/>
-  </entry>
-  <entry>
-    <title>SynCardia Systems — Thegentlemen</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/thegentlemen/"/>
-    <id>tag:ransom.privtools.eu,2026-11-30:cfe770c6a0ab4bde</id>
-    <updated>2026-11-30T08:18:44Z</updated>
-    <summary>Thegentlemen listed SynCardia Systems (United States) on its leak site. Sector: Healthcare.</summary>
-    <category term="Thegentlemen"/>
-  </entry>
-  <entry>
-    <title>Friedl Richardson — Thegentlemen</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/thegentlemen/"/>
-    <id>tag:ransom.privtools.eu,2026-11-30:4dfae21fea1619e7</id>
-    <updated>2026-11-30T08:18:23Z</updated>
-    <summary>Thegentlemen listed Friedl Richardson (Austria) on its leak site.</summary>
-    <category term="Thegentlemen"/>
-  </entry>
-  <entry>
-    <title>Servertize — Nightspire</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/nightspire/"/>
-    <id>tag:ransom.privtools.eu,2026-11-30:3529ba2f153f8734</id>
-    <updated>2026-11-30T05:44:51Z</updated>
-    <summary>Nightspire listed Servertize (Turkey) on its leak site. Sector: Technology.</summary>
-    <category term="Nightspire"/>
-  </entry>
-  <entry>
-    <title>Walmart, Inc. — Inception</title>
+    <title>Costco Wholesale Corporation — Inception</title>
     <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/inception/"/>
-    <id>tag:ransom.privtools.eu,2026-11-30:e5d393842e90537e</id>
-    <updated>2026-11-30T05:22:30Z</updated>
-    <summary>Inception listed Walmart, Inc. (United States) on its leak site. Sector: Retail &amp; E-Commerce.</summary>
+    <id>tag:ransom.privtools.eu,2026-12-01:b149eb0fd311b006</id>
+    <updated>2026-12-01T03:23:01Z</updated>
+    <summary>Inception listed Costco Wholesale Corporation (United States) on its leak site. Sector: Retail &amp; E-Commerce.</summary>
     <category term="Inception"/>
   </entry>
   <entry>
-    <title>NeedThese — Incransom</title>
+    <title>Baya Data Breach — HYFLOCK</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/hyflock/"/>
+    <id>tag:ransom.privtools.eu,2026-12-01:2c06709ae4351573</id>
+    <updated>2026-12-01T03:22:24Z</updated>
+    <summary>HYFLOCK listed Baya Data Breach (France) on its leak site. Sector: Technology.</summary>
+    <category term="HYFLOCK"/>
+  </entry>
+  <entry>
+    <title>familydaycare.com — Incransom</title>
     <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/incransom/"/>
-    <id>tag:ransom.privtools.eu,2026-11-30:b71a3869fc7efddb</id>
-    <updated>2026-11-30T00:56:10Z</updated>
-    <summary>Incransom listed NeedThese (United States) on its leak site.</summary>
+    <id>tag:ransom.privtools.eu,2026-12-01:e9c8ec96cf066ee7</id>
+    <updated>2026-12-01T00:44:27Z</updated>
+    <summary>Incransom listed familydaycare.com (Canada) on its leak site. Sector: Healthcare.</summary>
     <category term="Incransom"/>
   </entry>
   <entry>
-    <title>Koba Kensetsu Co., Ltd. — Incransom</title>
+    <title>Hirschler Fleischer — SilentRansomGroup</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/silentransomgroup/"/>
+    <id>tag:ransom.privtools.eu,2026-11-30:be4afc18184bbb52</id>
+    <updated>2026-11-30T23:30:55Z</updated>
+    <summary>SilentRansomGroup listed Hirschler Fleischer (Germany) on its leak site. Sector: Professional Services.</summary>
+    <category term="SilentRansomGroup"/>
+  </entry>
+  <entry>
+    <title>ampex.com — Incransom</title>
     <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/incransom/"/>
-    <id>tag:ransom.privtools.eu,2026-11-30:894589496d01229d</id>
-    <updated>2026-11-30T00:55:51Z</updated>
-    <summary>Incransom listed Koba Kensetsu Co., Ltd. (Japan) on its leak site. Sector: Manufacturing.</summary>
+    <id>tag:ransom.privtools.eu,2026-11-30:b9516e5948f7dbf3</id>
+    <updated>2026-11-30T22:40:37Z</updated>
+    <summary>Incransom listed ampex.com (United States) on its leak site. Sector: Technology.</summary>
     <category term="Incransom"/>
   </entry>
   <entry>
-    <title>Myler &amp; Szczypka — Incransom</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/incransom/"/>
-    <id>tag:ransom.privtools.eu,2026-11-30:2789ffe938f840ae</id>
-    <updated>2026-11-30T00:55:32Z</updated>
-    <summary>Incransom listed Myler &amp; Szczypka (United States) on its leak site. Sector: Professional Services.</summary>
-    <category term="Incransom"/>
+    <title>Burns White — SilentRansomGroup</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/silentransomgroup/"/>
+    <id>tag:ransom.privtools.eu,2026-11-30:683a9519224ecf09</id>
+    <updated>2026-11-30T22:27:50Z</updated>
+    <summary>SilentRansomGroup listed Burns White on its leak site. Sector: Professional Services.</summary>
+    <category term="SilentRansomGroup"/>
   </entry>
   <entry>
-    <title>Sakurai Trading Co., Ltd. — Incransom</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/incransom/"/>
-    <id>tag:ransom.privtools.eu,2026-11-30:e8b698c58d061ad4</id>
-    <updated>2026-11-30T00:55:13Z</updated>
-    <summary>Incransom listed Sakurai Trading Co., Ltd. (Japan) on its leak site.</summary>
-    <category term="Incransom"/>
-  </entry>
-  <entry>
-    <title>Arrows Corporation Co., Ltd. — Incransom</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/incransom/"/>
-    <id>tag:ransom.privtools.eu,2026-11-30:629cff5dbbdf109e</id>
-    <updated>2026-11-30T00:54:54Z</updated>
-    <summary>Incransom listed Arrows Corporation Co., Ltd. (Japan) on its leak site. Sector: Manufacturing.</summary>
-    <category term="Incransom"/>
-  </entry>
-  <entry>
-    <title>Foxconn — Whitearmor</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/whitearmor/"/>
-    <id>tag:ransom.privtools.eu,2026-11-30:2a26f781087f2c01</id>
-    <updated>2026-11-30T00:39:28Z</updated>
-    <summary>Whitearmor listed Foxconn (Taiwan) on its leak site. Sector: Manufacturing.</summary>
-    <category term="Whitearmor"/>
-  </entry>
-  <entry>
-    <title>www.laalaalkuwait.com — Eclipse</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/eclipse/"/>
-    <id>tag:ransom.privtools.eu,2026-11-29:f74db1cbe4a95a5d</id>
-    <updated>2026-11-29T19:51:32Z</updated>
-    <summary>Eclipse listed www.laalaalkuwait.com (Kuwait) on its leak site. Sector: Retail &amp; E-Commerce.</summary>
-    <category term="Eclipse"/>
-  </entry>
-  <entry>
-    <title>High Rise Financial LLC — Qilin</title>
+    <title>Aimbridge — Qilin</title>
     <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/qilin/"/>
-    <id>tag:ransom.privtools.eu,2026-11-29:f9cc2234186f8abb</id>
-    <updated>2026-11-29T19:21:42Z</updated>
-    <summary>Qilin listed High Rise Financial LLC (United States) on its leak site. Sector: Financial Services.</summary>
+    <id>tag:ransom.privtools.eu,2026-11-30:b12863fc817cfbe2</id>
+    <updated>2026-11-30T22:02:28Z</updated>
+    <summary>Qilin listed Aimbridge (United States) on its leak site. Sector: Hospitality.</summary>
     <category term="Qilin"/>
   </entry>
   <entry>
-    <title>Digital Software &amp; Solutions — Qilin</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/qilin/"/>
-    <id>tag:ransom.privtools.eu,2026-11-29:1579e4e1029ea727</id>
-    <updated>2026-11-29T19:21:03Z</updated>
-    <summary>Qilin listed Digital Software &amp; Solutions (Spain) on its leak site. Sector: Technology.</summary>
-    <category term="Qilin"/>
+    <title>Instrumetrics Engineering Ltd — Bravox</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/bravox/"/>
+    <id>tag:ransom.privtools.eu,2026-11-30:4f31916daf90dfa1</id>
+    <updated>2026-11-30T21:46:27Z</updated>
+    <summary>Bravox listed Instrumetrics Engineering Ltd (Israel) on its leak site. Sector: Manufacturing.</summary>
+    <category term="Bravox"/>
+  </entry>
+  <entry>
+    <title>Stagg Group — Interlock</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/interlock/"/>
+    <id>tag:ransom.privtools.eu,2026-11-30:352f5ac4b3cd0e26</id>
+    <updated>2026-11-30T19:48:06Z</updated>
+    <summary>Interlock listed Stagg Group (United Kingdom) on its leak site.</summary>
+    <category term="Interlock"/>
   </entry>
 </feed>
