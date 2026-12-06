@@ -5,12 +5,60 @@
   <link rel="self" type="application/atom+xml" href="https://ransom.privtools.eu/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
   <id>https://ransom.privtools.eu/</id>
-  <updated>2026-12-05T15:29:09Z</updated>
+  <updated>2026-12-06T04:30:59Z</updated>
   <author>
     <name>privtools</name>
     <uri>https://privtools.eu</uri>
   </author>
   <icon>https://ransom.privtools.eu/img/icon-192.png</icon>
+  <entry>
+    <title>Mount Sinai Health System — Redwire</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
+    <id>tag:ransom.privtools.eu,2026-12-06:5f000ecb2799a111</id>
+    <updated>2026-12-06T04:30:59Z</updated>
+    <summary>Redwire listed Mount Sinai Health System (United States) on its leak site. Sector: Healthcare.</summary>
+    <category term="Redwire"/>
+  </entry>
+  <entry>
+    <title>Estes Express Lines — Emperador</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/emperador/"/>
+    <id>tag:ransom.privtools.eu,2026-12-06:0aaa56a1a8bda3dd</id>
+    <updated>2026-12-06T01:51:22Z</updated>
+    <summary>Emperador listed Estes Express Lines (United States) on its leak site. Sector: Transportation.</summary>
+    <category term="Emperador"/>
+  </entry>
+  <entry>
+    <title>Mudajaya Group Berhad — Lamashtu</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/lamashtu/"/>
+    <id>tag:ransom.privtools.eu,2026-12-05:b2b2d977b6e71518</id>
+    <updated>2026-12-05T19:40:31Z</updated>
+    <summary>Lamashtu listed Mudajaya Group Berhad (Malaysia) on its leak site. Sector: Manufacturing.</summary>
+    <category term="Lamashtu"/>
+  </entry>
+  <entry>
+    <title>UNKNOWN - United States — Vexy Ransomware</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/vexy-ransomware/"/>
+    <id>tag:ransom.privtools.eu,2026-12-05:7861b00c32d41bf9</id>
+    <updated>2026-12-05T16:56:20Z</updated>
+    <summary>Vexy Ransomware listed UNKNOWN - United States (United States) on its leak site.</summary>
+    <category term="Vexy Ransomware"/>
+  </entry>
+  <entry>
+    <title>Hunza Group — Lamashtu</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/lamashtu/"/>
+    <id>tag:ransom.privtools.eu,2026-12-05:b2b049a07d4aeae6</id>
+    <updated>2026-12-05T16:36:21Z</updated>
+    <summary>Lamashtu listed Hunza Group (Pakistan) on its leak site.</summary>
+    <category term="Lamashtu"/>
+  </entry>
+  <entry>
+    <title>Cleveland Independent School District — Interlock</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/interlock/"/>
+    <id>tag:ransom.privtools.eu,2026-12-05:640d9c55579b99f0</id>
+    <updated>2026-12-05T16:35:18Z</updated>
+    <summary>Interlock listed Cleveland Independent School District (United States) on its leak site. Sector: Education.</summary>
+    <category term="Interlock"/>
+  </entry>
   <entry>
     <title>iDocket — Wallstreet</title>
     <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/wallstreet/"/>
@@ -361,54 +409,6 @@
     <id>tag:ransom.privtools.eu,2026-12-04:34a3d6722435d686</id>
     <updated>2026-12-04T19:30:03Z</updated>
     <summary>Thegentlemen listed Abu Dhabi National Industrial Projects (United Arab Emirates) on its leak site. Sector: Manufacturing.</summary>
-    <category term="Thegentlemen"/>
-  </entry>
-  <entry>
-    <title>Hino Motors Sales Sdn Bhd — Thegentlemen</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/thegentlemen/"/>
-    <id>tag:ransom.privtools.eu,2026-12-04:cea1a7870bec2d44</id>
-    <updated>2026-12-04T19:29:42Z</updated>
-    <summary>Thegentlemen listed Hino Motors Sales Sdn Bhd (Malaysia) on its leak site. Sector: Transportation.</summary>
-    <category term="Thegentlemen"/>
-  </entry>
-  <entry>
-    <title>TV9 Naveena — Thegentlemen</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/thegentlemen/"/>
-    <id>tag:ransom.privtools.eu,2026-12-04:76498e536ae0130c</id>
-    <updated>2026-12-04T19:29:21Z</updated>
-    <summary>Thegentlemen listed TV9 Naveena (India) on its leak site.</summary>
-    <category term="Thegentlemen"/>
-  </entry>
-  <entry>
-    <title>Starwood Furniture Indonesia — Thegentlemen</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/thegentlemen/"/>
-    <id>tag:ransom.privtools.eu,2026-12-04:0a9ce76c0e2cfc5b</id>
-    <updated>2026-12-04T19:29:00Z</updated>
-    <summary>Thegentlemen listed Starwood Furniture Indonesia (Indonesia) on its leak site. Sector: Manufacturing.</summary>
-    <category term="Thegentlemen"/>
-  </entry>
-  <entry>
-    <title>Sci-Bono Discovery Centre NPC — Thegentlemen</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/thegentlemen/"/>
-    <id>tag:ransom.privtools.eu,2026-12-04:eb141e734c7039e8</id>
-    <updated>2026-12-04T19:28:39Z</updated>
-    <summary>Thegentlemen listed Sci-Bono Discovery Centre NPC (South Africa) on its leak site. Sector: Education.</summary>
-    <category term="Thegentlemen"/>
-  </entry>
-  <entry>
-    <title>ozBeanz Pty Ltd — Thegentlemen</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/thegentlemen/"/>
-    <id>tag:ransom.privtools.eu,2026-12-04:19aab9028b869f70</id>
-    <updated>2026-12-04T19:28:19Z</updated>
-    <summary>Thegentlemen listed ozBeanz Pty Ltd (Australia) on its leak site. Sector: Retail &amp; E-Commerce.</summary>
-    <category term="Thegentlemen"/>
-  </entry>
-  <entry>
-    <title>Utah Partners for Health — Thegentlemen</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/thegentlemen/"/>
-    <id>tag:ransom.privtools.eu,2026-12-04:2ad0a4d2b6ce335e</id>
-    <updated>2026-12-04T19:27:58Z</updated>
-    <summary>Thegentlemen listed Utah Partners for Health (United States) on its leak site. Sector: Healthcare.</summary>
     <category term="Thegentlemen"/>
   </entry>
 </feed>
