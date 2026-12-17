@@ -18,7 +18,7 @@
   </url>
   <url>
     <loc>https://ransom.privtools.eu/group/qilin/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://ransom.privtools.eu/group/lockbit3/</loc>
@@ -81,6 +81,10 @@
     <lastmod>2025-02-01</lastmod>
   </url>
   <url>
+    <loc>https://ransom.privtools.eu/group/n0n/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
     <loc>https://ransom.privtools.eu/group/lockbit5/</loc>
     <lastmod>2026-12-15</lastmod>
   </url>
@@ -93,16 +97,12 @@
     <lastmod>2026-12-11</lastmod>
   </url>
   <url>
-    <loc>https://ransom.privtools.eu/group/n0n/</loc>
-    <lastmod>2026-12-16</lastmod>
-  </url>
-  <url>
     <loc>https://ransom.privtools.eu/group/nightspire/</loc>
     <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://ransom.privtools.eu/group/rhysida/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://ransom.privtools.eu/group/dispossessor/</loc>
@@ -126,7 +126,7 @@
   </url>
   <url>
     <loc>https://ransom.privtools.eu/group/silentransomgroup/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://ransom.privtools.eu/group/ransomhouse/</loc>
@@ -218,7 +218,7 @@
   </url>
   <url>
     <loc>https://ransom.privtools.eu/group/pear/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://ransom.privtools.eu/group/apt73/</loc>
@@ -338,11 +338,11 @@
   </url>
   <url>
     <loc>https://ransom.privtools.eu/group/metaencryptor/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://ransom.privtools.eu/group/m3rx/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://ransom.privtools.eu/group/warlock/</loc>
@@ -421,6 +421,10 @@
     <lastmod>2026-10-09</lastmod>
   </url>
   <url>
+    <loc>https://ransom.privtools.eu/group/ailock/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
     <loc>https://ransom.privtools.eu/group/gunra/</loc>
     <lastmod>2026-09-04</lastmod>
   </url>
@@ -435,10 +439,6 @@
   <url>
     <loc>https://ransom.privtools.eu/group/panzer/</loc>
     <lastmod>2026-11-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ransom.privtools.eu/group/ailock/</loc>
-    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ransom.privtools.eu/group/avoslocker/</loc>
@@ -769,6 +769,14 @@
     <lastmod>2025-07-01</lastmod>
   </url>
   <url>
+    <loc>https://ransom.privtools.eu/group/endzone/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://ransom.privtools.eu/group/gorgona/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
     <loc>https://ransom.privtools.eu/group/madliberator/</loc>
     <lastmod>2024-10-01</lastmod>
   </url>
@@ -793,10 +801,6 @@
     <lastmod>2026-07-26</lastmod>
   </url>
   <url>
-    <loc>https://ransom.privtools.eu/group/gorgona/</loc>
-    <lastmod>2026-12-16</lastmod>
-  </url>
-  <url>
     <loc>https://ransom.privtools.eu/group/netrunner/</loc>
     <lastmod>2026-11-26</lastmod>
   </url>
@@ -815,10 +819,6 @@
   <url>
     <loc>https://ransom.privtools.eu/group/blackout/</loc>
     <lastmod>2026-11-23</lastmod>
-  </url>
-  <url>
-    <loc>https://ransom.privtools.eu/group/endzone/</loc>
-    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://ransom.privtools.eu/group/freecivilian/</loc>
@@ -881,6 +881,10 @@
     <lastmod>2022-08-20</lastmod>
   </url>
   <url>
+    <loc>https://ransom.privtools.eu/group/sanguis/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
     <loc>https://ransom.privtools.eu/group/tempest/</loc>
     <lastmod>2026-12-16</lastmod>
   </url>
@@ -903,10 +907,6 @@
   <url>
     <loc>https://ransom.privtools.eu/group/redact/</loc>
     <lastmod>2026-11-05</lastmod>
-  </url>
-  <url>
-    <loc>https://ransom.privtools.eu/group/sanguis/</loc>
-    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://ransom.privtools.eu/group/umbra/</loc>
@@ -978,7 +978,7 @@
   </url>
   <url>
     <loc>https://ransom.privtools.eu/country/ae/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://ransom.privtools.eu/country/sg/</loc>
@@ -1074,11 +1074,11 @@
   </url>
   <url>
     <loc>https://ransom.privtools.eu/country/ie/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://ransom.privtools.eu/country/ru/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://ransom.privtools.eu/country/eg/</loc>
@@ -1094,7 +1094,7 @@
   </url>
   <url>
     <loc>https://ransom.privtools.eu/country/nz/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://ransom.privtools.eu/country/gr/</loc>
@@ -1330,7 +1330,7 @@
   </url>
   <url>
     <loc>https://ransom.privtools.eu/sector/government-defense/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://ransom.privtools.eu/sector/agriculture-and-food-production/</loc>
@@ -1342,6 +1342,6 @@
   </url>
   <url>
     <loc>https://ransom.privtools.eu/sector/hospitality/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
 </urlset>
