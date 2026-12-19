@@ -18,7 +18,7 @@
   </url>
   <url>
     <loc>https://ransom.privtools.eu/group/qilin/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://ransom.privtools.eu/group/lockbit3/</loc>
@@ -329,16 +329,16 @@
     <lastmod>2026-10-19</lastmod>
   </url>
   <url>
+    <loc>https://ransom.privtools.eu/group/metaencryptor/</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
     <loc>https://ransom.privtools.eu/group/aurora/</loc>
     <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://ransom.privtools.eu/group/orova/</loc>
     <lastmod>2026-12-13</lastmod>
-  </url>
-  <url>
-    <loc>https://ransom.privtools.eu/group/metaencryptor/</loc>
-    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://ransom.privtools.eu/group/emperador/</loc>
@@ -613,6 +613,10 @@
     <lastmod>2026-12-17</lastmod>
   </url>
   <url>
+    <loc>https://ransom.privtools.eu/group/barracuda/</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
     <loc>https://ransom.privtools.eu/group/kelvinsecurity/</loc>
     <lastmod>2022-05-24</lastmod>
   </url>
@@ -639,10 +643,6 @@
   <url>
     <loc>https://ransom.privtools.eu/group/werewolves/</loc>
     <lastmod>2024-03-13</lastmod>
-  </url>
-  <url>
-    <loc>https://ransom.privtools.eu/group/barracuda/</loc>
-    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://ransom.privtools.eu/group/kraken/</loc>
@@ -821,6 +821,10 @@
     <lastmod>2026-11-23</lastmod>
   </url>
   <url>
+    <loc>https://ransom.privtools.eu/group/falcon/</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
     <loc>https://ransom.privtools.eu/group/freecivilian/</loc>
     <lastmod>2022-12-31</lastmod>
   </url>
@@ -851,10 +855,6 @@
   <url>
     <loc>https://ransom.privtools.eu/group/shard/</loc>
     <lastmod>2026-12-13</lastmod>
-  </url>
-  <url>
-    <loc>https://ransom.privtools.eu/group/falcon/</loc>
-    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://ransom.privtools.eu/group/icarus/</loc>
@@ -905,10 +905,6 @@
     <lastmod>2026-12-05</lastmod>
   </url>
   <url>
-    <loc>https://ransom.privtools.eu/group/handsome-boy-hacking-club/</loc>
-    <lastmod>2026-12-19</lastmod>
-  </url>
-  <url>
     <loc>https://ransom.privtools.eu/group/redact/</loc>
     <lastmod>2026-11-05</lastmod>
   </url>
@@ -922,7 +918,7 @@
   </url>
   <url>
     <loc>https://ransom.privtools.eu/country/gb/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://ransom.privtools.eu/country/de/</loc>
@@ -958,7 +954,7 @@
   </url>
   <url>
     <loc>https://ransom.privtools.eu/country/mx/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://ransom.privtools.eu/country/jp/</loc>
@@ -966,7 +962,7 @@
   </url>
   <url>
     <loc>https://ransom.privtools.eu/country/ch/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://ransom.privtools.eu/country/tw/</loc>
@@ -1306,11 +1302,11 @@
   </url>
   <url>
     <loc>https://ransom.privtools.eu/sector/manufacturing/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://ransom.privtools.eu/sector/technology/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://ransom.privtools.eu/sector/healthcare/</loc>
@@ -1330,7 +1326,7 @@
   </url>
   <url>
     <loc>https://ransom.privtools.eu/sector/education/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://ransom.privtools.eu/sector/government-defense/</loc>
@@ -1338,11 +1334,11 @@
   </url>
   <url>
     <loc>https://ransom.privtools.eu/sector/agriculture-and-food-production/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://ransom.privtools.eu/sector/energy-utilities/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://ransom.privtools.eu/sector/hospitality/</loc>

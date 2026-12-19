@@ -5,12 +5,84 @@
   <link rel="self" type="application/atom+xml" href="https://ransom.privtools.eu/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
   <id>https://ransom.privtools.eu/</id>
-  <updated>2026-12-19T04:02:11Z</updated>
+  <updated>2026-12-19T13:20:46Z</updated>
   <author>
     <name>privtools</name>
     <uri>https://privtools.eu</uri>
   </author>
   <icon>https://ransom.privtools.eu/img/icon-192.png</icon>
+  <entry>
+    <title>Industrial Louvers, Inc. — Barracuda</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/barracuda/"/>
+    <id>tag:ransom.privtools.eu,2026-12-19:5eec38cb83524c60</id>
+    <updated>2026-12-19T13:20:46Z</updated>
+    <summary>Barracuda listed Industrial Louvers, Inc. (United States) on its leak site. Sector: Manufacturing.</summary>
+    <category term="Barracuda"/>
+  </entry>
+  <entry>
+    <title>ExteNet Systems — Qilin</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/qilin/"/>
+    <id>tag:ransom.privtools.eu,2026-12-19:c0e28ee42b3ccec5</id>
+    <updated>2026-12-19T13:14:48Z</updated>
+    <summary>Qilin listed ExteNet Systems (United States) on its leak site. Sector: Technology.</summary>
+    <category term="Qilin"/>
+  </entry>
+  <entry>
+    <title>Welgen One of Kentucky, LLC — Metaencryptor</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/metaencryptor/"/>
+    <id>tag:ransom.privtools.eu,2026-12-19:a2aa321eaead4abb</id>
+    <updated>2026-12-19T12:11:58Z</updated>
+    <summary>Metaencryptor listed Welgen One of Kentucky, LLC (United States) on its leak site. Sector: Agriculture and Food Production.</summary>
+    <category term="Metaencryptor"/>
+  </entry>
+  <entry>
+    <title>SolidCAM — Metaencryptor</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/metaencryptor/"/>
+    <id>tag:ransom.privtools.eu,2026-12-19:e730d03a9960b479</id>
+    <updated>2026-12-19T12:11:27Z</updated>
+    <summary>Metaencryptor listed SolidCAM (United States) on its leak site. Sector: Manufacturing.</summary>
+    <category term="Metaencryptor"/>
+  </entry>
+  <entry>
+    <title>Savills PLC — Metaencryptor</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/metaencryptor/"/>
+    <id>tag:ransom.privtools.eu,2026-12-19:1c99f3aa3f738e95</id>
+    <updated>2026-12-19T12:10:56Z</updated>
+    <summary>Metaencryptor listed Savills PLC (United Kingdom) on its leak site. Sector: Professional Services.</summary>
+    <category term="Metaencryptor"/>
+  </entry>
+  <entry>
+    <title>MSU Billings Foundation — Metaencryptor</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/metaencryptor/"/>
+    <id>tag:ransom.privtools.eu,2026-12-19:2eae007e024a16fc</id>
+    <updated>2026-12-19T12:10:25Z</updated>
+    <summary>Metaencryptor listed MSU Billings Foundation (United States) on its leak site. Sector: Education.</summary>
+    <category term="Metaencryptor"/>
+  </entry>
+  <entry>
+    <title>Beetmann — Metaencryptor</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/metaencryptor/"/>
+    <id>tag:ransom.privtools.eu,2026-12-19:8db73d1539e2330b</id>
+    <updated>2026-12-19T12:09:53Z</updated>
+    <summary>Metaencryptor listed Beetmann (Mexico) on its leak site.</summary>
+    <category term="Metaencryptor"/>
+  </entry>
+  <entry>
+    <title>Hilcorp Energy Company — Falcon</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/falcon/"/>
+    <id>tag:ransom.privtools.eu,2026-12-19:042ad394c31d44e9</id>
+    <updated>2026-12-19T09:24:47Z</updated>
+    <summary>Falcon listed Hilcorp Energy Company (United States) on its leak site. Sector: Energy &amp; Utilities.</summary>
+    <category term="Falcon"/>
+  </entry>
+  <entry>
+    <title>Transocean Ltd — Falcon</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/falcon/"/>
+    <id>tag:ransom.privtools.eu,2026-12-19:6b460ea6acecb435</id>
+    <updated>2026-12-19T09:23:55Z</updated>
+    <summary>Falcon listed Transocean Ltd (Switzerland) on its leak site. Sector: Energy &amp; Utilities.</summary>
+    <category term="Falcon"/>
+  </entry>
   <entry>
     <title>USPS — Sample Pack (10 datasets) — TheCabal</title>
     <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
@@ -34,14 +106,6 @@
     <updated>2026-12-19T02:51:58Z</updated>
     <summary>EndZone listed UCA General Insurance Services, Inc. (Philippines) on its leak site. Sector: Financial Services.</summary>
     <category term="EndZone"/>
-  </entry>
-  <entry>
-    <title>Redacted — Handsome Boy Hacking Club</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/handsome-boy-hacking-club/"/>
-    <id>tag:ransom.privtools.eu,2026-12-19:c87e7ce936372e6f</id>
-    <updated>2026-12-19T00:24:18Z</updated>
-    <summary>Handsome Boy Hacking Club listed Redacted on its leak site.</summary>
-    <category term="Handsome Boy Hacking Club"/>
   </entry>
   <entry>
     <title>MERCURY DRUG CORPORATION — Tempest</title>
@@ -101,7 +165,7 @@
   </entry>
   <entry>
     <title>VAST Data — Handsome Boy Hacking Club</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/handsome-boy-hacking-club/"/>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
     <id>tag:ransom.privtools.eu,2026-12-18:1de9f027a844b287</id>
     <updated>2026-12-18T13:23:16Z</updated>
     <summary>Handsome Boy Hacking Club listed VAST Data (Israel) on its leak site. Sector: Technology.</summary>
@@ -346,69 +410,5 @@
     <updated>2026-12-18T01:10:16Z</updated>
     <summary>Medusalocker listed Iti on its leak site. Sector: Government &amp; Defense.</summary>
     <category term="Medusalocker"/>
-  </entry>
-  <entry>
-    <title>bacamak — Medusalocker</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/medusalocker/"/>
-    <id>tag:ransom.privtools.eu,2026-12-17:c5f4387cd9d0b9b9</id>
-    <updated>2026-12-17T22:44:17Z</updated>
-    <summary>Medusalocker listed bacamak on its leak site.</summary>
-    <category term="Medusalocker"/>
-  </entry>
-  <entry>
-    <title>Blackstone — Emperador</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/emperador/"/>
-    <id>tag:ransom.privtools.eu,2026-12-17:8d34ce2c23523ac0</id>
-    <updated>2026-12-17T22:24:00Z</updated>
-    <summary>Emperador listed Blackstone (United States) on its leak site. Sector: Financial Services.</summary>
-    <category term="Emperador"/>
-  </entry>
-  <entry>
-    <title>eToro — Emperador</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/emperador/"/>
-    <id>tag:ransom.privtools.eu,2026-12-17:04d671719a5830a3</id>
-    <updated>2026-12-17T22:23:24Z</updated>
-    <summary>Emperador listed eToro (Cyprus) on its leak site. Sector: Financial Services.</summary>
-    <category term="Emperador"/>
-  </entry>
-  <entry>
-    <title>Chainstack — Emperador</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/emperador/"/>
-    <id>tag:ransom.privtools.eu,2026-12-17:1f23121b650bcca9</id>
-    <updated>2026-12-17T22:22:47Z</updated>
-    <summary>Emperador listed Chainstack (Singapore) on its leak site. Sector: Technology.</summary>
-    <category term="Emperador"/>
-  </entry>
-  <entry>
-    <title>Bain Capital — Emperador</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/emperador/"/>
-    <id>tag:ransom.privtools.eu,2026-12-17:f9498215369df555</id>
-    <updated>2026-12-17T22:22:09Z</updated>
-    <summary>Emperador listed Bain Capital (United States) on its leak site. Sector: Financial Services.</summary>
-    <category term="Emperador"/>
-  </entry>
-  <entry>
-    <title>bakazac — Medusalocker</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/medusalocker/"/>
-    <id>tag:ransom.privtools.eu,2026-12-17:017df70242768107</id>
-    <updated>2026-12-17T22:14:08Z</updated>
-    <summary>Medusalocker listed bakazac on its leak site.</summary>
-    <category term="Medusalocker"/>
-  </entry>
-  <entry>
-    <title>Brasbol Alto Da Gloria — Medusalocker</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/medusalocker/"/>
-    <id>tag:ransom.privtools.eu,2026-12-17:22cdf187b088cabf</id>
-    <updated>2026-12-17T22:13:37Z</updated>
-    <summary>Medusalocker listed Brasbol Alto Da Gloria (Brazil) on its leak site. Sector: Agriculture and Food Production.</summary>
-    <category term="Medusalocker"/>
-  </entry>
-  <entry>
-    <title>Paycheck Advance — Qilin</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/qilin/"/>
-    <id>tag:ransom.privtools.eu,2026-12-17:5aebbe9f43eb3f81</id>
-    <updated>2026-12-17T20:50:41Z</updated>
-    <summary>Qilin listed Paycheck Advance (United States) on its leak site. Sector: Financial Services.</summary>
-    <category term="Qilin"/>
   </entry>
 </feed>
