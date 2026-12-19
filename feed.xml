@@ -5,12 +5,92 @@
   <link rel="self" type="application/atom+xml" href="https://ransom.privtools.eu/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
   <id>https://ransom.privtools.eu/</id>
-  <updated>2026-12-18T14:20:26Z</updated>
+  <updated>2026-12-19T04:02:11Z</updated>
   <author>
     <name>privtools</name>
     <uri>https://privtools.eu</uri>
   </author>
   <icon>https://ransom.privtools.eu/img/icon-192.png</icon>
+  <entry>
+    <title>USPS — Sample Pack (10 datasets) — TheCabal</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
+    <id>tag:ransom.privtools.eu,2026-12-19:21a906460b4fbbdd</id>
+    <updated>2026-12-19T04:02:11Z</updated>
+    <summary>TheCabal listed USPS — Sample Pack (10 datasets) (United States) on its leak site. Sector: Government &amp; Defense.</summary>
+    <category term="TheCabal"/>
+  </entry>
+  <entry>
+    <title>Banlaw.com — EndZone</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/endzone/"/>
+    <id>tag:ransom.privtools.eu,2026-12-19:67c8a7984675f9e4</id>
+    <updated>2026-12-19T02:52:18Z</updated>
+    <summary>EndZone listed Banlaw.com (Australia) on its leak site. Sector: Professional Services.</summary>
+    <category term="EndZone"/>
+  </entry>
+  <entry>
+    <title>UCA General Insurance Services, Inc. — EndZone</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/endzone/"/>
+    <id>tag:ransom.privtools.eu,2026-12-19:1f4faf8a4e310792</id>
+    <updated>2026-12-19T02:51:58Z</updated>
+    <summary>EndZone listed UCA General Insurance Services, Inc. (Philippines) on its leak site. Sector: Financial Services.</summary>
+    <category term="EndZone"/>
+  </entry>
+  <entry>
+    <title>Redacted — Handsome Boy Hacking Club</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/handsome-boy-hacking-club/"/>
+    <id>tag:ransom.privtools.eu,2026-12-19:c87e7ce936372e6f</id>
+    <updated>2026-12-19T00:24:18Z</updated>
+    <summary>Handsome Boy Hacking Club listed Redacted on its leak site.</summary>
+    <category term="Handsome Boy Hacking Club"/>
+  </entry>
+  <entry>
+    <title>MERCURY DRUG CORPORATION — Tempest</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/tempest/"/>
+    <id>tag:ransom.privtools.eu,2026-12-18:c885db0d5654b7b4</id>
+    <updated>2026-12-18T22:04:28Z</updated>
+    <summary>Tempest listed MERCURY DRUG CORPORATION (Philippines) on its leak site. Sector: Retail &amp; E-Commerce.</summary>
+    <category term="Tempest"/>
+  </entry>
+  <entry>
+    <title>AidKit — Rhysida</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/rhysida/"/>
+    <id>tag:ransom.privtools.eu,2026-12-18:d93d087f75ea4fe7</id>
+    <updated>2026-12-18T21:17:30Z</updated>
+    <summary>Rhysida listed AidKit on its leak site. Sector: Healthcare.</summary>
+    <category term="Rhysida"/>
+  </entry>
+  <entry>
+    <title>Levitt-Safety — Rhysida</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/rhysida/"/>
+    <id>tag:ransom.privtools.eu,2026-12-18:267e6dd15f0b8e0b</id>
+    <updated>2026-12-18T21:16:57Z</updated>
+    <summary>Rhysida listed Levitt-Safety (Canada) on its leak site. Sector: Manufacturing.</summary>
+    <category term="Rhysida"/>
+  </entry>
+  <entry>
+    <title>Carlsberg Polska — Alduin</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/alduin/"/>
+    <id>tag:ransom.privtools.eu,2026-12-18:9e0f9d3556eebfd8</id>
+    <updated>2026-12-18T20:50:45Z</updated>
+    <summary>Alduin listed Carlsberg Polska (Poland) on its leak site. Sector: Hospitality.</summary>
+    <category term="Alduin"/>
+  </entry>
+  <entry>
+    <title>Chiomenti — 2027 Dataleaks</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/2027-dataleaks/"/>
+    <id>tag:ransom.privtools.eu,2026-12-18:8f41a2ce0db27bdb</id>
+    <updated>2026-12-18T20:50:22Z</updated>
+    <summary>2027 Dataleaks listed Chiomenti (Italy) on its leak site. Sector: Professional Services.</summary>
+    <category term="2027 Dataleaks"/>
+  </entry>
+  <entry>
+    <title>City And County Of Honolulu — Shiba</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
+    <id>tag:ransom.privtools.eu,2026-12-18:051fe7ca56a33723</id>
+    <updated>2026-12-18T17:15:38Z</updated>
+    <summary>Shiba listed City And County Of Honolulu (United States) on its leak site. Sector: Government &amp; Defense.</summary>
+    <category term="Shiba"/>
+  </entry>
   <entry>
     <title>iqvia.com — 2027 Dataleaks</title>
     <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/2027-dataleaks/"/>
@@ -21,7 +101,7 @@
   </entry>
   <entry>
     <title>VAST Data — Handsome Boy Hacking Club</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/handsome-boy-hacking-club/"/>
     <id>tag:ransom.privtools.eu,2026-12-18:1de9f027a844b287</id>
     <updated>2026-12-18T13:23:16Z</updated>
     <summary>Handsome Boy Hacking Club listed VAST Data (Israel) on its leak site. Sector: Technology.</summary>
@@ -330,85 +410,5 @@
     <updated>2026-12-17T20:50:41Z</updated>
     <summary>Qilin listed Paycheck Advance (United States) on its leak site. Sector: Financial Services.</summary>
     <category term="Qilin"/>
-  </entry>
-  <entry>
-    <title>Hallcon — Qilin</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/qilin/"/>
-    <id>tag:ransom.privtools.eu,2026-12-17:f2a746ac21e43fbe</id>
-    <updated>2026-12-17T20:50:04Z</updated>
-    <summary>Qilin listed Hallcon (United States) on its leak site. Sector: Transportation.</summary>
-    <category term="Qilin"/>
-  </entry>
-  <entry>
-    <title>MTW Solutions — Play</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/play/"/>
-    <id>tag:ransom.privtools.eu,2026-12-17:c1d10d28fe615547</id>
-    <updated>2026-12-17T20:49:25Z</updated>
-    <summary>Play listed MTW Solutions (Germany) on its leak site.</summary>
-    <category term="Play"/>
-  </entry>
-  <entry>
-    <title>Tridus — Play</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/play/"/>
-    <id>tag:ransom.privtools.eu,2026-12-17:5df3c28d3f323f30</id>
-    <updated>2026-12-17T20:48:52Z</updated>
-    <summary>Play listed Tridus on its leak site. Sector: Technology.</summary>
-    <category term="Play"/>
-  </entry>
-  <entry>
-    <title>eGain — Play</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/play/"/>
-    <id>tag:ransom.privtools.eu,2026-12-17:2daddab362eb06a1</id>
-    <updated>2026-12-17T20:48:18Z</updated>
-    <summary>Play listed eGain (United States) on its leak site. Sector: Technology.</summary>
-    <category term="Play"/>
-  </entry>
-  <entry>
-    <title>SLM Facilities — Play</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/play/"/>
-    <id>tag:ransom.privtools.eu,2026-12-17:318aad7dcf872c6e</id>
-    <updated>2026-12-17T20:47:44Z</updated>
-    <summary>Play listed SLM Facilities (United Kingdom) on its leak site. Sector: Professional Services.</summary>
-    <category term="Play"/>
-  </entry>
-  <entry>
-    <title>U*** F*** — Netrunner</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/netrunner/"/>
-    <id>tag:ransom.privtools.eu,2026-12-17:18e411f7b9de35f6</id>
-    <updated>2026-12-17T20:46:52Z</updated>
-    <summary>Netrunner listed U*** F*** (India) on its leak site.</summary>
-    <category term="Netrunner"/>
-  </entry>
-  <entry>
-    <title>baiayag — Medusalocker</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/medusalocker/"/>
-    <id>tag:ransom.privtools.eu,2026-12-17:32a31eefdedd6b43</id>
-    <updated>2026-12-17T20:46:13Z</updated>
-    <summary>Medusalocker listed baiayag on its leak site.</summary>
-    <category term="Medusalocker"/>
-  </entry>
-  <entry>
-    <title>Goods And Services Network Gstn — Medusalocker</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/medusalocker/"/>
-    <id>tag:ransom.privtools.eu,2026-12-17:37f4578875005fa7</id>
-    <updated>2026-12-17T18:48:45Z</updated>
-    <summary>Medusalocker listed Goods And Services Network Gstn (India) on its leak site.</summary>
-    <category term="Medusalocker"/>
-  </entry>
-  <entry>
-    <title>lonsmith.com — Lockbit5</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/lockbit5/"/>
-    <id>tag:ransom.privtools.eu,2026-12-17:82690bc531b59f64</id>
-    <updated>2026-12-17T17:43:19Z</updated>
-    <summary>Lockbit5 listed lonsmith.com (United Kingdom) on its leak site.</summary>
-    <category term="Lockbit5"/>
-  </entry>
-  <entry>
-    <title>mommyhappy.com — Lockbit5</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/lockbit5/"/>
-    <id>tag:ransom.privtools.eu,2026-12-17:ec5d4f42e67b0386</id>
-    <updated>2026-12-17T17:42:39Z</updated>
-    <summary>Lockbit5 listed mommyhappy.com on its leak site. Sector: Retail &amp; E-Commerce.</summary>
-    <category term="Lockbit5"/>
   </entry>
 </feed>
