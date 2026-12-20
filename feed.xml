@@ -5,12 +5,140 @@
   <link rel="self" type="application/atom+xml" href="https://ransom.privtools.eu/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
   <id>https://ransom.privtools.eu/</id>
-  <updated>2026-12-19T13:20:46Z</updated>
+  <updated>2026-12-20T02:22:51Z</updated>
   <author>
     <name>privtools</name>
     <uri>https://privtools.eu</uri>
   </author>
   <icon>https://ransom.privtools.eu/img/icon-192.png</icon>
+  <entry>
+    <title>GoJitsu — Emperador</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/emperador/"/>
+    <id>tag:ransom.privtools.eu,2026-12-20:6a0b373912caaf7a</id>
+    <updated>2026-12-20T02:22:51Z</updated>
+    <summary>Emperador listed GoJitsu on its leak site. Sector: Transportation.</summary>
+    <category term="Emperador"/>
+  </entry>
+  <entry>
+    <title>ISCKSA — Sanguis</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/sanguis/"/>
+    <id>tag:ransom.privtools.eu,2026-12-19:e49fb50d7abbd309</id>
+    <updated>2026-12-19T23:31:46Z</updated>
+    <summary>Sanguis listed ISCKSA on its leak site.</summary>
+    <category term="Sanguis"/>
+  </entry>
+  <entry>
+    <title>NAZIH GROUP — Sanguis</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/sanguis/"/>
+    <id>tag:ransom.privtools.eu,2026-12-19:c711fc0a8a29c8a0</id>
+    <updated>2026-12-19T23:31:10Z</updated>
+    <summary>Sanguis listed NAZIH GROUP (United Arab Emirates) on its leak site.</summary>
+    <category term="Sanguis"/>
+  </entry>
+  <entry>
+    <title>CIRSA — Sanguis</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/sanguis/"/>
+    <id>tag:ransom.privtools.eu,2026-12-19:e5dc0580e4b9182b</id>
+    <updated>2026-12-19T23:30:23Z</updated>
+    <summary>Sanguis listed CIRSA (Spain) on its leak site. Sector: Hospitality.</summary>
+    <category term="Sanguis"/>
+  </entry>
+  <entry>
+    <title>Office Public de l&#39;Habitat d&#39;Aubervilliers — Qilin</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/qilin/"/>
+    <id>tag:ransom.privtools.eu,2026-12-19:3d2c2ff0d7829115</id>
+    <updated>2026-12-19T23:16:24Z</updated>
+    <summary>Qilin listed Office Public de l&#39;Habitat d&#39;Aubervilliers (France) on its leak site.</summary>
+    <category term="Qilin"/>
+  </entry>
+  <entry>
+    <title>Brady — Shiba</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/shiba/"/>
+    <id>tag:ransom.privtools.eu,2026-12-19:b1de849e23952b10</id>
+    <updated>2026-12-19T22:27:06Z</updated>
+    <summary>Shiba listed Brady (United States) on its leak site. Sector: Manufacturing.</summary>
+    <category term="Shiba"/>
+  </entry>
+  <entry>
+    <title>Kimai Valais — Ven0m</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/ven0m/"/>
+    <id>tag:ransom.privtools.eu,2026-12-19:2e72e30cd67372b2</id>
+    <updated>2026-12-19T22:15:26Z</updated>
+    <summary>Ven0m listed Kimai Valais (Switzerland) on its leak site.</summary>
+    <category term="Ven0m"/>
+  </entry>
+  <entry>
+    <title>BTEE Airport Leak — Ven0m</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/ven0m/"/>
+    <id>tag:ransom.privtools.eu,2026-12-19:a7ab652b517ae95e</id>
+    <updated>2026-12-19T21:18:59Z</updated>
+    <summary>Ven0m listed BTEE Airport Leak (Switzerland) on its leak site. Sector: Transportation.</summary>
+    <category term="Ven0m"/>
+  </entry>
+  <entry>
+    <title>Letunnel.com — Ven0m</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/ven0m/"/>
+    <id>tag:ransom.privtools.eu,2026-12-19:8ee43a982e7161d1</id>
+    <updated>2026-12-19T21:18:38Z</updated>
+    <summary>Ven0m listed Letunnel.com (Switzerland) on its leak site. Sector: Technology.</summary>
+    <category term="Ven0m"/>
+  </entry>
+  <entry>
+    <title>City of Liddes — Ven0m</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/ven0m/"/>
+    <id>tag:ransom.privtools.eu,2026-12-19:e0f5d1cf284cc253</id>
+    <updated>2026-12-19T21:18:18Z</updated>
+    <summary>Ven0m listed City of Liddes (Switzerland) on its leak site. Sector: Government &amp; Defense.</summary>
+    <category term="Ven0m"/>
+  </entry>
+  <entry>
+    <title>Valais State Employee Union — Ven0m</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/ven0m/"/>
+    <id>tag:ransom.privtools.eu,2026-12-19:19aae01f10dc75af</id>
+    <updated>2026-12-19T21:17:58Z</updated>
+    <summary>Ven0m listed Valais State Employee Union (Switzerland) on its leak site. Sector: Government &amp; Defense.</summary>
+    <category term="Ven0m"/>
+  </entry>
+  <entry>
+    <title>JMCO Full Festivals — Ven0m</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/ven0m/"/>
+    <id>tag:ransom.privtools.eu,2026-12-19:a7f2fc590f365ac9</id>
+    <updated>2026-12-19T20:36:27Z</updated>
+    <summary>Ven0m listed JMCO Full Festivals (Switzerland) on its leak site. Sector: Hospitality.</summary>
+    <category term="Ven0m"/>
+  </entry>
+  <entry>
+    <title>Towa Elex Co., Ltd. — Blacknevas</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/blacknevas/"/>
+    <id>tag:ransom.privtools.eu,2026-12-19:25480406dc12ebb9</id>
+    <updated>2026-12-19T20:19:56Z</updated>
+    <summary>Blacknevas listed Towa Elex Co., Ltd. (Japan) on its leak site. Sector: Manufacturing.</summary>
+    <category term="Blacknevas"/>
+  </entry>
+  <entry>
+    <title>B P International — Blacknevas</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/blacknevas/"/>
+    <id>tag:ransom.privtools.eu,2026-12-19:2ec8fd48b50fd3e2</id>
+    <updated>2026-12-19T20:19:13Z</updated>
+    <summary>Blacknevas listed B P International (United Kingdom) on its leak site. Sector: Energy &amp; Utilities.</summary>
+    <category term="Blacknevas"/>
+  </entry>
+  <entry>
+    <title>W_______ Law Firm — Sub-Rosa</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
+    <id>tag:ransom.privtools.eu,2026-12-19:0f3dc808cd62db9b</id>
+    <updated>2026-12-19T20:16:16Z</updated>
+    <summary>Sub-Rosa listed W_______ Law Firm on its leak site. Sector: Professional Services.</summary>
+    <category term="Sub-Rosa"/>
+  </entry>
+  <entry>
+    <title>Cens — Ven0m</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/ven0m/"/>
+    <id>tag:ransom.privtools.eu,2026-12-19:6a1e920fa2677e14</id>
+    <updated>2026-12-19T15:13:53Z</updated>
+    <summary>Ven0m listed Cens (Switzerland) on its leak site.</summary>
+    <category term="Ven0m"/>
+  </entry>
   <entry>
     <title>Industrial Louvers, Inc. — Barracuda</title>
     <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/barracuda/"/>
@@ -149,7 +277,7 @@
   </entry>
   <entry>
     <title>City And County Of Honolulu — Shiba</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/shiba/"/>
     <id>tag:ransom.privtools.eu,2026-12-18:051fe7ca56a33723</id>
     <updated>2026-12-18T17:15:38Z</updated>
     <summary>Shiba listed City And County Of Honolulu (United States) on its leak site. Sector: Government &amp; Defense.</summary>
@@ -281,134 +409,6 @@
     <id>tag:ransom.privtools.eu,2026-12-18:461bfb3b4ec581f9</id>
     <updated>2026-12-18T07:30:47Z</updated>
     <summary>Medusalocker listed Ibercaja Banco S.A (Spain) on its leak site. Sector: Financial Services.</summary>
-    <category term="Medusalocker"/>
-  </entry>
-  <entry>
-    <title>kreiskrankenhaus-greiz.de — Incransom</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/incransom/"/>
-    <id>tag:ransom.privtools.eu,2026-12-18:e6c5c01809deae64</id>
-    <updated>2026-12-18T06:38:47Z</updated>
-    <summary>Incransom listed kreiskrankenhaus-greiz.de (Germany) on its leak site. Sector: Healthcare.</summary>
-    <category term="Incransom"/>
-  </entry>
-  <entry>
-    <title>TeamInc — Vortex</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/vortex/"/>
-    <id>tag:ransom.privtools.eu,2026-12-18:a7bbf393f48e8c89</id>
-    <updated>2026-12-18T06:25:36Z</updated>
-    <summary>Vortex listed TeamInc on its leak site.</summary>
-    <category term="Vortex"/>
-  </entry>
-  <entry>
-    <title>Caliburn — Vortex</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/vortex/"/>
-    <id>tag:ransom.privtools.eu,2026-12-18:baa097b95d050828</id>
-    <updated>2026-12-18T06:25:01Z</updated>
-    <summary>Vortex listed Caliburn on its leak site. Sector: Government &amp; Defense.</summary>
-    <category term="Vortex"/>
-  </entry>
-  <entry>
-    <title>J G Combate Comercio Varejista De Moveis — Medusalocker</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/medusalocker/"/>
-    <id>tag:ransom.privtools.eu,2026-12-18:58b3ac2c1adcd84c</id>
-    <updated>2026-12-18T06:12:03Z</updated>
-    <summary>Medusalocker listed J G Combate Comercio Varejista De Moveis (Brazil) on its leak site. Sector: Retail &amp; E-Commerce.</summary>
-    <category term="Medusalocker"/>
-  </entry>
-  <entry>
-    <title>bajagac — Medusalocker</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/medusalocker/"/>
-    <id>tag:ransom.privtools.eu,2026-12-18:68c3e134ad8822a1</id>
-    <updated>2026-12-18T03:13:04Z</updated>
-    <summary>Medusalocker listed bajagac on its leak site.</summary>
-    <category term="Medusalocker"/>
-  </entry>
-  <entry>
-    <title>AECID = Spanish Agency for International Development Cooperation (AECID) El Salvador Offic... — HYFLOCK</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/hyflock/"/>
-    <id>tag:ransom.privtools.eu,2026-12-18:e17f34204bcf40e1</id>
-    <updated>2026-12-18T02:22:01Z</updated>
-    <summary>HYFLOCK listed AECID = Spanish Agency for International Development Cooperation (AECID) El Salvador Offic... (Spain) on its leak site. Sector: Government &amp; Defense.</summary>
-    <category term="HYFLOCK"/>
-  </entry>
-  <entry>
-    <title>Wi_____ Law Firm — Sub-Rosa</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
-    <id>tag:ransom.privtools.eu,2026-12-18:8221320dbec69b17</id>
-    <updated>2026-12-18T01:27:22Z</updated>
-    <summary>Sub-Rosa listed Wi_____ Law Firm on its leak site. Sector: Professional Services.</summary>
-    <category term="Sub-Rosa"/>
-  </entry>
-  <entry>
-    <title>Pepsi-Cola Products Philippines, Inc. (PCPPI) — SoulGroup</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/soulgroup/"/>
-    <id>tag:ransom.privtools.eu,2026-12-18:22e9abafa9aaa6bf</id>
-    <updated>2026-12-18T01:26:59Z</updated>
-    <summary>SoulGroup listed Pepsi-Cola Products Philippines, Inc. (PCPPI) (Philippines) on its leak site. Sector: Manufacturing.</summary>
-    <category term="SoulGroup"/>
-  </entry>
-  <entry>
-    <title>Tectone Global İthalat İhracat ve Pazarlama A.Ş. — Nightspire</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/nightspire/"/>
-    <id>tag:ransom.privtools.eu,2026-12-18:5306894e9f859a4b</id>
-    <updated>2026-12-18T01:13:17Z</updated>
-    <summary>Nightspire listed Tectone Global İthalat İhracat ve Pazarlama A.Ş. (Turkey) on its leak site. Sector: Manufacturing.</summary>
-    <category term="Nightspire"/>
-  </entry>
-  <entry>
-    <title>Runergy USA Inc. — Nightspire</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/nightspire/"/>
-    <id>tag:ransom.privtools.eu,2026-12-18:2c146fb7192a8bb5</id>
-    <updated>2026-12-18T01:12:56Z</updated>
-    <summary>Nightspire listed Runergy USA Inc. (United States) on its leak site. Sector: Energy &amp; Utilities.</summary>
-    <category term="Nightspire"/>
-  </entry>
-  <entry>
-    <title>I&amp;M Machine &amp; Fabrication Corp — Nightspire</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/nightspire/"/>
-    <id>tag:ransom.privtools.eu,2026-12-18:ec08ae7ecebda185</id>
-    <updated>2026-12-18T01:12:36Z</updated>
-    <summary>Nightspire listed I&amp;M Machine &amp; Fabrication Corp (United States) on its leak site. Sector: Manufacturing.</summary>
-    <category term="Nightspire"/>
-  </entry>
-  <entry>
-    <title>EMG3 LLC — Nightspire</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/nightspire/"/>
-    <id>tag:ransom.privtools.eu,2026-12-18:0e60afdc46c85a72</id>
-    <updated>2026-12-18T01:12:13Z</updated>
-    <summary>Nightspire listed EMG3 LLC (United States) on its leak site.</summary>
-    <category term="Nightspire"/>
-  </entry>
-  <entry>
-    <title>MGRM Pinnacle, Inc — Nightspire</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/nightspire/"/>
-    <id>tag:ransom.privtools.eu,2026-12-18:3b6a52c5e783d298</id>
-    <updated>2026-12-18T01:11:54Z</updated>
-    <summary>Nightspire listed MGRM Pinnacle, Inc (United States) on its leak site. Sector: Professional Services.</summary>
-    <category term="Nightspire"/>
-  </entry>
-  <entry>
-    <title>Heller, maas, Moro &amp; Magill Co., LPA — Nightspire</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/nightspire/"/>
-    <id>tag:ransom.privtools.eu,2026-12-18:f332823c73f46206</id>
-    <updated>2026-12-18T01:11:34Z</updated>
-    <summary>Nightspire listed Heller, maas, Moro &amp; Magill Co., LPA (United States) on its leak site. Sector: Professional Services.</summary>
-    <category term="Nightspire"/>
-  </entry>
-  <entry>
-    <title>Hom Master Equipamentos De Seguranca Ltda — Medusalocker</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/medusalocker/"/>
-    <id>tag:ransom.privtools.eu,2026-12-18:5670e92fda3c8a97</id>
-    <updated>2026-12-18T01:10:47Z</updated>
-    <summary>Medusalocker listed Hom Master Equipamentos De Seguranca Ltda (Brazil) on its leak site. Sector: Manufacturing.</summary>
-    <category term="Medusalocker"/>
-  </entry>
-  <entry>
-    <title>Iti — Medusalocker</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/medusalocker/"/>
-    <id>tag:ransom.privtools.eu,2026-12-18:fffeed1b719c55ab</id>
-    <updated>2026-12-18T01:10:16Z</updated>
-    <summary>Medusalocker listed Iti on its leak site. Sector: Government &amp; Defense.</summary>
     <category term="Medusalocker"/>
   </entry>
 </feed>
