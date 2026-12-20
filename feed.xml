@@ -5,12 +5,92 @@
   <link rel="self" type="application/atom+xml" href="https://ransom.privtools.eu/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
   <id>https://ransom.privtools.eu/</id>
-  <updated>2026-12-20T02:22:51Z</updated>
+  <updated>2026-12-20T13:51:57Z</updated>
   <author>
     <name>privtools</name>
     <uri>https://privtools.eu</uri>
   </author>
   <icon>https://ransom.privtools.eu/img/icon-192.png</icon>
+  <entry>
+    <title>Rocky View County — Barracuda</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/barracuda/"/>
+    <id>tag:ransom.privtools.eu,2026-12-20:b728b4c1b26343a7</id>
+    <updated>2026-12-20T13:51:57Z</updated>
+    <summary>Barracuda listed Rocky View County (Canada) on its leak site. Sector: Government &amp; Defense.</summary>
+    <category term="Barracuda"/>
+  </entry>
+  <entry>
+    <title>Standish-Sterling Community Schools — Barracuda</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/barracuda/"/>
+    <id>tag:ransom.privtools.eu,2026-12-20:278831ddab9f053f</id>
+    <updated>2026-12-20T13:51:25Z</updated>
+    <summary>Barracuda listed Standish-Sterling Community Schools (United States) on its leak site. Sector: Education.</summary>
+    <category term="Barracuda"/>
+  </entry>
+  <entry>
+    <title>Barton Kramer Inc. — Barracuda</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/barracuda/"/>
+    <id>tag:ransom.privtools.eu,2026-12-20:c2efa998d1dc4eb9</id>
+    <updated>2026-12-20T13:50:54Z</updated>
+    <summary>Barracuda listed Barton Kramer Inc. (United States) on its leak site.</summary>
+    <category term="Barracuda"/>
+  </entry>
+  <entry>
+    <title>HOY-VOY: Driving Education Platform — Kazu</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/kazu/"/>
+    <id>tag:ransom.privtools.eu,2026-12-20:01383c52f568cd98</id>
+    <updated>2026-12-20T13:39:05Z</updated>
+    <summary>Kazu listed HOY-VOY: Driving Education Platform (Spain) on its leak site. Sector: Education.</summary>
+    <category term="Kazu"/>
+  </entry>
+  <entry>
+    <title>catalyst.com — Lockbit5</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/lockbit5/"/>
+    <id>tag:ransom.privtools.eu,2026-12-20:0550972c80ad9cbc</id>
+    <updated>2026-12-20T11:46:59Z</updated>
+    <summary>Lockbit5 listed catalyst.com on its leak site. Sector: Technology.</summary>
+    <category term="Lockbit5"/>
+  </entry>
+  <entry>
+    <title>Zalutsky &amp; Pinski, Ltd — Pear</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/pear/"/>
+    <id>tag:ransom.privtools.eu,2026-12-20:9da70dcfcea7353c</id>
+    <updated>2026-12-20T11:14:37Z</updated>
+    <summary>Pear listed Zalutsky &amp; Pinski, Ltd (United States) on its leak site.</summary>
+    <category term="Pear"/>
+  </entry>
+  <entry>
+    <title>Hotel Central GmbH — Rhysida</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/rhysida/"/>
+    <id>tag:ransom.privtools.eu,2026-12-20:bfb309f650d85d45</id>
+    <updated>2026-12-20T10:09:50Z</updated>
+    <summary>Rhysida listed Hotel Central GmbH (Austria) on its leak site. Sector: Hospitality.</summary>
+    <category term="Rhysida"/>
+  </entry>
+  <entry>
+    <title>scigage — Incransom</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/incransom/"/>
+    <id>tag:ransom.privtools.eu,2026-12-20:47a8da2d1d977346</id>
+    <updated>2026-12-20T07:15:12Z</updated>
+    <summary>Incransom listed scigage (United States) on its leak site. Sector: Technology.</summary>
+    <category term="Incransom"/>
+  </entry>
+  <entry>
+    <title>Bolttech — Syntax</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
+    <id>tag:ransom.privtools.eu,2026-12-20:b0f98d87f9913007</id>
+    <updated>2026-12-20T06:30:15Z</updated>
+    <summary>Syntax listed Bolttech (Singapore) on its leak site. Sector: Financial Services.</summary>
+    <category term="Syntax"/>
+  </entry>
+  <entry>
+    <title>MC Real Estate Investments — Panzer</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/panzer/"/>
+    <id>tag:ransom.privtools.eu,2026-12-20:04ee6e89c6c17128</id>
+    <updated>2026-12-20T05:55:23Z</updated>
+    <summary>Panzer listed MC Real Estate Investments on its leak site.</summary>
+    <category term="Panzer"/>
+  </entry>
   <entry>
     <title>GoJitsu — Emperador</title>
     <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/emperador/"/>
@@ -330,85 +410,5 @@
     <updated>2026-12-18T08:33:24Z</updated>
     <summary>Wallstreet listed Théâtre français de Toronto (Canada) on its leak site.</summary>
     <category term="Wallstreet"/>
-  </entry>
-  <entry>
-    <title>Hoodoo Ski Area — Climax Inc</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/climax-inc/"/>
-    <id>tag:ransom.privtools.eu,2026-12-18:01e67133a2b457c5</id>
-    <updated>2026-12-18T08:21:49Z</updated>
-    <summary>Climax Inc listed Hoodoo Ski Area (United States) on its leak site. Sector: Hospitality.</summary>
-    <category term="Climax Inc"/>
-  </entry>
-  <entry>
-    <title>APPTechnology Experts, Inc. — Climax Inc</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/climax-inc/"/>
-    <id>tag:ransom.privtools.eu,2026-12-18:06e7fc738e594d30</id>
-    <updated>2026-12-18T08:21:10Z</updated>
-    <summary>Climax Inc listed APPTechnology Experts, Inc. (United States) on its leak site. Sector: Technology.</summary>
-    <category term="Climax Inc"/>
-  </entry>
-  <entry>
-    <title>Nanc Contabilidade — Rhysida</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/rhysida/"/>
-    <id>tag:ransom.privtools.eu,2026-12-18:771a2896d6a8ed96</id>
-    <updated>2026-12-18T08:14:04Z</updated>
-    <summary>Rhysida listed Nanc Contabilidade (Brazil) on its leak site. Sector: Professional Services.</summary>
-    <category term="Rhysida"/>
-  </entry>
-  <entry>
-    <title>issep.be — Incransom</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/incransom/"/>
-    <id>tag:ransom.privtools.eu,2026-12-18:91d66ee48670f2a0</id>
-    <updated>2026-12-18T08:11:06Z</updated>
-    <summary>Incransom listed issep.be (Belgium) on its leak site. Sector: Education.</summary>
-    <category term="Incransom"/>
-  </entry>
-  <entry>
-    <title>Lpo Jean Moulin Beziers — Medusalocker</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/medusalocker/"/>
-    <id>tag:ransom.privtools.eu,2026-12-18:61ea80ff93b091a6</id>
-    <updated>2026-12-18T07:44:50Z</updated>
-    <summary>Medusalocker listed Lpo Jean Moulin Beziers (France) on its leak site. Sector: Education.</summary>
-    <category term="Medusalocker"/>
-  </entry>
-  <entry>
-    <title>Hawaii Real Estate Loan Document Archive — Medusalocker</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/medusalocker/"/>
-    <id>tag:ransom.privtools.eu,2026-12-18:b9b62df62b3b1fe7</id>
-    <updated>2026-12-18T07:43:14Z</updated>
-    <summary>Medusalocker listed Hawaii Real Estate Loan Document Archive (United States) on its leak site. Sector: Financial Services.</summary>
-    <category term="Medusalocker"/>
-  </entry>
-  <entry>
-    <title>BSP Equity Trade Documents — Medusalocker</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/medusalocker/"/>
-    <id>tag:ransom.privtools.eu,2026-12-18:e261a1c4ec262092</id>
-    <updated>2026-12-18T07:42:39Z</updated>
-    <summary>Medusalocker listed BSP Equity Trade Documents on its leak site. Sector: Financial Services.</summary>
-    <category term="Medusalocker"/>
-  </entry>
-  <entry>
-    <title>IT Infrastructure Monitoring Archive — Medusalocker</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/medusalocker/"/>
-    <id>tag:ransom.privtools.eu,2026-12-18:f48a14b513cad4a0</id>
-    <updated>2026-12-18T07:42:09Z</updated>
-    <summary>Medusalocker listed IT Infrastructure Monitoring Archive on its leak site. Sector: Technology.</summary>
-    <category term="Medusalocker"/>
-  </entry>
-  <entry>
-    <title>File server document dump — Medusalocker</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/medusalocker/"/>
-    <id>tag:ransom.privtools.eu,2026-12-18:b9bfb654f5dfa5be</id>
-    <updated>2026-12-18T07:41:35Z</updated>
-    <summary>Medusalocker listed File server document dump on its leak site.</summary>
-    <category term="Medusalocker"/>
-  </entry>
-  <entry>
-    <title>Ibercaja Banco S.A — Medusalocker</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/medusalocker/"/>
-    <id>tag:ransom.privtools.eu,2026-12-18:461bfb3b4ec581f9</id>
-    <updated>2026-12-18T07:30:47Z</updated>
-    <summary>Medusalocker listed Ibercaja Banco S.A (Spain) on its leak site. Sector: Financial Services.</summary>
-    <category term="Medusalocker"/>
   </entry>
 </feed>
