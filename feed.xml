@@ -5,12 +5,60 @@
   <link rel="self" type="application/atom+xml" href="https://ransom.privtools.eu/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
   <id>https://ransom.privtools.eu/</id>
-  <updated>2026-12-22T04:00:53Z</updated>
+  <updated>2026-12-22T15:11:06Z</updated>
   <author>
     <name>privtools</name>
     <uri>https://privtools.eu</uri>
   </author>
   <icon>https://ransom.privtools.eu/img/icon-192.png</icon>
+  <entry>
+    <title>douglascounty-ne.gov — Incransom</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/incransom/"/>
+    <id>tag:ransom.privtools.eu,2026-12-22:bb0ff0b672487453</id>
+    <updated>2026-12-22T15:11:06Z</updated>
+    <summary>Incransom listed douglascounty-ne.gov (United States) on its leak site. Sector: Government &amp; Defense.</summary>
+    <category term="Incransom"/>
+  </entry>
+  <entry>
+    <title>Dragasur C.A — Aoqin</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/aoqin/"/>
+    <id>tag:ransom.privtools.eu,2026-12-22:2e62b34c56c19c24</id>
+    <updated>2026-12-22T14:20:42Z</updated>
+    <summary>Aoqin listed Dragasur C.A (Venezuela) on its leak site.</summary>
+    <category term="Aoqin"/>
+  </entry>
+  <entry>
+    <title>Premier Medical Laboratory, Inc — Incransom</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/incransom/"/>
+    <id>tag:ransom.privtools.eu,2026-12-22:733bec89ffe81685</id>
+    <updated>2026-12-22T13:45:55Z</updated>
+    <summary>Incransom listed Premier Medical Laboratory, Inc (United States) on its leak site. Sector: Healthcare.</summary>
+    <category term="Incransom"/>
+  </entry>
+  <entry>
+    <title>Bay Area Community Health — Morpheus</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/morpheus/"/>
+    <id>tag:ransom.privtools.eu,2026-12-22:4791275f115494f2</id>
+    <updated>2026-12-22T09:17:01Z</updated>
+    <summary>Morpheus listed Bay Area Community Health (United States) on its leak site. Sector: Healthcare.</summary>
+    <category term="Morpheus"/>
+  </entry>
+  <entry>
+    <title>Anderson Industrial Engines Co., Inc. — RunSomeWares</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
+    <id>tag:ransom.privtools.eu,2026-12-22:7b6156b897a95f8e</id>
+    <updated>2026-12-22T08:58:32Z</updated>
+    <summary>RunSomeWares listed Anderson Industrial Engines Co., Inc. (United States) on its leak site. Sector: Manufacturing.</summary>
+    <category term="RunSomeWares"/>
+  </entry>
+  <entry>
+    <title>DOMAR Construction &amp; Development Ltd, Yehud, Israel — Rhysida</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/rhysida/"/>
+    <id>tag:ransom.privtools.eu,2026-12-22:f459a43420ee68b4</id>
+    <updated>2026-12-22T08:44:25Z</updated>
+    <summary>Rhysida listed DOMAR Construction &amp; Development Ltd, Yehud, Israel (Israel) on its leak site. Sector: Manufacturing.</summary>
+    <category term="Rhysida"/>
+  </entry>
   <entry>
     <title>MediCard | AIA — Spirals</title>
     <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/spirals/"/>
@@ -361,54 +409,6 @@
     <id>tag:ransom.privtools.eu,2026-12-21:74975e346f70bb61</id>
     <updated>2026-12-21T17:54:17Z</updated>
     <summary>2027 Dataleaks listed ioncor-batteries.com (Germany) on its leak site. Sector: Manufacturing.</summary>
-    <category term="2027 Dataleaks"/>
-  </entry>
-  <entry>
-    <title>julhiet-sterwen.com — 2027 Dataleaks</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/2027-dataleaks/"/>
-    <id>tag:ransom.privtools.eu,2026-12-21:d12a19790fe2aab6</id>
-    <updated>2026-12-21T17:53:44Z</updated>
-    <summary>2027 Dataleaks listed julhiet-sterwen.com (Germany) on its leak site.</summary>
-    <category term="2027 Dataleaks"/>
-  </entry>
-  <entry>
-    <title>matchworks.com.au — 2027 Dataleaks</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/2027-dataleaks/"/>
-    <id>tag:ransom.privtools.eu,2026-12-21:268b35f0c91780b8</id>
-    <updated>2026-12-21T17:53:12Z</updated>
-    <summary>2027 Dataleaks listed matchworks.com.au (Australia) on its leak site. Sector: Professional Services.</summary>
-    <category term="2027 Dataleaks"/>
-  </entry>
-  <entry>
-    <title>metlifecare.co.nz — 2027 Dataleaks</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/2027-dataleaks/"/>
-    <id>tag:ransom.privtools.eu,2026-12-21:2e5e8643308ed80b</id>
-    <updated>2026-12-21T17:52:39Z</updated>
-    <summary>2027 Dataleaks listed metlifecare.co.nz (New Zealand) on its leak site. Sector: Healthcare.</summary>
-    <category term="2027 Dataleaks"/>
-  </entry>
-  <entry>
-    <title>niwa.co.nz — 2027 Dataleaks</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/2027-dataleaks/"/>
-    <id>tag:ransom.privtools.eu,2026-12-21:c624be6e1c06e275</id>
-    <updated>2026-12-21T17:52:06Z</updated>
-    <summary>2027 Dataleaks listed niwa.co.nz (New Zealand) on its leak site. Sector: Energy &amp; Utilities.</summary>
-    <category term="2027 Dataleaks"/>
-  </entry>
-  <entry>
-    <title>oceaniahealthcare.co.nz — 2027 Dataleaks</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/2027-dataleaks/"/>
-    <id>tag:ransom.privtools.eu,2026-12-21:fce16728794cf207</id>
-    <updated>2026-12-21T17:51:34Z</updated>
-    <summary>2027 Dataleaks listed oceaniahealthcare.co.nz (New Zealand) on its leak site. Sector: Healthcare.</summary>
-    <category term="2027 Dataleaks"/>
-  </entry>
-  <entry>
-    <title>opisresearch.com — 2027 Dataleaks</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/2027-dataleaks/"/>
-    <id>tag:ransom.privtools.eu,2026-12-21:be5c21f8d59cf5f4</id>
-    <updated>2026-12-21T17:51:01Z</updated>
-    <summary>2027 Dataleaks listed opisresearch.com (United States) on its leak site. Sector: Professional Services.</summary>
     <category term="2027 Dataleaks"/>
   </entry>
 </feed>
