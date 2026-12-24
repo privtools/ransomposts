@@ -42,7 +42,7 @@
   </url>
   <url>
     <loc>https://ransom.privtools.eu/group/incransom/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://ransom.privtools.eu/group/ransomhub/</loc>
@@ -90,7 +90,7 @@
   </url>
   <url>
     <loc>https://ransom.privtools.eu/group/lockbit5/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://ransom.privtools.eu/group/lynx/</loc>
@@ -102,7 +102,7 @@
   </url>
   <url>
     <loc>https://ransom.privtools.eu/group/rhysida/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://ransom.privtools.eu/group/dispossessor/</loc>
@@ -202,7 +202,7 @@
   </url>
   <url>
     <loc>https://ransom.privtools.eu/group/interlock/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://ransom.privtools.eu/group/braincipher/</loc>
@@ -297,6 +297,10 @@
     <lastmod>2025-05-08</lastmod>
   </url>
   <url>
+    <loc>https://ransom.privtools.eu/group/booba-project/</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
     <loc>https://ransom.privtools.eu/group/kairos/</loc>
     <lastmod>2026-10-14</lastmod>
   </url>
@@ -309,16 +313,12 @@
     <lastmod>2026-10-09</lastmod>
   </url>
   <url>
-    <loc>https://ransom.privtools.eu/group/booba-project/</loc>
-    <lastmod>2026-12-17</lastmod>
-  </url>
-  <url>
     <loc>https://ransom.privtools.eu/group/payload/</loc>
     <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://ransom.privtools.eu/group/abyss/</loc>
-    <lastmod>2026-08-26</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://ransom.privtools.eu/group/cuba/</loc>
@@ -913,6 +913,10 @@
     <lastmod>2026-12-05</lastmod>
   </url>
   <url>
+    <loc>https://ransom.privtools.eu/group/obsoft/</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
     <loc>https://ransom.privtools.eu/group/redact/</loc>
     <lastmod>2026-11-05</lastmod>
   </url>
@@ -930,7 +934,7 @@
   </url>
   <url>
     <loc>https://ransom.privtools.eu/country/gb/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://ransom.privtools.eu/country/de/</loc>
@@ -998,7 +1002,7 @@
   </url>
   <url>
     <loc>https://ransom.privtools.eu/country/nl/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://ransom.privtools.eu/country/tr/</loc>
@@ -1022,7 +1026,7 @@
   </url>
   <url>
     <loc>https://ransom.privtools.eu/country/kr/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://ransom.privtools.eu/country/co/</loc>
@@ -1153,12 +1157,12 @@
     <lastmod>2026-12-04</lastmod>
   </url>
   <url>
-    <loc>https://ransom.privtools.eu/country/ke/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <loc>https://ransom.privtools.eu/country/lu/</loc>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
-    <loc>https://ransom.privtools.eu/country/lu/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <loc>https://ransom.privtools.eu/country/ke/</loc>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://ransom.privtools.eu/country/bd/</loc>
@@ -1358,6 +1362,6 @@
   </url>
   <url>
     <loc>https://ransom.privtools.eu/sector/hospitality/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
 </urlset>

@@ -5,12 +5,100 @@
   <link rel="self" type="application/atom+xml" href="https://ransom.privtools.eu/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
   <id>https://ransom.privtools.eu/</id>
-  <updated>2026-12-24T03:35:28Z</updated>
+  <updated>2026-12-24T15:10:29Z</updated>
   <author>
     <name>privtools</name>
     <uri>https://privtools.eu</uri>
   </author>
   <icon>https://ransom.privtools.eu/img/icon-192.png</icon>
+  <entry>
+    <title>GKSS Limited — Interlock</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/interlock/"/>
+    <id>tag:ransom.privtools.eu,2026-12-24:a21f0091f698bea3</id>
+    <updated>2026-12-24T15:10:29Z</updated>
+    <summary>Interlock listed GKSS Limited (United Kingdom) on its leak site. Sector: Manufacturing.</summary>
+    <category term="Interlock"/>
+  </entry>
+  <entry>
+    <title>Event USA — Incransom</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/incransom/"/>
+    <id>tag:ransom.privtools.eu,2026-12-24:22295782704f79e9</id>
+    <updated>2026-12-24T15:09:50Z</updated>
+    <summary>Incransom listed Event USA (United States) on its leak site. Sector: Hospitality.</summary>
+    <category term="Incransom"/>
+  </entry>
+  <entry>
+    <title>Access Health Louisiana — Booba Project</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/booba-project/"/>
+    <id>tag:ransom.privtools.eu,2026-12-24:4b7e6d318da1cd4d</id>
+    <updated>2026-12-24T14:52:09Z</updated>
+    <summary>Booba Project listed Access Health Louisiana (United States) on its leak site. Sector: Healthcare.</summary>
+    <category term="Booba Project"/>
+  </entry>
+  <entry>
+    <title>Los Angeles Homeless Services Authority — Booba Project</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/booba-project/"/>
+    <id>tag:ransom.privtools.eu,2026-12-24:83f2addd8b768095</id>
+    <updated>2026-12-24T14:51:48Z</updated>
+    <summary>Booba Project listed Los Angeles Homeless Services Authority (United States) on its leak site. Sector: Government &amp; Defense.</summary>
+    <category term="Booba Project"/>
+  </entry>
+  <entry>
+    <title>Eye Associates — Booba Project</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/booba-project/"/>
+    <id>tag:ransom.privtools.eu,2026-12-24:97fb8f7446425aa0</id>
+    <updated>2026-12-24T14:51:28Z</updated>
+    <summary>Booba Project listed Eye Associates (United States) on its leak site. Sector: Healthcare.</summary>
+    <category term="Booba Project"/>
+  </entry>
+  <entry>
+    <title>Lelie zorggroep — Booba Project</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/booba-project/"/>
+    <id>tag:ransom.privtools.eu,2026-12-24:a18589e906845281</id>
+    <updated>2026-12-24T14:51:07Z</updated>
+    <summary>Booba Project listed Lelie zorggroep (Netherlands) on its leak site. Sector: Healthcare.</summary>
+    <category term="Booba Project"/>
+  </entry>
+  <entry>
+    <title>Liewen Dobaussen — Booba Project</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/booba-project/"/>
+    <id>tag:ransom.privtools.eu,2026-12-24:5fde2d853b99f776</id>
+    <updated>2026-12-24T14:50:46Z</updated>
+    <summary>Booba Project listed Liewen Dobaussen (Luxembourg) on its leak site.</summary>
+    <category term="Booba Project"/>
+  </entry>
+  <entry>
+    <title>boad.org — Lockbit5</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/lockbit5/"/>
+    <id>tag:ransom.privtools.eu,2026-12-24:c4ab157ba103992c</id>
+    <updated>2026-12-24T14:08:08Z</updated>
+    <summary>Lockbit5 listed boad.org on its leak site.</summary>
+    <category term="Lockbit5"/>
+  </entry>
+  <entry>
+    <title>University Hospitals Health System — Rhysida</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/rhysida/"/>
+    <id>tag:ransom.privtools.eu,2026-12-24:8b7022ac8cb9bf73</id>
+    <updated>2026-12-24T13:12:26Z</updated>
+    <summary>Rhysida listed University Hospitals Health System (United States) on its leak site. Sector: Healthcare.</summary>
+    <category term="Rhysida"/>
+  </entry>
+  <entry>
+    <title>Community Resource Project — Abyss</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/abyss/"/>
+    <id>tag:ransom.privtools.eu,2026-12-24:6271e9af9e8f816a</id>
+    <updated>2026-12-24T10:27:59Z</updated>
+    <summary>Abyss listed Community Resource Project on its leak site. Sector: Healthcare.</summary>
+    <category term="Abyss"/>
+  </entry>
+  <entry>
+    <title>Company #10 — OBSOFT</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/obsoft/"/>
+    <id>tag:ransom.privtools.eu,2026-12-24:bb6622e312483e83</id>
+    <updated>2026-12-24T08:53:07Z</updated>
+    <summary>OBSOFT listed Company #10 (South Korea) on its leak site.</summary>
+    <category term="OBSOFT"/>
+  </entry>
   <entry>
     <title>Lancer Insurance — Everest</title>
     <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/everest/"/>
@@ -321,94 +409,6 @@
     <id>tag:ransom.privtools.eu,2026-12-23:62106c174ccedf88</id>
     <updated>2026-12-23T18:34:44Z</updated>
     <summary>N0n listed Fowler Financial Group (Canada) on its leak site. Sector: Financial Services.</summary>
-    <category term="N0n"/>
-  </entry>
-  <entry>
-    <title>Fidelidade — N0n</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/n0n/"/>
-    <id>tag:ransom.privtools.eu,2026-12-23:9204a28b37a533fb</id>
-    <updated>2026-12-23T18:34:08Z</updated>
-    <summary>N0n listed Fidelidade (Portugal) on its leak site. Sector: Financial Services.</summary>
-    <category term="N0n"/>
-  </entry>
-  <entry>
-    <title>Dynata — N0n</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/n0n/"/>
-    <id>tag:ransom.privtools.eu,2026-12-23:0e51a1be7a27620e</id>
-    <updated>2026-12-23T18:33:32Z</updated>
-    <summary>N0n listed Dynata (United States) on its leak site. Sector: Professional Services.</summary>
-    <category term="N0n"/>
-  </entry>
-  <entry>
-    <title>DoorDash — N0n</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/n0n/"/>
-    <id>tag:ransom.privtools.eu,2026-12-23:dfc321ea1ed9733b</id>
-    <updated>2026-12-23T18:32:57Z</updated>
-    <summary>N0n listed DoorDash (United States) on its leak site. Sector: Retail &amp; E-Commerce.</summary>
-    <category term="N0n"/>
-  </entry>
-  <entry>
-    <title>C&amp;C Offset Printing — N0n</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/n0n/"/>
-    <id>tag:ransom.privtools.eu,2026-12-23:066c40b1cb624679</id>
-    <updated>2026-12-23T18:32:21Z</updated>
-    <summary>N0n listed C&amp;C Offset Printing (United States) on its leak site. Sector: Manufacturing.</summary>
-    <category term="N0n"/>
-  </entry>
-  <entry>
-    <title>Ardagh Financial — N0n</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/n0n/"/>
-    <id>tag:ransom.privtools.eu,2026-12-23:a845578b7d725d39</id>
-    <updated>2026-12-23T18:31:46Z</updated>
-    <summary>N0n listed Ardagh Financial (Canada) on its leak site. Sector: Financial Services.</summary>
-    <category term="N0n"/>
-  </entry>
-  <entry>
-    <title>Alphabet — N0n</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/n0n/"/>
-    <id>tag:ransom.privtools.eu,2026-12-23:eb8fbb5a71a6e3ff</id>
-    <updated>2026-12-23T18:31:10Z</updated>
-    <summary>N0n listed Alphabet (United States) on its leak site. Sector: Technology.</summary>
-    <category term="N0n"/>
-  </entry>
-  <entry>
-    <title>Coegi — N0n</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/n0n/"/>
-    <id>tag:ransom.privtools.eu,2026-12-23:427816e79457c851</id>
-    <updated>2026-12-23T18:30:34Z</updated>
-    <summary>N0n listed Coegi (United States) on its leak site. Sector: Technology.</summary>
-    <category term="N0n"/>
-  </entry>
-  <entry>
-    <title>Mix Media Group, LLC — N0n</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/n0n/"/>
-    <id>tag:ransom.privtools.eu,2026-12-23:2be11add119ba50c</id>
-    <updated>2026-12-23T18:29:56Z</updated>
-    <summary>N0n listed Mix Media Group, LLC (United States) on its leak site. Sector: Technology.</summary>
-    <category term="N0n"/>
-  </entry>
-  <entry>
-    <title>HUMAN Security, Inc. — N0n</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/n0n/"/>
-    <id>tag:ransom.privtools.eu,2026-12-23:097634fff134e13b</id>
-    <updated>2026-12-23T18:29:20Z</updated>
-    <summary>N0n listed HUMAN Security, Inc. (United States) on its leak site. Sector: Technology.</summary>
-    <category term="N0n"/>
-  </entry>
-  <entry>
-    <title>Ariat International, Inc. — N0n</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/n0n/"/>
-    <id>tag:ransom.privtools.eu,2026-12-23:dc9ed61409c2eaa3</id>
-    <updated>2026-12-23T18:28:44Z</updated>
-    <summary>N0n listed Ariat International, Inc. (United States) on its leak site. Sector: Retail &amp; E-Commerce.</summary>
-    <category term="N0n"/>
-  </entry>
-  <entry>
-    <title>Splash — N0n</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/n0n/"/>
-    <id>tag:ransom.privtools.eu,2026-12-23:b8002c676b5397f1</id>
-    <updated>2026-12-23T18:28:09Z</updated>
-    <summary>N0n listed Splash on its leak site. Sector: Technology.</summary>
     <category term="N0n"/>
   </entry>
 </feed>
