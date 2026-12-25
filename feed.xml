@@ -5,12 +5,164 @@
   <link rel="self" type="application/atom+xml" href="https://ransom.privtools.eu/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
   <id>https://ransom.privtools.eu/</id>
-  <updated>2026-12-24T15:10:29Z</updated>
+  <updated>2026-12-25T04:29:26Z</updated>
   <author>
     <name>privtools</name>
     <uri>https://privtools.eu</uri>
   </author>
   <icon>https://ransom.privtools.eu/img/icon-192.png</icon>
+  <entry>
+    <title>CSX Group — Whitearmor</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/whitearmor/"/>
+    <id>tag:ransom.privtools.eu,2026-12-25:65fe06321d1d57f5</id>
+    <updated>2026-12-25T04:29:26Z</updated>
+    <summary>Whitearmor listed CSX Group (United States) on its leak site. Sector: Transportation.</summary>
+    <category term="Whitearmor"/>
+  </entry>
+  <entry>
+    <title>UniNet — Vexy Ransomware</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/vexy-ransomware/"/>
+    <id>tag:ransom.privtools.eu,2026-12-24:fa4fbfcd8dae7cc8</id>
+    <updated>2026-12-24T23:29:25Z</updated>
+    <summary>Vexy Ransomware listed UniNet (Indonesia) on its leak site. Sector: Education.</summary>
+    <category term="Vexy Ransomware"/>
+  </entry>
+  <entry>
+    <title>AAR CORP — Falcon</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/falcon/"/>
+    <id>tag:ransom.privtools.eu,2026-12-24:2afe97bb4d42c36e</id>
+    <updated>2026-12-24T23:22:42Z</updated>
+    <summary>Falcon listed AAR CORP (United States) on its leak site. Sector: Government &amp; Defense.</summary>
+    <category term="Falcon"/>
+  </entry>
+  <entry>
+    <title>Erotikk1.no — Whitearmor</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/whitearmor/"/>
+    <id>tag:ransom.privtools.eu,2026-12-24:03e1182a416ce445</id>
+    <updated>2026-12-24T21:04:01Z</updated>
+    <summary>Whitearmor listed Erotikk1.no (Norway) on its leak site. Sector: Retail &amp; E-Commerce.</summary>
+    <category term="Whitearmor"/>
+  </entry>
+  <entry>
+    <title>Canadian Fruit &amp; Produce — Qilin</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/qilin/"/>
+    <id>tag:ransom.privtools.eu,2026-12-24:544df27e8b1dea7b</id>
+    <updated>2026-12-24T20:14:05Z</updated>
+    <summary>Qilin listed Canadian Fruit &amp; Produce (Canada) on its leak site. Sector: Agriculture and Food Production.</summary>
+    <category term="Qilin"/>
+  </entry>
+  <entry>
+    <title>Regard Caméra — Vexy Ransomware</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/vexy-ransomware/"/>
+    <id>tag:ransom.privtools.eu,2026-12-24:53ecda94196d688d</id>
+    <updated>2026-12-24T18:32:02Z</updated>
+    <summary>Vexy Ransomware listed Regard Caméra (France) on its leak site.</summary>
+    <category term="Vexy Ransomware"/>
+  </entry>
+  <entry>
+    <title>TUS Network — Vexy Ransomware</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/vexy-ransomware/"/>
+    <id>tag:ransom.privtools.eu,2026-12-24:1e763aad349a294b</id>
+    <updated>2026-12-24T18:31:41Z</updated>
+    <summary>Vexy Ransomware listed TUS Network (Indonesia) on its leak site. Sector: Technology.</summary>
+    <category term="Vexy Ransomware"/>
+  </entry>
+  <entry>
+    <title>Adient US LLC — Eclipse</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/eclipse/"/>
+    <id>tag:ransom.privtools.eu,2026-12-24:cc70833875a9790f</id>
+    <updated>2026-12-24T18:23:51Z</updated>
+    <summary>Eclipse listed Adient US LLC (United States) on its leak site. Sector: Manufacturing.</summary>
+    <category term="Eclipse"/>
+  </entry>
+  <entry>
+    <title>Shanghai Yutian Guanjia Technology (&#34;Mobitech&#34;) — Eclipse</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/eclipse/"/>
+    <id>tag:ransom.privtools.eu,2026-12-24:d36e65c9e738c586</id>
+    <updated>2026-12-24T18:23:18Z</updated>
+    <summary>Eclipse listed Shanghai Yutian Guanjia Technology (&#34;Mobitech&#34;) (China) on its leak site. Sector: Manufacturing.</summary>
+    <category term="Eclipse"/>
+  </entry>
+  <entry>
+    <title>Carolina Warehousing LLC — Eclipse</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/eclipse/"/>
+    <id>tag:ransom.privtools.eu,2026-12-24:a2b2d6f91b791c8d</id>
+    <updated>2026-12-24T18:22:44Z</updated>
+    <summary>Eclipse listed Carolina Warehousing LLC (United States) on its leak site. Sector: Transportation.</summary>
+    <category term="Eclipse"/>
+  </entry>
+  <entry>
+    <title>ALANOD GmbH &amp; Co. KG — Eclipse</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/eclipse/"/>
+    <id>tag:ransom.privtools.eu,2026-12-24:919b92ddc1eb4607</id>
+    <updated>2026-12-24T18:22:10Z</updated>
+    <summary>Eclipse listed ALANOD GmbH &amp; Co. KG (Germany) on its leak site. Sector: Manufacturing.</summary>
+    <category term="Eclipse"/>
+  </entry>
+  <entry>
+    <title>Podt Alplain Group — Eclipse</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/eclipse/"/>
+    <id>tag:ransom.privtools.eu,2026-12-24:fd9d4c23a2e8cd05</id>
+    <updated>2026-12-24T18:21:36Z</updated>
+    <summary>Eclipse listed Podt Alplain Group (Netherlands) on its leak site. Sector: Manufacturing.</summary>
+    <category term="Eclipse"/>
+  </entry>
+  <entry>
+    <title>DeQueen Public School — Interlock</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/interlock/"/>
+    <id>tag:ransom.privtools.eu,2026-12-24:3e1b0265985a2da9</id>
+    <updated>2026-12-24T18:10:58Z</updated>
+    <summary>Interlock listed DeQueen Public School (United States) on its leak site. Sector: Education.</summary>
+    <category term="Interlock"/>
+  </entry>
+  <entry>
+    <title>Conduent Incorporated — Falcon</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/falcon/"/>
+    <id>tag:ransom.privtools.eu,2026-12-24:0800ba679a6a60b3</id>
+    <updated>2026-12-24T17:22:03Z</updated>
+    <summary>Falcon listed Conduent Incorporated (United States) on its leak site. Sector: Professional Services.</summary>
+    <category term="Falcon"/>
+  </entry>
+  <entry>
+    <title>R... — SilentRansomGroup</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/silentransomgroup/"/>
+    <id>tag:ransom.privtools.eu,2026-12-24:efc991a9aae06074</id>
+    <updated>2026-12-24T16:48:21Z</updated>
+    <summary>SilentRansomGroup listed R... on its leak site.</summary>
+    <category term="SilentRansomGroup"/>
+  </entry>
+  <entry>
+    <title>Premier Inc — Redwire</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/redwire/"/>
+    <id>tag:ransom.privtools.eu,2026-12-24:0b0dea90eee9aeb9</id>
+    <updated>2026-12-24T16:32:57Z</updated>
+    <summary>Redwire listed Premier Inc (United States) on its leak site. Sector: Healthcare.</summary>
+    <category term="Redwire"/>
+  </entry>
+  <entry>
+    <title>Regence — Redwire</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/redwire/"/>
+    <id>tag:ransom.privtools.eu,2026-12-24:5f7b035badf92d32</id>
+    <updated>2026-12-24T16:32:13Z</updated>
+    <summary>Redwire listed Regence (United States) on its leak site. Sector: Healthcare.</summary>
+    <category term="Redwire"/>
+  </entry>
+  <entry>
+    <title>Intermountain Health — Redwire</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/redwire/"/>
+    <id>tag:ransom.privtools.eu,2026-12-24:682c6c7fb1f877d6</id>
+    <updated>2026-12-24T16:31:28Z</updated>
+    <summary>Redwire listed Intermountain Health (United States) on its leak site. Sector: Healthcare.</summary>
+    <category term="Redwire"/>
+  </entry>
+  <entry>
+    <title>Navient — Redwire</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/redwire/"/>
+    <id>tag:ransom.privtools.eu,2026-12-24:96fa52c710b18edd</id>
+    <updated>2026-12-24T16:30:43Z</updated>
+    <summary>Redwire listed Navient (United States) on its leak site. Sector: Financial Services.</summary>
+    <category term="Redwire"/>
+  </entry>
   <entry>
     <title>GKSS Limited — Interlock</title>
     <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/interlock/"/>
@@ -258,157 +410,5 @@
     <updated>2026-12-23T21:36:03Z</updated>
     <summary>Direwolf listed Audio-Digest Foundation (United States) on its leak site. Sector: Education.</summary>
     <category term="Direwolf"/>
-  </entry>
-  <entry>
-    <title>Ivandafish — Play</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/play/"/>
-    <id>tag:ransom.privtools.eu,2026-12-23:367d93d798f8f669</id>
-    <updated>2026-12-23T20:31:33Z</updated>
-    <summary>Play listed Ivandafish (Canada) on its leak site.</summary>
-    <category term="Play"/>
-  </entry>
-  <entry>
-    <title>Green Newton Jamison — Play</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/play/"/>
-    <id>tag:ransom.privtools.eu,2026-12-23:7c1be97f71003786</id>
-    <updated>2026-12-23T20:30:59Z</updated>
-    <summary>Play listed Green Newton Jamison (United Kingdom) on its leak site.</summary>
-    <category term="Play"/>
-  </entry>
-  <entry>
-    <title>EZ Pay Buildings — Play</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/play/"/>
-    <id>tag:ransom.privtools.eu,2026-12-23:a1ee491df107c93f</id>
-    <updated>2026-12-23T20:30:22Z</updated>
-    <summary>Play listed EZ Pay Buildings (United States) on its leak site. Sector: Financial Services.</summary>
-    <category term="Play"/>
-  </entry>
-  <entry>
-    <title>CARSTAR — Play</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/play/"/>
-    <id>tag:ransom.privtools.eu,2026-12-23:195285c3debb3013</id>
-    <updated>2026-12-23T20:29:48Z</updated>
-    <summary>Play listed CARSTAR (Canada) on its leak site. Sector: Retail &amp; E-Commerce.</summary>
-    <category term="Play"/>
-  </entry>
-  <entry>
-    <title>Pelayo Seguros — TakeOver</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
-    <id>tag:ransom.privtools.eu,2026-12-23:e87cf363a500fa40</id>
-    <updated>2026-12-23T20:18:26Z</updated>
-    <summary>TakeOver listed Pelayo Seguros (Spain) on its leak site. Sector: Financial Services.</summary>
-    <category term="TakeOver"/>
-  </entry>
-  <entry>
-    <title>NIITKD — RookLocker</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
-    <id>tag:ransom.privtools.eu,2026-12-23:701812642227bc9a</id>
-    <updated>2026-12-23T20:03:24Z</updated>
-    <summary>RookLocker listed NIITKD (Russia) on its leak site. Sector: Transportation.</summary>
-    <category term="RookLocker"/>
-  </entry>
-  <entry>
-    <title>LLC RTK (РТК) — RookLocker</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
-    <id>tag:ransom.privtools.eu,2026-12-23:87c27dfe391784e1</id>
-    <updated>2026-12-23T20:02:50Z</updated>
-    <summary>RookLocker listed LLC RTK (РТК) (Russia) on its leak site. Sector: Transportation.</summary>
-    <category term="RookLocker"/>
-  </entry>
-  <entry>
-    <title>ATICO-Fakhreldin Group — Interlock</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/interlock/"/>
-    <id>tag:ransom.privtools.eu,2026-12-23:2224359d16fd8772</id>
-    <updated>2026-12-23T19:32:27Z</updated>
-    <summary>Interlock listed ATICO-Fakhreldin Group (Jordan) on its leak site.</summary>
-    <category term="Interlock"/>
-  </entry>
-  <entry>
-    <title>Guangdong Nanfeng Group — Vexy Ransomware</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/vexy-ransomware/"/>
-    <id>tag:ransom.privtools.eu,2026-12-23:3a91a9cbffbf348e</id>
-    <updated>2026-12-23T19:22:23Z</updated>
-    <summary>Vexy Ransomware listed Guangdong Nanfeng Group (China) on its leak site. Sector: Manufacturing.</summary>
-    <category term="Vexy Ransomware"/>
-  </entry>
-  <entry>
-    <title>Sunset Ripples Wedding — Vexy Ransomware</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/vexy-ransomware/"/>
-    <id>tag:ransom.privtools.eu,2026-12-23:e43de7eb98dd070f</id>
-    <updated>2026-12-23T19:22:01Z</updated>
-    <summary>Vexy Ransomware listed Sunset Ripples Wedding on its leak site. Sector: Hospitality.</summary>
-    <category term="Vexy Ransomware"/>
-  </entry>
-  <entry>
-    <title>Unknown - France — Vexy Ransomware</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/vexy-ransomware/"/>
-    <id>tag:ransom.privtools.eu,2026-12-23:6cea330f548f9d3c</id>
-    <updated>2026-12-23T19:21:41Z</updated>
-    <summary>Vexy Ransomware listed Unknown - France (France) on its leak site.</summary>
-    <category term="Vexy Ransomware"/>
-  </entry>
-  <entry>
-    <title>Unknown - Netherlands — Vexy Ransomware</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/vexy-ransomware/"/>
-    <id>tag:ransom.privtools.eu,2026-12-23:5d121c17aa80d60b</id>
-    <updated>2026-12-23T19:21:21Z</updated>
-    <summary>Vexy Ransomware listed Unknown - Netherlands (Netherlands) on its leak site.</summary>
-    <category term="Vexy Ransomware"/>
-  </entry>
-  <entry>
-    <title>TA Equipment Finance — N0n</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/n0n/"/>
-    <id>tag:ransom.privtools.eu,2026-12-23:f0981f894378fdb5</id>
-    <updated>2026-12-23T18:38:21Z</updated>
-    <summary>N0n listed TA Equipment Finance (United States) on its leak site. Sector: Financial Services.</summary>
-    <category term="N0n"/>
-  </entry>
-  <entry>
-    <title>Simons — N0n</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/n0n/"/>
-    <id>tag:ransom.privtools.eu,2026-12-23:ed28c508ed521c0a</id>
-    <updated>2026-12-23T18:37:46Z</updated>
-    <summary>N0n listed Simons (Canada) on its leak site. Sector: Retail &amp; E-Commerce.</summary>
-    <category term="N0n"/>
-  </entry>
-  <entry>
-    <title>Qubole Inc. — N0n</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/n0n/"/>
-    <id>tag:ransom.privtools.eu,2026-12-23:96162e86dc7e989f</id>
-    <updated>2026-12-23T18:37:10Z</updated>
-    <summary>N0n listed Qubole Inc. (United States) on its leak site. Sector: Technology.</summary>
-    <category term="N0n"/>
-  </entry>
-  <entry>
-    <title>McKesson Corporation — N0n</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/n0n/"/>
-    <id>tag:ransom.privtools.eu,2026-12-23:07efd9e18f3104e6</id>
-    <updated>2026-12-23T18:36:34Z</updated>
-    <summary>N0n listed McKesson Corporation (United States) on its leak site. Sector: Healthcare.</summary>
-    <category term="N0n"/>
-  </entry>
-  <entry>
-    <title>Lyft, Inc. — N0n</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/n0n/"/>
-    <id>tag:ransom.privtools.eu,2026-12-23:2b7cedb2a7140ca5</id>
-    <updated>2026-12-23T18:35:57Z</updated>
-    <summary>N0n listed Lyft, Inc. (United States) on its leak site. Sector: Transportation.</summary>
-    <category term="N0n"/>
-  </entry>
-  <entry>
-    <title>HD Supply — N0n</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/n0n/"/>
-    <id>tag:ransom.privtools.eu,2026-12-23:3d7955a912e79794</id>
-    <updated>2026-12-23T18:35:21Z</updated>
-    <summary>N0n listed HD Supply (United States) on its leak site. Sector: Retail &amp; E-Commerce.</summary>
-    <category term="N0n"/>
-  </entry>
-  <entry>
-    <title>Fowler Financial Group — N0n</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/n0n/"/>
-    <id>tag:ransom.privtools.eu,2026-12-23:62106c174ccedf88</id>
-    <updated>2026-12-23T18:34:44Z</updated>
-    <summary>N0n listed Fowler Financial Group (Canada) on its leak site. Sector: Financial Services.</summary>
-    <category term="N0n"/>
   </entry>
 </feed>
