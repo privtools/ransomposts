@@ -5,12 +5,84 @@
   <link rel="self" type="application/atom+xml" href="https://ransom.privtools.eu/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
   <id>https://ransom.privtools.eu/</id>
-  <updated>2026-12-25T14:48:28Z</updated>
+  <updated>2026-12-26T01:34:28Z</updated>
   <author>
     <name>privtools</name>
     <uri>https://privtools.eu</uri>
   </author>
   <icon>https://ransom.privtools.eu/img/icon-192.png</icon>
+  <entry>
+    <title>Hamilton Insurance Group — Everest</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/everest/"/>
+    <id>tag:ransom.privtools.eu,2026-12-26:4afd587308b3f642</id>
+    <updated>2026-12-26T01:34:28Z</updated>
+    <summary>Everest listed Hamilton Insurance Group (United States) on its leak site. Sector: Financial Services.</summary>
+    <category term="Everest"/>
+  </entry>
+  <entry>
+    <title>Walconsultant — Climax Inc</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/climax-inc/"/>
+    <id>tag:ransom.privtools.eu,2026-12-26:960102f7d435d687</id>
+    <updated>2026-12-26T00:21:19Z</updated>
+    <summary>Climax Inc listed Walconsultant on its leak site.</summary>
+    <category term="Climax Inc"/>
+  </entry>
+  <entry>
+    <title>ESMT (https://www.esmt.com.tw/en) — Qilin</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/qilin/"/>
+    <id>tag:ransom.privtools.eu,2026-12-25:e7372a606097b474</id>
+    <updated>2026-12-25T21:08:02Z</updated>
+    <summary>Qilin listed ESMT (https://www.esmt.com.tw/en) (Taiwan) on its leak site. Sector: Education.</summary>
+    <category term="Qilin"/>
+  </entry>
+  <entry>
+    <title>Big Star Transportation — Pear</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/pear/"/>
+    <id>tag:ransom.privtools.eu,2026-12-25:341b2bdd3b3584b5</id>
+    <updated>2026-12-25T20:11:25Z</updated>
+    <summary>Pear listed Big Star Transportation (United States) on its leak site. Sector: Transportation.</summary>
+    <category term="Pear"/>
+  </entry>
+  <entry>
+    <title>Krypton Chemists — Rhysida</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/rhysida/"/>
+    <id>tag:ransom.privtools.eu,2026-12-25:5ea684d2014f2144</id>
+    <updated>2026-12-25T18:32:39Z</updated>
+    <summary>Rhysida listed Krypton Chemists on its leak site. Sector: Manufacturing.</summary>
+    <category term="Rhysida"/>
+  </entry>
+  <entry>
+    <title>V&amp;A Inc. — Incransom</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/incransom/"/>
+    <id>tag:ransom.privtools.eu,2026-12-25:ed0c17ff587667af</id>
+    <updated>2026-12-25T18:28:32Z</updated>
+    <summary>Incransom listed V&amp;A Inc. (United States) on its leak site. Sector: Professional Services.</summary>
+    <category term="Incransom"/>
+  </entry>
+  <entry>
+    <title>Publicis Groupe — N0n</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/n0n/"/>
+    <id>tag:ransom.privtools.eu,2026-12-25:cd2d8521ced3ab71</id>
+    <updated>2026-12-25T17:55:33Z</updated>
+    <summary>N0n listed Publicis Groupe (France) on its leak site. Sector: Professional Services.</summary>
+    <category term="N0n"/>
+  </entry>
+  <entry>
+    <title>Ventec Life Systems — Rhysida</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/rhysida/"/>
+    <id>tag:ransom.privtools.eu,2026-12-25:d23a2b4a04b1a6bf</id>
+    <updated>2026-12-25T15:51:06Z</updated>
+    <summary>Rhysida listed Ventec Life Systems (United States) on its leak site. Sector: Healthcare.</summary>
+    <category term="Rhysida"/>
+  </entry>
+  <entry>
+    <title>PSALM Corporation — Qilin</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/qilin/"/>
+    <id>tag:ransom.privtools.eu,2026-12-25:417691c97d692e7d</id>
+    <updated>2026-12-25T15:49:51Z</updated>
+    <summary>Qilin listed PSALM Corporation (Philippines) on its leak site. Sector: Government &amp; Defense.</summary>
+    <category term="Qilin"/>
+  </entry>
   <entry>
     <title>Greenfield Industries, Inc. — Incransom</title>
     <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/incransom/"/>
@@ -338,77 +410,5 @@
     <updated>2026-12-25T14:09:19Z</updated>
     <summary>Qilin listed GSK InTek Co., Ltd (Taiwan) on its leak site. Sector: Healthcare.</summary>
     <category term="Qilin"/>
-  </entry>
-  <entry>
-    <title>NeuroCheck — Thegentlemen</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/thegentlemen/"/>
-    <id>tag:ransom.privtools.eu,2026-12-25:dfc855d3874d4985</id>
-    <updated>2026-12-25T14:09:02Z</updated>
-    <summary>Thegentlemen listed NeuroCheck (Germany) on its leak site. Sector: Manufacturing.</summary>
-    <category term="Thegentlemen"/>
-  </entry>
-  <entry>
-    <title>Parker Waichman — Thegentlemen</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/thegentlemen/"/>
-    <id>tag:ransom.privtools.eu,2026-12-25:a1f10657bb683fd2</id>
-    <updated>2026-12-25T14:08:42Z</updated>
-    <summary>Thegentlemen listed Parker Waichman (United States) on its leak site. Sector: Professional Services.</summary>
-    <category term="Thegentlemen"/>
-  </entry>
-  <entry>
-    <title>Shamrock Plumbing — Thegentlemen</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/thegentlemen/"/>
-    <id>tag:ransom.privtools.eu,2026-12-25:dba8785c4d82b6c9</id>
-    <updated>2026-12-25T14:08:21Z</updated>
-    <summary>Thegentlemen listed Shamrock Plumbing (United States) on its leak site. Sector: Professional Services.</summary>
-    <category term="Thegentlemen"/>
-  </entry>
-  <entry>
-    <title>Panion BF Biotech — Thegentlemen</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/thegentlemen/"/>
-    <id>tag:ransom.privtools.eu,2026-12-25:12f5b8d1ba1e7d2d</id>
-    <updated>2026-12-25T14:08:01Z</updated>
-    <summary>Thegentlemen listed Panion BF Biotech (Taiwan) on its leak site. Sector: Healthcare.</summary>
-    <category term="Thegentlemen"/>
-  </entry>
-  <entry>
-    <title>AtlasInvest — Thegentlemen</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/thegentlemen/"/>
-    <id>tag:ransom.privtools.eu,2026-12-25:02a05070f696029d</id>
-    <updated>2026-12-25T14:07:40Z</updated>
-    <summary>Thegentlemen listed AtlasInvest (Belgium) on its leak site. Sector: Energy &amp; Utilities.</summary>
-    <category term="Thegentlemen"/>
-  </entry>
-  <entry>
-    <title>CLC Marketing Ventures Corp — Thegentlemen</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/thegentlemen/"/>
-    <id>tag:ransom.privtools.eu,2026-12-25:d5d371a366e382c4</id>
-    <updated>2026-12-25T14:07:19Z</updated>
-    <summary>Thegentlemen listed CLC Marketing Ventures Corp (Philippines) on its leak site. Sector: Manufacturing.</summary>
-    <category term="Thegentlemen"/>
-  </entry>
-  <entry>
-    <title>McInnis Electric — Thegentlemen</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/thegentlemen/"/>
-    <id>tag:ransom.privtools.eu,2026-12-25:98e75f02953b2d99</id>
-    <updated>2026-12-25T14:06:59Z</updated>
-    <summary>Thegentlemen listed McInnis Electric (Canada) on its leak site. Sector: Energy &amp; Utilities.</summary>
-    <category term="Thegentlemen"/>
-  </entry>
-  <entry>
-    <title>Diamond Technical Services — Majinahanashi</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/majinahanashi/"/>
-    <id>tag:ransom.privtools.eu,2026-12-25:895857d6f611e7e0</id>
-    <updated>2026-12-25T14:06:48Z</updated>
-    <summary>Majinahanashi listed Diamond Technical Services on its leak site. Sector: Manufacturing.</summary>
-    <category term="Majinahanashi"/>
-  </entry>
-  <entry>
-    <title>Podt Alplain Group — Thegentlemen</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/thegentlemen/"/>
-    <id>tag:ransom.privtools.eu,2026-12-25:f46dd969c6ed0abc</id>
-    <updated>2026-12-25T14:06:38Z</updated>
-    <summary>Thegentlemen listed Podt Alplain Group (Netherlands) on its leak site. Sector: Manufacturing.</summary>
-    <category term="Thegentlemen"/>
   </entry>
 </feed>
