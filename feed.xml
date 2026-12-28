@@ -5,12 +5,292 @@
   <link rel="self" type="application/atom+xml" href="https://ransom.privtools.eu/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
   <id>https://ransom.privtools.eu/</id>
-  <updated>2026-12-27T14:08:10Z</updated>
+  <updated>2026-12-28T02:06:37Z</updated>
   <author>
     <name>privtools</name>
     <uri>https://privtools.eu</uri>
   </author>
   <icon>https://ransom.privtools.eu/img/icon-192.png</icon>
+  <entry>
+    <title>GC Biopharma — Incransom</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/incransom/"/>
+    <id>tag:ransom.privtools.eu,2026-12-28:2efeac8dde60b6a5</id>
+    <updated>2026-12-28T02:06:37Z</updated>
+    <summary>Incransom listed GC Biopharma (South Korea) on its leak site. Sector: Healthcare.</summary>
+    <category term="Incransom"/>
+  </entry>
+  <entry>
+    <title>175 Hospital — N0n</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/n0n/"/>
+    <id>tag:ransom.privtools.eu,2026-12-28:361cd48b3acce47f</id>
+    <updated>2026-12-28T01:34:44Z</updated>
+    <summary>N0n listed 175 Hospital (Vietnam) on its leak site. Sector: Healthcare.</summary>
+    <category term="N0n"/>
+  </entry>
+  <entry>
+    <title>Hospital Adventista de Belém — N0n</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/n0n/"/>
+    <id>tag:ransom.privtools.eu,2026-12-28:2174bfcbea6fb64b</id>
+    <updated>2026-12-28T01:34:06Z</updated>
+    <summary>N0n listed Hospital Adventista de Belém (Brazil) on its leak site. Sector: Healthcare.</summary>
+    <category term="N0n"/>
+  </entry>
+  <entry>
+    <title>Addington Hospital — N0n</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/n0n/"/>
+    <id>tag:ransom.privtools.eu,2026-12-28:be79f14d749c4f29</id>
+    <updated>2026-12-28T01:33:29Z</updated>
+    <summary>N0n listed Addington Hospital (South Africa) on its leak site. Sector: Healthcare.</summary>
+    <category term="N0n"/>
+  </entry>
+  <entry>
+    <title>AAA Northeast — N0n</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/n0n/"/>
+    <id>tag:ransom.privtools.eu,2026-12-28:a4b706ee3e3e5640</id>
+    <updated>2026-12-28T01:32:52Z</updated>
+    <summary>N0n listed AAA Northeast (United States) on its leak site. Sector: Financial Services.</summary>
+    <category term="N0n"/>
+  </entry>
+  <entry>
+    <title>Hospital Italiano de Buenos Aires — N0n</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/n0n/"/>
+    <id>tag:ransom.privtools.eu,2026-12-28:af8759d2d5db89c9</id>
+    <updated>2026-12-28T01:32:13Z</updated>
+    <summary>N0n listed Hospital Italiano de Buenos Aires (Argentina) on its leak site. Sector: Healthcare.</summary>
+    <category term="N0n"/>
+  </entry>
+  <entry>
+    <title>Geisinger — N0n</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/n0n/"/>
+    <id>tag:ransom.privtools.eu,2026-12-28:54f0d5d1a1c89900</id>
+    <updated>2026-12-28T01:31:36Z</updated>
+    <summary>N0n listed Geisinger (United States) on its leak site. Sector: Healthcare.</summary>
+    <category term="N0n"/>
+  </entry>
+  <entry>
+    <title>AG Insurance — N0n</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/n0n/"/>
+    <id>tag:ransom.privtools.eu,2026-12-28:bb4f0b512d73df07</id>
+    <updated>2026-12-28T01:30:58Z</updated>
+    <summary>N0n listed AG Insurance (Belgium) on its leak site. Sector: Financial Services.</summary>
+    <category term="N0n"/>
+  </entry>
+  <entry>
+    <title>BIG direkt gesund (Actimonda BKK) — N0n</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/n0n/"/>
+    <id>tag:ransom.privtools.eu,2026-12-28:073d41ae8c9007de</id>
+    <updated>2026-12-28T01:30:20Z</updated>
+    <summary>N0n listed BIG direkt gesund (Actimonda BKK) (Germany) on its leak site. Sector: Healthcare.</summary>
+    <category term="N0n"/>
+  </entry>
+  <entry>
+    <title>St. Elizabeth Healthcare — N0n</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/n0n/"/>
+    <id>tag:ransom.privtools.eu,2026-12-28:28f2bc7e3fc1dc4e</id>
+    <updated>2026-12-28T01:29:37Z</updated>
+    <summary>N0n listed St. Elizabeth Healthcare (United States) on its leak site. Sector: Healthcare.</summary>
+    <category term="N0n"/>
+  </entry>
+  <entry>
+    <title>Med Center Health — N0n</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/n0n/"/>
+    <id>tag:ransom.privtools.eu,2026-12-28:0c7be7ebd7e46b65</id>
+    <updated>2026-12-28T01:28:59Z</updated>
+    <summary>N0n listed Med Center Health (United States) on its leak site. Sector: Healthcare.</summary>
+    <category term="N0n"/>
+  </entry>
+  <entry>
+    <title>CentraState Healthcare System — N0n</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/n0n/"/>
+    <id>tag:ransom.privtools.eu,2026-12-28:4e5a0848450ea977</id>
+    <updated>2026-12-28T01:28:21Z</updated>
+    <summary>N0n listed CentraState Healthcare System (United States) on its leak site. Sector: Healthcare.</summary>
+    <category term="N0n"/>
+  </entry>
+  <entry>
+    <title>Antidote Health Plan of Arizona — N0n</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/n0n/"/>
+    <id>tag:ransom.privtools.eu,2026-12-28:4f2bb93aa4f80724</id>
+    <updated>2026-12-28T01:27:43Z</updated>
+    <summary>N0n listed Antidote Health Plan of Arizona (United States) on its leak site. Sector: Healthcare.</summary>
+    <category term="N0n"/>
+  </entry>
+  <entry>
+    <title>Abbott Northwestern Hospital — N0n</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/n0n/"/>
+    <id>tag:ransom.privtools.eu,2026-12-28:6f041c35937feee7</id>
+    <updated>2026-12-28T01:27:05Z</updated>
+    <summary>N0n listed Abbott Northwestern Hospital (United States) on its leak site. Sector: Healthcare.</summary>
+    <category term="N0n"/>
+  </entry>
+  <entry>
+    <title>AvMed — N0n</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/n0n/"/>
+    <id>tag:ransom.privtools.eu,2026-12-28:decc3303230ff49a</id>
+    <updated>2026-12-28T01:26:25Z</updated>
+    <summary>N0n listed AvMed (United States) on its leak site. Sector: Healthcare.</summary>
+    <category term="N0n"/>
+  </entry>
+  <entry>
+    <title>Alliant Health Plans — N0n</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/n0n/"/>
+    <id>tag:ransom.privtools.eu,2026-12-28:57df9dece9ff8011</id>
+    <updated>2026-12-28T01:25:47Z</updated>
+    <summary>N0n listed Alliant Health Plans (United States) on its leak site. Sector: Healthcare.</summary>
+    <category term="N0n"/>
+  </entry>
+  <entry>
+    <title>Mercer County Sheriff&#39;s Office — Wasp</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/wasp/"/>
+    <id>tag:ransom.privtools.eu,2026-12-27:dbca2f802cd64650</id>
+    <updated>2026-12-27T21:12:37Z</updated>
+    <summary>Wasp listed Mercer County Sheriff&#39;s Office (United States) on its leak site. Sector: Government &amp; Defense.</summary>
+    <category term="Wasp"/>
+  </entry>
+  <entry>
+    <title>Armac Locação, Logística e Serviços S.A. — Wasp</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/wasp/"/>
+    <id>tag:ransom.privtools.eu,2026-12-27:aaaea17fd0fae79b</id>
+    <updated>2026-12-27T21:12:15Z</updated>
+    <summary>Wasp listed Armac Locação, Logística e Serviços S.A. (Brazil) on its leak site. Sector: Transportation.</summary>
+    <category term="Wasp"/>
+  </entry>
+  <entry>
+    <title>Craig Hospital — Wasp</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/wasp/"/>
+    <id>tag:ransom.privtools.eu,2026-12-27:97219f693dcb3c0c</id>
+    <updated>2026-12-27T21:11:52Z</updated>
+    <summary>Wasp listed Craig Hospital (United States) on its leak site. Sector: Healthcare.</summary>
+    <category term="Wasp"/>
+  </entry>
+  <entry>
+    <title>Spectrum Insurance Group — Wasp</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/wasp/"/>
+    <id>tag:ransom.privtools.eu,2026-12-27:bc9cd5eb20288883</id>
+    <updated>2026-12-27T21:11:29Z</updated>
+    <summary>Wasp listed Spectrum Insurance Group (United States) on its leak site. Sector: Financial Services.</summary>
+    <category term="Wasp"/>
+  </entry>
+  <entry>
+    <title>Care New England Health System — Wasp</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/wasp/"/>
+    <id>tag:ransom.privtools.eu,2026-12-27:95f9809f5ef4c1da</id>
+    <updated>2026-12-27T21:11:06Z</updated>
+    <summary>Wasp listed Care New England Health System (United States) on its leak site. Sector: Healthcare.</summary>
+    <category term="Wasp"/>
+  </entry>
+  <entry>
+    <title>Franklin County Municipal Court Clerk — Wasp</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/wasp/"/>
+    <id>tag:ransom.privtools.eu,2026-12-27:cc0621955489d061</id>
+    <updated>2026-12-27T21:10:43Z</updated>
+    <summary>Wasp listed Franklin County Municipal Court Clerk (United States) on its leak site. Sector: Government &amp; Defense.</summary>
+    <category term="Wasp"/>
+  </entry>
+  <entry>
+    <title>City of Waterloo — Wasp</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/wasp/"/>
+    <id>tag:ransom.privtools.eu,2026-12-27:a2b9a9ee3cfcee46</id>
+    <updated>2026-12-27T21:10:21Z</updated>
+    <summary>Wasp listed City of Waterloo (Canada) on its leak site. Sector: Government &amp; Defense.</summary>
+    <category term="Wasp"/>
+  </entry>
+  <entry>
+    <title>Washoe County — Wasp</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/wasp/"/>
+    <id>tag:ransom.privtools.eu,2026-12-27:0be518a298c98e0a</id>
+    <updated>2026-12-27T21:09:58Z</updated>
+    <summary>Wasp listed Washoe County (United States) on its leak site. Sector: Government &amp; Defense.</summary>
+    <category term="Wasp"/>
+  </entry>
+  <entry>
+    <title>XEFI Grand Lyon SAS — Wasp</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/wasp/"/>
+    <id>tag:ransom.privtools.eu,2026-12-27:1a28005425f9d462</id>
+    <updated>2026-12-27T21:09:36Z</updated>
+    <summary>Wasp listed XEFI Grand Lyon SAS (France) on its leak site. Sector: Professional Services.</summary>
+    <category term="Wasp"/>
+  </entry>
+  <entry>
+    <title>Montgomery County — Wasp</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/wasp/"/>
+    <id>tag:ransom.privtools.eu,2026-12-27:765b47850e98875f</id>
+    <updated>2026-12-27T21:09:01Z</updated>
+    <summary>Wasp listed Montgomery County (United States) on its leak site. Sector: Government &amp; Defense.</summary>
+    <category term="Wasp"/>
+  </entry>
+  <entry>
+    <title>Circle Health Group — Wasp</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/wasp/"/>
+    <id>tag:ransom.privtools.eu,2026-12-27:f6c146f82c59fa4f</id>
+    <updated>2026-12-27T21:08:26Z</updated>
+    <summary>Wasp listed Circle Health Group (United Kingdom) on its leak site. Sector: Healthcare.</summary>
+    <category term="Wasp"/>
+  </entry>
+  <entry>
+    <title>Il Sole 24 Ore — Wasp</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/wasp/"/>
+    <id>tag:ransom.privtools.eu,2026-12-27:5bf14e759367e1ca</id>
+    <updated>2026-12-27T21:07:51Z</updated>
+    <summary>Wasp listed Il Sole 24 Ore (Italy) on its leak site. Sector: Professional Services.</summary>
+    <category term="Wasp"/>
+  </entry>
+  <entry>
+    <title>Tennessee Aquarium — Wasp</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/wasp/"/>
+    <id>tag:ransom.privtools.eu,2026-12-27:c8ac5b15ec3190d7</id>
+    <updated>2026-12-27T21:07:14Z</updated>
+    <summary>Wasp listed Tennessee Aquarium (United States) on its leak site. Sector: Education.</summary>
+    <category term="Wasp"/>
+  </entry>
+  <entry>
+    <title>Workers Compensation Board of Manitoba — Wasp</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/wasp/"/>
+    <id>tag:ransom.privtools.eu,2026-12-27:0a957501479c4fcc</id>
+    <updated>2026-12-27T21:06:37Z</updated>
+    <summary>Wasp listed Workers Compensation Board of Manitoba (Canada) on its leak site. Sector: Government &amp; Defense.</summary>
+    <category term="Wasp"/>
+  </entry>
+  <entry>
+    <title>Planned Parenthood of Indiana and Kentucky — Wasp</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/wasp/"/>
+    <id>tag:ransom.privtools.eu,2026-12-27:10816a3d8540bc85</id>
+    <updated>2026-12-27T21:06:01Z</updated>
+    <summary>Wasp listed Planned Parenthood of Indiana and Kentucky (United States) on its leak site. Sector: Healthcare.</summary>
+    <category term="Wasp"/>
+  </entry>
+  <entry>
+    <title>Ville de Lausanne — Wasp</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/wasp/"/>
+    <id>tag:ransom.privtools.eu,2026-12-27:56a8b3f5be948a89</id>
+    <updated>2026-12-27T21:05:25Z</updated>
+    <summary>Wasp listed Ville de Lausanne (Switzerland) on its leak site. Sector: Government &amp; Defense.</summary>
+    <category term="Wasp"/>
+  </entry>
+  <entry>
+    <title>All K Dental Group of Menifee — Bravox</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/bravox/"/>
+    <id>tag:ransom.privtools.eu,2026-12-27:ff3b4840f91d3ea3</id>
+    <updated>2026-12-27T18:45:00Z</updated>
+    <summary>Bravox listed All K Dental Group of Menifee (United States) on its leak site. Sector: Healthcare.</summary>
+    <category term="Bravox"/>
+  </entry>
+  <entry>
+    <title>Bedford Swan Hotel and Thermal Spa — Rhysida</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/rhysida/"/>
+    <id>tag:ransom.privtools.eu,2026-12-27:ab140746043903e7</id>
+    <updated>2026-12-27T16:13:24Z</updated>
+    <summary>Rhysida listed Bedford Swan Hotel and Thermal Spa (United Kingdom) on its leak site. Sector: Hospitality.</summary>
+    <category term="Rhysida"/>
+  </entry>
+  <entry>
+    <title>DBESL — Emperador</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/emperador/"/>
+    <id>tag:ransom.privtools.eu,2026-12-27:8356687e04bf0ada</id>
+    <updated>2026-12-27T15:21:40Z</updated>
+    <summary>Emperador listed DBESL (Nigeria) on its leak site. Sector: Energy &amp; Utilities.</summary>
+    <category term="Emperador"/>
+  </entry>
   <entry>
     <title>aeonsemi.com — M3rx</title>
     <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/m3rx/"/>
@@ -130,285 +410,5 @@
     <updated>2026-12-27T11:07:21Z</updated>
     <summary>X Corp listed VIZIENT INC (United States) on its leak site. Sector: Healthcare.</summary>
     <category term="X Corp"/>
-  </entry>
-  <entry>
-    <title>TRANSWORLD SYSTEMS — X Corp</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
-    <id>tag:ransom.privtools.eu,2026-12-27:cc787a3c5e4c62f7</id>
-    <updated>2026-12-27T11:07:21Z</updated>
-    <summary>X Corp listed TRANSWORLD SYSTEMS (United States) on its leak site. Sector: Transportation.</summary>
-    <category term="X Corp"/>
-  </entry>
-  <entry>
-    <title>tangramint.com — Memory Hole</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/memory-hole/"/>
-    <id>tag:ransom.privtools.eu,2026-12-27:3eaeec4a9f15826c</id>
-    <updated>2026-12-27T10:58:05Z</updated>
-    <summary>Memory Hole listed tangramint.com (United States) on its leak site. Sector: Professional Services.</summary>
-    <category term="Memory Hole"/>
-  </entry>
-  <entry>
-    <title>agerit.cz — Memory Hole</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/memory-hole/"/>
-    <id>tag:ransom.privtools.eu,2026-12-27:b6424bc6cc36a986</id>
-    <updated>2026-12-27T10:58:03Z</updated>
-    <summary>Memory Hole listed agerit.cz (Czechia) on its leak site. Sector: Technology.</summary>
-    <category term="Memory Hole"/>
-  </entry>
-  <entry>
-    <title>elber.ind.br — Memory Hole</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/memory-hole/"/>
-    <id>tag:ransom.privtools.eu,2026-12-27:d3dcb763a0c05711</id>
-    <updated>2026-12-27T10:57:58Z</updated>
-    <summary>Memory Hole listed elber.ind.br (Brazil) on its leak site. Sector: Manufacturing.</summary>
-    <category term="Memory Hole"/>
-  </entry>
-  <entry>
-    <title>studiogriffanti.it — Memory Hole</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/memory-hole/"/>
-    <id>tag:ransom.privtools.eu,2026-12-27:8bddda5909d09ec0</id>
-    <updated>2026-12-27T10:57:57Z</updated>
-    <summary>Memory Hole listed studiogriffanti.it (Italy) on its leak site. Sector: Professional Services.</summary>
-    <category term="Memory Hole"/>
-  </entry>
-  <entry>
-    <title>Lucinova — Gunra</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/gunra/"/>
-    <id>tag:ransom.privtools.eu,2026-12-27:e03bb7cae26b0a99</id>
-    <updated>2026-12-27T10:57:28Z</updated>
-    <summary>Gunra listed Lucinova (South Korea) on its leak site. Sector: Manufacturing.</summary>
-    <category term="Gunra"/>
-  </entry>
-  <entry>
-    <title>Careernet — Gunra</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/gunra/"/>
-    <id>tag:ransom.privtools.eu,2026-12-27:0157f8d0c85718a6</id>
-    <updated>2026-12-27T10:57:25Z</updated>
-    <summary>Gunra listed Careernet (South Korea) on its leak site. Sector: Professional Services.</summary>
-    <category term="Gunra"/>
-  </entry>
-  <entry>
-    <title>Winnitex — Gunra</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/gunra/"/>
-    <id>tag:ransom.privtools.eu,2026-12-27:149d6153c032249c</id>
-    <updated>2026-12-27T10:57:19Z</updated>
-    <summary>Gunra listed Winnitex (Hong Kong) on its leak site. Sector: Manufacturing.</summary>
-    <category term="Gunra"/>
-  </entry>
-  <entry>
-    <title>Uknowbooks — Gunra</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/gunra/"/>
-    <id>tag:ransom.privtools.eu,2026-12-27:c3a8e7100be3b6c5</id>
-    <updated>2026-12-27T10:57:18Z</updated>
-    <summary>Gunra listed Uknowbooks (South Korea) on its leak site. Sector: Education.</summary>
-    <category term="Gunra"/>
-  </entry>
-  <entry>
-    <title>Teuto Bauelemente GmbH — Gunra</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/gunra/"/>
-    <id>tag:ransom.privtools.eu,2026-12-27:3d1e44b12ac6d009</id>
-    <updated>2026-12-27T10:56:58Z</updated>
-    <summary>Gunra listed Teuto Bauelemente GmbH (Germany) on its leak site. Sector: Manufacturing.</summary>
-    <category term="Gunra"/>
-  </entry>
-  <entry>
-    <title>AMBASSADOR TOURS &amp; TRAVELS — Gunra</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/gunra/"/>
-    <id>tag:ransom.privtools.eu,2026-12-27:44e5cbebad15bfb5</id>
-    <updated>2026-12-27T10:56:58Z</updated>
-    <summary>Gunra listed AMBASSADOR TOURS &amp; TRAVELS (India) on its leak site. Sector: Transportation.</summary>
-    <category term="Gunra"/>
-  </entry>
-  <entry>
-    <title>W&amp;B Technology Ltd. — Gunra</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/gunra/"/>
-    <id>tag:ransom.privtools.eu,2026-12-27:cc93d6cd3e74769e</id>
-    <updated>2026-12-27T10:56:58Z</updated>
-    <summary>Gunra listed W&amp;B Technology Ltd. (Taiwan) on its leak site. Sector: Manufacturing.</summary>
-    <category term="Gunra"/>
-  </entry>
-  <entry>
-    <title>Blokland Coldstores — Gunra</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/gunra/"/>
-    <id>tag:ransom.privtools.eu,2026-12-27:55ae51725919e7e3</id>
-    <updated>2026-12-27T10:56:58Z</updated>
-    <summary>Gunra listed Blokland Coldstores (Netherlands) on its leak site. Sector: Transportation.</summary>
-    <category term="Gunra"/>
-  </entry>
-  <entry>
-    <title>DTN CHIAPAS — Exodus</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/exodus/"/>
-    <id>tag:ransom.privtools.eu,2026-12-27:0ea36492a35d102f</id>
-    <updated>2026-12-27T10:53:43Z</updated>
-    <summary>Exodus listed DTN CHIAPAS (Mexico) on its leak site.</summary>
-    <category term="Exodus"/>
-  </entry>
-  <entry>
-    <title>SIA CCG UNAM — Exodus</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/exodus/"/>
-    <id>tag:ransom.privtools.eu,2026-12-27:d3d88f6a8fb5ea31</id>
-    <updated>2026-12-27T10:53:24Z</updated>
-    <summary>Exodus listed SIA CCG UNAM (Mexico) on its leak site. Sector: Education.</summary>
-    <category term="Exodus"/>
-  </entry>
-  <entry>
-    <title>SIIA UABC — Exodus</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/exodus/"/>
-    <id>tag:ransom.privtools.eu,2026-12-27:ba035eabdf88564d</id>
-    <updated>2026-12-27T10:53:05Z</updated>
-    <summary>Exodus listed SIIA UABC (Mexico) on its leak site. Sector: Education.</summary>
-    <category term="Exodus"/>
-  </entry>
-  <entry>
-    <title>CONSULTADEUDA LANUS GOB ARG — Exodus</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/exodus/"/>
-    <id>tag:ransom.privtools.eu,2026-12-27:166860b608217d8a</id>
-    <updated>2026-12-27T10:52:46Z</updated>
-    <summary>Exodus listed CONSULTADEUDA LANUS GOB ARG (Argentina) on its leak site. Sector: Government &amp; Defense.</summary>
-    <category term="Exodus"/>
-  </entry>
-  <entry>
-    <title>CONCURSOS UFMT BR — Exodus</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/exodus/"/>
-    <id>tag:ransom.privtools.eu,2026-12-27:03b6ceaa5e0082e6</id>
-    <updated>2026-12-27T10:52:25Z</updated>
-    <summary>Exodus listed CONCURSOS UFMT BR (Brazil) on its leak site. Sector: Education.</summary>
-    <category term="Exodus"/>
-  </entry>
-  <entry>
-    <title>CFDI PUEBLA — Exodus</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/exodus/"/>
-    <id>tag:ransom.privtools.eu,2026-12-27:0baa7e506d576998</id>
-    <updated>2026-12-27T10:52:06Z</updated>
-    <summary>Exodus listed CFDI PUEBLA (Mexico) on its leak site. Sector: Government &amp; Defense.</summary>
-    <category term="Exodus"/>
-  </entry>
-  <entry>
-    <title>Tiger Analytics — Mimori</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/mimori/"/>
-    <id>tag:ransom.privtools.eu,2026-12-27:8ffa680302bc644a</id>
-    <updated>2026-12-27T10:50:12Z</updated>
-    <summary>Mimori listed Tiger Analytics (India) on its leak site. Sector: Professional Services.</summary>
-    <category term="Mimori"/>
-  </entry>
-  <entry>
-    <title>Focus Partners — Mimori</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/mimori/"/>
-    <id>tag:ransom.privtools.eu,2026-12-27:00a96dd4979eb129</id>
-    <updated>2026-12-27T10:49:36Z</updated>
-    <summary>Mimori listed Focus Partners (Ireland) on its leak site. Sector: Financial Services.</summary>
-    <category term="Mimori"/>
-  </entry>
-  <entry>
-    <title>Blank Rome — Mimori</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/mimori/"/>
-    <id>tag:ransom.privtools.eu,2026-12-27:b50c69cc05955590</id>
-    <updated>2026-12-27T10:49:00Z</updated>
-    <summary>Mimori listed Blank Rome (United States) on its leak site. Sector: Professional Services.</summary>
-    <category term="Mimori"/>
-  </entry>
-  <entry>
-    <title>GRSM — Mimori</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/mimori/"/>
-    <id>tag:ransom.privtools.eu,2026-12-27:49e1415715a0c1de</id>
-    <updated>2026-12-27T10:48:23Z</updated>
-    <summary>Mimori listed GRSM (United States) on its leak site. Sector: Professional Services.</summary>
-    <category term="Mimori"/>
-  </entry>
-  <entry>
-    <title>Williams Mullen — Mimori</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/mimori/"/>
-    <id>tag:ransom.privtools.eu,2026-12-27:ffb76004697dbe51</id>
-    <updated>2026-12-27T10:47:47Z</updated>
-    <summary>Mimori listed Williams Mullen (United States) on its leak site. Sector: Professional Services.</summary>
-    <category term="Mimori"/>
-  </entry>
-  <entry>
-    <title>Best Best &amp; Krieger LLP — Mimori</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/mimori/"/>
-    <id>tag:ransom.privtools.eu,2026-12-27:35948eeccb5b828e</id>
-    <updated>2026-12-27T10:47:10Z</updated>
-    <summary>Mimori listed Best Best &amp; Krieger LLP (United States) on its leak site. Sector: Professional Services.</summary>
-    <category term="Mimori"/>
-  </entry>
-  <entry>
-    <title>Apex Group — Mimori</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/mimori/"/>
-    <id>tag:ransom.privtools.eu,2026-12-27:695195f30e073ba0</id>
-    <updated>2026-12-27T10:46:34Z</updated>
-    <summary>Mimori listed Apex Group (Bermuda) on its leak site. Sector: Financial Services.</summary>
-    <category term="Mimori"/>
-  </entry>
-  <entry>
-    <title>Steptoe &amp; Johnson — Mimori</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/mimori/"/>
-    <id>tag:ransom.privtools.eu,2026-12-27:e2101f0904081b5c</id>
-    <updated>2026-12-27T10:45:57Z</updated>
-    <summary>Mimori listed Steptoe &amp; Johnson (United States) on its leak site. Sector: Professional Services.</summary>
-    <category term="Mimori"/>
-  </entry>
-  <entry>
-    <title>St Cecelia Interparochial Catholic School — Rhysida</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/rhysida/"/>
-    <id>tag:ransom.privtools.eu,2026-12-27:9bc48293eb797262</id>
-    <updated>2026-12-27T10:41:37Z</updated>
-    <summary>Rhysida listed St Cecelia Interparochial Catholic School (United States) on its leak site. Sector: Education.</summary>
-    <category term="Rhysida"/>
-  </entry>
-  <entry>
-    <title>Dawn Convertec Private Limited — Qilin</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/qilin/"/>
-    <id>tag:ransom.privtools.eu,2026-12-27:06a9ad5da7a512bf</id>
-    <updated>2026-12-27T10:39:08Z</updated>
-    <summary>Qilin listed Dawn Convertec Private Limited (India) on its leak site. Sector: Manufacturing.</summary>
-    <category term="Qilin"/>
-  </entry>
-  <entry>
-    <title>PAL CONSULTING CORPORATE — Qilin</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/qilin/"/>
-    <id>tag:ransom.privtools.eu,2026-12-27:428f03afcdd5a4ae</id>
-    <updated>2026-12-27T10:39:08Z</updated>
-    <summary>Qilin listed PAL CONSULTING CORPORATE (Mexico) on its leak site. Sector: Professional Services.</summary>
-    <category term="Qilin"/>
-  </entry>
-  <entry>
-    <title>Agram Concern — Qilin</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/qilin/"/>
-    <id>tag:ransom.privtools.eu,2026-12-27:9e76a037081abd2a</id>
-    <updated>2026-12-27T10:39:04Z</updated>
-    <summary>Qilin listed Agram Concern (Croatia) on its leak site. Sector: Agriculture and Food Production.</summary>
-    <category term="Qilin"/>
-  </entry>
-  <entry>
-    <title>The Australian Psychological Society — Qilin</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/qilin/"/>
-    <id>tag:ransom.privtools.eu,2026-12-27:fd7d2c89074ce2db</id>
-    <updated>2026-12-27T10:38:57Z</updated>
-    <summary>Qilin listed The Australian Psychological Society (Australia) on its leak site. Sector: Professional Services.</summary>
-    <category term="Qilin"/>
-  </entry>
-  <entry>
-    <title>LyondellBasell — Whitearmor</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/whitearmor/"/>
-    <id>tag:ransom.privtools.eu,2026-12-27:aefdc78e194cbeed</id>
-    <updated>2026-12-27T10:38:37Z</updated>
-    <summary>Whitearmor listed LyondellBasell (Netherlands) on its leak site. Sector: Manufacturing.</summary>
-    <category term="Whitearmor"/>
-  </entry>
-  <entry>
-    <title>Heinrich Klöcker GmbH &amp; Co. KG — Qilin</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/qilin/"/>
-    <id>tag:ransom.privtools.eu,2026-12-27:ef771e755943c39e</id>
-    <updated>2026-12-27T10:35:18Z</updated>
-    <summary>Qilin listed Heinrich Klöcker GmbH &amp; Co. KG (Germany) on its leak site. Sector: Manufacturing.</summary>
-    <category term="Qilin"/>
-  </entry>
-  <entry>
-    <title>Fiba Holding A.Ş. — Qilin</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/qilin/"/>
-    <id>tag:ransom.privtools.eu,2026-12-27:badda99653e42242</id>
-    <updated>2026-12-27T10:34:15Z</updated>
-    <summary>Qilin listed Fiba Holding A.Ş. (Turkey) on its leak site.</summary>
-    <category term="Qilin"/>
   </entry>
 </feed>
