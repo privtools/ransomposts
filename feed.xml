@@ -5,12 +5,84 @@
   <link rel="self" type="application/atom+xml" href="https://ransom.privtools.eu/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
   <id>https://ransom.privtools.eu/</id>
-  <updated>2026-12-28T02:06:37Z</updated>
+  <updated>2026-12-28T16:16:46Z</updated>
   <author>
     <name>privtools</name>
     <uri>https://privtools.eu</uri>
   </author>
   <icon>https://ransom.privtools.eu/img/icon-192.png</icon>
+  <entry>
+    <title>The Rosewood Coroporation — Qilin</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/qilin/"/>
+    <id>tag:ransom.privtools.eu,2026-12-28:cc7e267cf9a7509a</id>
+    <updated>2026-12-28T16:16:46Z</updated>
+    <summary>Qilin listed The Rosewood Coroporation on its leak site.</summary>
+    <category term="Qilin"/>
+  </entry>
+  <entry>
+    <title>Fronius — Wasp</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/wasp/"/>
+    <id>tag:ransom.privtools.eu,2026-12-28:49eb4489748ed1ab</id>
+    <updated>2026-12-28T15:59:41Z</updated>
+    <summary>Wasp listed Fronius (Austria) on its leak site. Sector: Energy &amp; Utilities.</summary>
+    <category term="Wasp"/>
+  </entry>
+  <entry>
+    <title>REMASA — Payload</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/payload/"/>
+    <id>tag:ransom.privtools.eu,2026-12-28:d68afb84a320e4b1</id>
+    <updated>2026-12-28T12:59:27Z</updated>
+    <summary>Payload listed REMASA (Spain) on its leak site. Sector: Manufacturing.</summary>
+    <category term="Payload"/>
+  </entry>
+  <entry>
+    <title>QS Informatica — Payload</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/payload/"/>
+    <id>tag:ransom.privtools.eu,2026-12-28:d8da1c609ba066ff</id>
+    <updated>2026-12-28T11:49:24Z</updated>
+    <summary>Payload listed QS Informatica (Italy) on its leak site. Sector: Technology.</summary>
+    <category term="Payload"/>
+  </entry>
+  <entry>
+    <title>BMB Gesellschaft für Materialprüfung mbH — Payload</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/payload/"/>
+    <id>tag:ransom.privtools.eu,2026-12-28:d474d325584ad563</id>
+    <updated>2026-12-28T11:48:03Z</updated>
+    <summary>Payload listed BMB Gesellschaft für Materialprüfung mbH (Germany) on its leak site. Sector: Manufacturing.</summary>
+    <category term="Payload"/>
+  </entry>
+  <entry>
+    <title>NIPAL — Payload</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/payload/"/>
+    <id>tag:ransom.privtools.eu,2026-12-28:0c9add08e2fa7cad</id>
+    <updated>2026-12-28T11:46:40Z</updated>
+    <summary>Payload listed NIPAL (Italy) on its leak site. Sector: Retail &amp; E-Commerce.</summary>
+    <category term="Payload"/>
+  </entry>
+  <entry>
+    <title>Silbersiepe Immobilien — Payload</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/payload/"/>
+    <id>tag:ransom.privtools.eu,2026-12-28:7a5680b687a76360</id>
+    <updated>2026-12-28T11:45:18Z</updated>
+    <summary>Payload listed Silbersiepe Immobilien (Germany) on its leak site.</summary>
+    <category term="Payload"/>
+  </entry>
+  <entry>
+    <title>Burns &amp; Bynum — Osiris</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/osiris/"/>
+    <id>tag:ransom.privtools.eu,2026-12-28:1c6324efb3b98dbe</id>
+    <updated>2026-12-28T11:43:37Z</updated>
+    <summary>Osiris listed Burns &amp; Bynum (United States) on its leak site. Sector: Professional Services.</summary>
+    <category term="Osiris"/>
+  </entry>
+  <entry>
+    <title>C******* C*********** — Falcon</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/falcon/"/>
+    <id>tag:ransom.privtools.eu,2026-12-28:84ce2314557d1ca9</id>
+    <updated>2026-12-28T10:53:07Z</updated>
+    <summary>Falcon listed C******* C*********** on its leak site.</summary>
+    <category term="Falcon"/>
+  </entry>
   <entry>
     <title>GC Biopharma — Incransom</title>
     <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/incransom/"/>
@@ -338,77 +410,5 @@
     <updated>2026-12-27T11:17:26Z</updated>
     <summary>Ammit listed Ventura Securities Limited (India) on its leak site. Sector: Financial Services.</summary>
     <category term="Ammit"/>
-  </entry>
-  <entry>
-    <title>United Bay Community Credit Union — Nitrogen</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/nitrogen/"/>
-    <id>tag:ransom.privtools.eu,2026-12-27:0901ee80d7a1da3e</id>
-    <updated>2026-12-27T11:08:22Z</updated>
-    <summary>Nitrogen listed United Bay Community Credit Union (United States) on its leak site. Sector: Financial Services.</summary>
-    <category term="Nitrogen"/>
-  </entry>
-  <entry>
-    <title>Urologic Specialists — Nitrogen</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/nitrogen/"/>
-    <id>tag:ransom.privtools.eu,2026-12-27:b24921a2c5ec74d5</id>
-    <updated>2026-12-27T11:08:22Z</updated>
-    <summary>Nitrogen listed Urologic Specialists (United States) on its leak site. Sector: Healthcare.</summary>
-    <category term="Nitrogen"/>
-  </entry>
-  <entry>
-    <title>D&amp;W Fine Pack — Nitrogen</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/nitrogen/"/>
-    <id>tag:ransom.privtools.eu,2026-12-27:bf9a713807802abe</id>
-    <updated>2026-12-27T11:08:22Z</updated>
-    <summary>Nitrogen listed D&amp;W Fine Pack (United States) on its leak site. Sector: Manufacturing.</summary>
-    <category term="Nitrogen"/>
-  </entry>
-  <entry>
-    <title>DICKINSON WRIGHT PLLC — X Corp</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
-    <id>tag:ransom.privtools.eu,2026-12-27:d9aa152e86880e70</id>
-    <updated>2026-12-27T11:07:35Z</updated>
-    <summary>X Corp listed DICKINSON WRIGHT PLLC (United States) on its leak site. Sector: Professional Services.</summary>
-    <category term="X Corp"/>
-  </entry>
-  <entry>
-    <title>NORDSTROM — X Corp</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
-    <id>tag:ransom.privtools.eu,2026-12-27:5e69febc9e0a310f</id>
-    <updated>2026-12-27T11:07:31Z</updated>
-    <summary>X Corp listed NORDSTROM (United States) on its leak site. Sector: Retail &amp; E-Commerce.</summary>
-    <category term="X Corp"/>
-  </entry>
-  <entry>
-    <title>AMERICAN EQUITY — X Corp</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
-    <id>tag:ransom.privtools.eu,2026-12-27:4e008fb64534a77d</id>
-    <updated>2026-12-27T11:07:30Z</updated>
-    <summary>X Corp listed AMERICAN EQUITY (United States) on its leak site. Sector: Financial Services.</summary>
-    <category term="X Corp"/>
-  </entry>
-  <entry>
-    <title>OUTREACH AI — X Corp</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
-    <id>tag:ransom.privtools.eu,2026-12-27:0775e782aa6b9871</id>
-    <updated>2026-12-27T11:07:26Z</updated>
-    <summary>X Corp listed OUTREACH AI on its leak site. Sector: Technology.</summary>
-    <category term="X Corp"/>
-  </entry>
-  <entry>
-    <title>RAYUS — X Corp</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
-    <id>tag:ransom.privtools.eu,2026-12-27:f62409aa5cba42b4</id>
-    <updated>2026-12-27T11:07:25Z</updated>
-    <summary>X Corp listed RAYUS (United States) on its leak site. Sector: Healthcare.</summary>
-    <category term="X Corp"/>
-  </entry>
-  <entry>
-    <title>VIZIENT INC — X Corp</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
-    <id>tag:ransom.privtools.eu,2026-12-27:93ca25ae1879ea67</id>
-    <updated>2026-12-27T11:07:21Z</updated>
-    <summary>X Corp listed VIZIENT INC (United States) on its leak site. Sector: Healthcare.</summary>
-    <category term="X Corp"/>
   </entry>
 </feed>
