@@ -5,12 +5,36 @@
   <link rel="self" type="application/atom+xml" href="https://ransom.privtools.eu/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
   <id>https://ransom.privtools.eu/</id>
-  <updated>2026-12-31T04:05:46Z</updated>
+  <updated>2026-12-31T13:03:16Z</updated>
   <author>
     <name>privtools</name>
     <uri>https://privtools.eu</uri>
   </author>
   <icon>https://ransom.privtools.eu/img/icon-192.png</icon>
+  <entry>
+    <title>WorkWell — Spirals</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/spirals/"/>
+    <id>tag:ransom.privtools.eu,2026-12-31:da34314a8ec35077</id>
+    <updated>2026-12-31T13:03:16Z</updated>
+    <summary>Spirals listed WorkWell on its leak site. Sector: Healthcare.</summary>
+    <category term="Spirals"/>
+  </entry>
+  <entry>
+    <title>profileproducts.com.au — M3rx</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/m3rx/"/>
+    <id>tag:ransom.privtools.eu,2026-12-31:820c592ea0616105</id>
+    <updated>2026-12-31T12:39:01Z</updated>
+    <summary>M3rx listed profileproducts.com.au (Australia) on its leak site. Sector: Retail &amp; E-Commerce.</summary>
+    <category term="M3rx"/>
+  </entry>
+  <entry>
+    <title>tdk.com — BrainCipher</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/braincipher/"/>
+    <id>tag:ransom.privtools.eu,2026-12-31:2708461bb64f5008</id>
+    <updated>2026-12-31T08:21:19Z</updated>
+    <summary>BrainCipher listed tdk.com (Japan) on its leak site. Sector: Manufacturing.</summary>
+    <category term="BrainCipher"/>
+  </entry>
   <entry>
     <title>Mr.Hi Smart+ — Everest</title>
     <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/everest/"/>
@@ -386,29 +410,5 @@
     <updated>2026-12-29T21:21:37Z</updated>
     <summary>Dark Project listed Dorsey Trailer (United States) on its leak site. Sector: Manufacturing.</summary>
     <category term="Dark Project"/>
-  </entry>
-  <entry>
-    <title>Howard McCray — Dark Project</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/dark-project/"/>
-    <id>tag:ransom.privtools.eu,2026-12-29:1b2acde2825b4971</id>
-    <updated>2026-12-29T20:22:31Z</updated>
-    <summary>Dark Project listed Howard McCray (United States) on its leak site. Sector: Manufacturing.</summary>
-    <category term="Dark Project"/>
-  </entry>
-  <entry>
-    <title>Greater Miami Convention &amp; Visitors Bureau — Rhysida</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/rhysida/"/>
-    <id>tag:ransom.privtools.eu,2026-12-29:086744bb66d16c2a</id>
-    <updated>2026-12-29T19:56:31Z</updated>
-    <summary>Rhysida listed Greater Miami Convention &amp; Visitors Bureau (United States) on its leak site. Sector: Hospitality.</summary>
-    <category term="Rhysida"/>
-  </entry>
-  <entry>
-    <title>Vertex — Qilin</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/qilin/"/>
-    <id>tag:ransom.privtools.eu,2026-12-29:80e06e9fdc140def</id>
-    <updated>2026-12-29T19:55:34Z</updated>
-    <summary>Qilin listed Vertex (United States) on its leak site. Sector: Technology.</summary>
-    <category term="Qilin"/>
   </entry>
 </feed>
