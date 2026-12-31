@@ -5,12 +5,124 @@
   <link rel="self" type="application/atom+xml" href="https://ransom.privtools.eu/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
   <id>https://ransom.privtools.eu/</id>
-  <updated>2026-12-30T15:03:25Z</updated>
+  <updated>2026-12-31T04:05:46Z</updated>
   <author>
     <name>privtools</name>
     <uri>https://privtools.eu</uri>
   </author>
   <icon>https://ransom.privtools.eu/img/icon-192.png</icon>
+  <entry>
+    <title>Mr.Hi Smart+ — Everest</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/everest/"/>
+    <id>tag:ransom.privtools.eu,2026-12-31:90d0b41eb5057b30</id>
+    <updated>2026-12-31T04:05:46Z</updated>
+    <summary>Everest listed Mr.Hi Smart+ on its leak site. Sector: Technology.</summary>
+    <category term="Everest"/>
+  </entry>
+  <entry>
+    <title>health and life AG — Everest</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/everest/"/>
+    <id>tag:ransom.privtools.eu,2026-12-31:e01ff738405f57e0</id>
+    <updated>2026-12-31T03:10:59Z</updated>
+    <summary>Everest listed health and life AG (Switzerland) on its leak site. Sector: Healthcare.</summary>
+    <category term="Everest"/>
+  </entry>
+  <entry>
+    <title>Palm Beach County — Wasp</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/wasp/"/>
+    <id>tag:ransom.privtools.eu,2026-12-31:7c8fe3ca11702ba0</id>
+    <updated>2026-12-31T03:02:18Z</updated>
+    <summary>Wasp listed Palm Beach County (United States) on its leak site. Sector: Government &amp; Defense.</summary>
+    <category term="Wasp"/>
+  </entry>
+  <entry>
+    <title>Dieckhoff Textilsysteme — Payload</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/payload/"/>
+    <id>tag:ransom.privtools.eu,2026-12-30:9d82fd835e0b5829</id>
+    <updated>2026-12-30T22:52:19Z</updated>
+    <summary>Payload listed Dieckhoff Textilsysteme (Germany) on its leak site. Sector: Manufacturing.</summary>
+    <category term="Payload"/>
+  </entry>
+  <entry>
+    <title>Süße Schachtel Manufaktur — Payload</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/payload/"/>
+    <id>tag:ransom.privtools.eu,2026-12-30:277bb864e7f4815e</id>
+    <updated>2026-12-30T22:50:38Z</updated>
+    <summary>Payload listed Süße Schachtel Manufaktur (Germany) on its leak site. Sector: Manufacturing.</summary>
+    <category term="Payload"/>
+  </entry>
+  <entry>
+    <title>Openly — CuckLeaks</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
+    <id>tag:ransom.privtools.eu,2026-12-30:b5f83a543baf20ce</id>
+    <updated>2026-12-30T22:31:21Z</updated>
+    <summary>CuckLeaks listed Openly (United States) on its leak site. Sector: Financial Services.</summary>
+    <category term="CuckLeaks"/>
+  </entry>
+  <entry>
+    <title>Sotheby&#39;s — CuckLeaks</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
+    <id>tag:ransom.privtools.eu,2026-12-30:8a21d89a346e7858</id>
+    <updated>2026-12-30T22:31:01Z</updated>
+    <summary>CuckLeaks listed Sotheby&#39;s (United Kingdom) on its leak site. Sector: Retail &amp; E-Commerce.</summary>
+    <category term="CuckLeaks"/>
+  </entry>
+  <entry>
+    <title>arnamarketing.com — BrainCipher</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/braincipher/"/>
+    <id>tag:ransom.privtools.eu,2026-12-30:8d3b9485a234e770</id>
+    <updated>2026-12-30T20:51:20Z</updated>
+    <summary>BrainCipher listed arnamarketing.com (Brazil) on its leak site. Sector: Professional Services.</summary>
+    <category term="BrainCipher"/>
+  </entry>
+  <entry>
+    <title>US Conec — Rhysida</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/rhysida/"/>
+    <id>tag:ransom.privtools.eu,2026-12-30:c02a061895764265</id>
+    <updated>2026-12-30T20:39:46Z</updated>
+    <summary>Rhysida listed US Conec (United States) on its leak site. Sector: Manufacturing.</summary>
+    <category term="Rhysida"/>
+  </entry>
+  <entry>
+    <title>Inner Net — Qilin</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/qilin/"/>
+    <id>tag:ransom.privtools.eu,2026-12-30:60f7e6e5f155a649</id>
+    <updated>2026-12-30T18:24:21Z</updated>
+    <summary>Qilin listed Inner Net (United States) on its leak site. Sector: Technology.</summary>
+    <category term="Qilin"/>
+  </entry>
+  <entry>
+    <title>Berger Logistik — Qilin</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/qilin/"/>
+    <id>tag:ransom.privtools.eu,2026-12-30:f45adfc2ccddb9f4</id>
+    <updated>2026-12-30T18:23:43Z</updated>
+    <summary>Qilin listed Berger Logistik (Germany) on its leak site. Sector: Transportation.</summary>
+    <category term="Qilin"/>
+  </entry>
+  <entry>
+    <title>Amerilodge Group — Qilin</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/qilin/"/>
+    <id>tag:ransom.privtools.eu,2026-12-30:d1d619402f479efe</id>
+    <updated>2026-12-30T18:23:06Z</updated>
+    <summary>Qilin listed Amerilodge Group (United States) on its leak site. Sector: Hospitality.</summary>
+    <category term="Qilin"/>
+  </entry>
+  <entry>
+    <title>National Beverage — Qilin</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/qilin/"/>
+    <id>tag:ransom.privtools.eu,2026-12-30:46e2e1d659da4988</id>
+    <updated>2026-12-30T18:22:27Z</updated>
+    <summary>Qilin listed National Beverage (United States) on its leak site. Sector: Retail &amp; E-Commerce.</summary>
+    <category term="Qilin"/>
+  </entry>
+  <entry>
+    <title>Exodus — Red John</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/red-john/"/>
+    <id>tag:ransom.privtools.eu,2026-12-30:35319db618c87191</id>
+    <updated>2026-12-30T18:07:35Z</updated>
+    <summary>Red John listed Exodus on its leak site. Sector: Technology.</summary>
+    <category term="Red John"/>
+  </entry>
   <entry>
     <title>Waller County Sheriff Office — Rhysida</title>
     <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/rhysida/"/>
@@ -69,7 +181,7 @@
   </entry>
   <entry>
     <title>RJ-007 Redacted — Red John</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/red-john/"/>
     <id>tag:ransom.privtools.eu,2026-12-30:f9ec2722782fecfc</id>
     <updated>2026-12-30T10:03:17Z</updated>
     <summary>Red John listed RJ-007 Redacted on its leak site.</summary>
@@ -77,7 +189,7 @@
   </entry>
   <entry>
     <title>RJ-013 Redacted — Red John</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/red-john/"/>
     <id>tag:ransom.privtools.eu,2026-12-30:6f747878e4f04a74</id>
     <updated>2026-12-30T10:02:44Z</updated>
     <summary>Red John listed RJ-013 Redacted on its leak site. Sector: Professional Services.</summary>
@@ -85,7 +197,7 @@
   </entry>
   <entry>
     <title>RJ-014 Redacted — Red John</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/red-john/"/>
     <id>tag:ransom.privtools.eu,2026-12-30:658a7993ee1ea33d</id>
     <updated>2026-12-30T10:02:12Z</updated>
     <summary>Red John listed RJ-014 Redacted on its leak site. Sector: Financial Services.</summary>
@@ -93,7 +205,7 @@
   </entry>
   <entry>
     <title>RJ-015 Redacted — Red John</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/red-john/"/>
     <id>tag:ransom.privtools.eu,2026-12-30:b7a0adab78912bc7</id>
     <updated>2026-12-30T10:01:39Z</updated>
     <summary>Red John listed RJ-015 Redacted on its leak site. Sector: Financial Services.</summary>
@@ -101,7 +213,7 @@
   </entry>
   <entry>
     <title>Profex — Red John</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/red-john/"/>
     <id>tag:ransom.privtools.eu,2026-12-30:e99bbb52f11f2a2b</id>
     <updated>2026-12-30T10:01:07Z</updated>
     <summary>Red John listed Profex on its leak site. Sector: Healthcare.</summary>
@@ -109,7 +221,7 @@
   </entry>
   <entry>
     <title>Chiesi — Red John</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/red-john/"/>
     <id>tag:ransom.privtools.eu,2026-12-30:7da6eb9b80698406</id>
     <updated>2026-12-30T10:00:32Z</updated>
     <summary>Red John listed Chiesi (Italy) on its leak site. Sector: Healthcare.</summary>
@@ -117,7 +229,7 @@
   </entry>
   <entry>
     <title>AstraZeneca — Red John</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/red-john/"/>
     <id>tag:ransom.privtools.eu,2026-12-30:32addb41487996db</id>
     <updated>2026-12-30T09:59:57Z</updated>
     <summary>Red John listed AstraZeneca (United Kingdom) on its leak site. Sector: Healthcare.</summary>
@@ -125,7 +237,7 @@
   </entry>
   <entry>
     <title>Takeda — Red John</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/red-john/"/>
     <id>tag:ransom.privtools.eu,2026-12-30:a21d7e93862935fd</id>
     <updated>2026-12-30T09:59:23Z</updated>
     <summary>Red John listed Takeda (Japan) on its leak site. Sector: Healthcare.</summary>
@@ -133,7 +245,7 @@
   </entry>
   <entry>
     <title>Sanofi — Red John</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/red-john/"/>
     <id>tag:ransom.privtools.eu,2026-12-30:eae46bbd659d2538</id>
     <updated>2026-12-30T09:58:48Z</updated>
     <summary>Red John listed Sanofi (France) on its leak site. Sector: Healthcare.</summary>
@@ -298,117 +410,5 @@
     <updated>2026-12-29T19:55:34Z</updated>
     <summary>Qilin listed Vertex (United States) on its leak site. Sector: Technology.</summary>
     <category term="Qilin"/>
-  </entry>
-  <entry>
-    <title>Company #11 — OBSOFT</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/obsoft/"/>
-    <id>tag:ransom.privtools.eu,2026-12-29:f15b2a47e753bc79</id>
-    <updated>2026-12-29T19:23:49Z</updated>
-    <summary>OBSOFT listed Company #11 (United States) on its leak site. Sector: Healthcare.</summary>
-    <category term="OBSOFT"/>
-  </entry>
-  <entry>
-    <title>KENSTONE — Qilin</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/qilin/"/>
-    <id>tag:ransom.privtools.eu,2026-12-29:b0160ffba75510d1</id>
-    <updated>2026-12-29T18:27:48Z</updated>
-    <summary>Qilin listed KENSTONE (Taiwan) on its leak site.</summary>
-    <category term="Qilin"/>
-  </entry>
-  <entry>
-    <title>Quinault Indian Nation — Rhysida</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/rhysida/"/>
-    <id>tag:ransom.privtools.eu,2026-12-29:02c3bf2236d8589a</id>
-    <updated>2026-12-29T17:27:49Z</updated>
-    <summary>Rhysida listed Quinault Indian Nation (United States) on its leak site. Sector: Government &amp; Defense.</summary>
-    <category term="Rhysida"/>
-  </entry>
-  <entry>
-    <title>PLOMBIER.IN — Alduin</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/alduin/"/>
-    <id>tag:ransom.privtools.eu,2026-12-29:f45e377e2549dbbf</id>
-    <updated>2026-12-29T16:50:17Z</updated>
-    <summary>Alduin listed PLOMBIER.IN (France) on its leak site. Sector: Professional Services.</summary>
-    <category term="Alduin"/>
-  </entry>
-  <entry>
-    <title>Pinewood Inc — Booba Project</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/booba-project/"/>
-    <id>tag:ransom.privtools.eu,2026-12-29:edf82162e7502062</id>
-    <updated>2026-12-29T15:51:13Z</updated>
-    <summary>Booba Project listed Pinewood Inc (United States) on its leak site.</summary>
-    <category term="Booba Project"/>
-  </entry>
-  <entry>
-    <title>Dalian BJB Infotech Co — Shiba</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/shiba/"/>
-    <id>tag:ransom.privtools.eu,2026-12-29:c1b072beebda43f4</id>
-    <updated>2026-12-29T15:30:49Z</updated>
-    <summary>Shiba listed Dalian BJB Infotech Co (China) on its leak site. Sector: Professional Services.</summary>
-    <category term="Shiba"/>
-  </entry>
-  <entry>
-    <title>Montview Boulevard Presbyterian Church — Booba Project</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/booba-project/"/>
-    <id>tag:ransom.privtools.eu,2026-12-29:48d3b0e57b25fa0a</id>
-    <updated>2026-12-29T15:22:20Z</updated>
-    <summary>Booba Project listed Montview Boulevard Presbyterian Church (United States) on its leak site.</summary>
-    <category term="Booba Project"/>
-  </entry>
-  <entry>
-    <title>Greenwich House — Booba Project</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/booba-project/"/>
-    <id>tag:ransom.privtools.eu,2026-12-29:aad0efd65c2fd184</id>
-    <updated>2026-12-29T15:21:59Z</updated>
-    <summary>Booba Project listed Greenwich House (United States) on its leak site.</summary>
-    <category term="Booba Project"/>
-  </entry>
-  <entry>
-    <title>Southwest Water Authority — Booba Project</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/booba-project/"/>
-    <id>tag:ransom.privtools.eu,2026-12-29:07155ad649cbf548</id>
-    <updated>2026-12-29T15:21:39Z</updated>
-    <summary>Booba Project listed Southwest Water Authority (United States) on its leak site. Sector: Energy &amp; Utilities.</summary>
-    <category term="Booba Project"/>
-  </entry>
-  <entry>
-    <title>Galax Police Dept — Booba Project</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/booba-project/"/>
-    <id>tag:ransom.privtools.eu,2026-12-29:8ba866bc0f4a3b1e</id>
-    <updated>2026-12-29T15:21:18Z</updated>
-    <summary>Booba Project listed Galax Police Dept (United States) on its leak site. Sector: Government &amp; Defense.</summary>
-    <category term="Booba Project"/>
-  </entry>
-  <entry>
-    <title>ELECTRONIC PROCESSING SERVICES LLC — Booba Project</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/booba-project/"/>
-    <id>tag:ransom.privtools.eu,2026-12-29:bf3c932fbbd06605</id>
-    <updated>2026-12-29T15:20:57Z</updated>
-    <summary>Booba Project listed ELECTRONIC PROCESSING SERVICES LLC (United States) on its leak site. Sector: Financial Services.</summary>
-    <category term="Booba Project"/>
-  </entry>
-  <entry>
-    <title>Apunto Reformas — Thegentlemen</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/thegentlemen/"/>
-    <id>tag:ransom.privtools.eu,2026-12-29:58b8bccf25ecc81b</id>
-    <updated>2026-12-29T15:08:12Z</updated>
-    <summary>Thegentlemen listed Apunto Reformas (Spain) on its leak site.</summary>
-    <category term="Thegentlemen"/>
-  </entry>
-  <entry>
-    <title>AGB Ingeniería — Thegentlemen</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/thegentlemen/"/>
-    <id>tag:ransom.privtools.eu,2026-12-29:d64a0aa039fa1b97</id>
-    <updated>2026-12-29T15:07:52Z</updated>
-    <summary>Thegentlemen listed AGB Ingeniería (Spain) on its leak site. Sector: Professional Services.</summary>
-    <category term="Thegentlemen"/>
-  </entry>
-  <entry>
-    <title>Teadit North America — Thegentlemen</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/thegentlemen/"/>
-    <id>tag:ransom.privtools.eu,2026-12-29:80195b1bd2bec81e</id>
-    <updated>2026-12-29T15:07:31Z</updated>
-    <summary>Thegentlemen listed Teadit North America (United States) on its leak site. Sector: Manufacturing.</summary>
-    <category term="Thegentlemen"/>
   </entry>
 </feed>
