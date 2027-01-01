@@ -5,12 +5,108 @@
   <link rel="self" type="application/atom+xml" href="https://ransom.privtools.eu/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
   <id>https://ransom.privtools.eu/</id>
-  <updated>2026-12-31T13:03:16Z</updated>
+  <updated>2027-01-01T04:39:12Z</updated>
   <author>
     <name>privtools</name>
     <uri>https://privtools.eu</uri>
   </author>
   <icon>https://ransom.privtools.eu/img/icon-192.png</icon>
+  <entry>
+    <title>Carrington Colleges Group — Osiris</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/osiris/"/>
+    <id>tag:ransom.privtools.eu,2027-01-01:18acbd46e2613677</id>
+    <updated>2027-01-01T04:39:12Z</updated>
+    <summary>Osiris listed Carrington Colleges Group (United States) on its leak site. Sector: Education.</summary>
+    <category term="Osiris"/>
+  </entry>
+  <entry>
+    <title>Yingli Green Energy Spain, S.L.U — Osiris</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/osiris/"/>
+    <id>tag:ransom.privtools.eu,2027-01-01:304ee908baf02fa7</id>
+    <updated>2027-01-01T03:10:10Z</updated>
+    <summary>Osiris listed Yingli Green Energy Spain, S.L.U (Spain) on its leak site. Sector: Energy &amp; Utilities.</summary>
+    <category term="Osiris"/>
+  </entry>
+  <entry>
+    <title>Carter Ledyard &amp; Milburn — Paradox</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
+    <id>tag:ransom.privtools.eu,2027-01-01:cba481d1586388f7</id>
+    <updated>2027-01-01T01:28:51Z</updated>
+    <summary>Paradox listed Carter Ledyard &amp; Milburn (United States) on its leak site. Sector: Professional Services.</summary>
+    <category term="Paradox"/>
+  </entry>
+  <entry>
+    <title>ShopWeDo — Blackledger</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
+    <id>tag:ransom.privtools.eu,2027-01-01:82a87432cc54909f</id>
+    <updated>2027-01-01T00:55:44Z</updated>
+    <summary>Blackledger listed ShopWeDo (Belgium) on its leak site. Sector: Retail &amp; E-Commerce.</summary>
+    <category term="Blackledger"/>
+  </entry>
+  <entry>
+    <title>Rogers — Blackledger</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
+    <id>tag:ransom.privtools.eu,2027-01-01:a51503ead32e57ab</id>
+    <updated>2027-01-01T00:55:12Z</updated>
+    <summary>Blackledger listed Rogers (Canada) on its leak site. Sector: Technology.</summary>
+    <category term="Blackledger"/>
+  </entry>
+  <entry>
+    <title>CEVA Logistics — Blackledger</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
+    <id>tag:ransom.privtools.eu,2027-01-01:69602db87e0fbd31</id>
+    <updated>2027-01-01T00:54:23Z</updated>
+    <summary>Blackledger listed CEVA Logistics (France) on its leak site. Sector: Transportation.</summary>
+    <category term="Blackledger"/>
+  </entry>
+  <entry>
+    <title>Dachser — Blackledger</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
+    <id>tag:ransom.privtools.eu,2027-01-01:a5c436bbc592311d</id>
+    <updated>2027-01-01T00:53:51Z</updated>
+    <summary>Blackledger listed Dachser (Germany) on its leak site. Sector: Transportation.</summary>
+    <category term="Blackledger"/>
+  </entry>
+  <entry>
+    <title>EasyShip — Blackledger</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
+    <id>tag:ransom.privtools.eu,2027-01-01:0fe6c20c5f996dbe</id>
+    <updated>2027-01-01T00:53:18Z</updated>
+    <summary>Blackledger listed EasyShip (United States) on its leak site. Sector: Transportation.</summary>
+    <category term="Blackledger"/>
+  </entry>
+  <entry>
+    <title>Volvo Car Retail Solutions (TACDIS) — Wasp</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/wasp/"/>
+    <id>tag:ransom.privtools.eu,2027-01-01:d9c08481e3caa894</id>
+    <updated>2027-01-01T00:31:36Z</updated>
+    <summary>Wasp listed Volvo Car Retail Solutions (TACDIS) (Sweden) on its leak site. Sector: Transportation.</summary>
+    <category term="Wasp"/>
+  </entry>
+  <entry>
+    <title>Cabrini Health — Wasp</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/wasp/"/>
+    <id>tag:ransom.privtools.eu,2027-01-01:7615addd7677ff6e</id>
+    <updated>2027-01-01T00:31:02Z</updated>
+    <summary>Wasp listed Cabrini Health (Australia) on its leak site. Sector: Healthcare.</summary>
+    <category term="Wasp"/>
+  </entry>
+  <entry>
+    <title>freshedgefood — Iah6477</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/iah6477/"/>
+    <id>tag:ransom.privtools.eu,2026-12-31:3bbab698541fa768</id>
+    <updated>2026-12-31T20:57:26Z</updated>
+    <summary>Iah6477 listed freshedgefood (United States) on its leak site. Sector: Agriculture and Food Production.</summary>
+    <category term="Iah6477"/>
+  </entry>
+  <entry>
+    <title>medsimple.com — Kodot</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
+    <id>tag:ransom.privtools.eu,2026-12-31:171769a16d332e27</id>
+    <updated>2026-12-31T16:53:41Z</updated>
+    <summary>Kodot listed medsimple.com (Brazil) on its leak site. Sector: Education.</summary>
+    <category term="Kodot"/>
+  </entry>
   <entry>
     <title>WorkWell — Spirals</title>
     <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/spirals/"/>
@@ -314,101 +410,5 @@
     <updated>2026-12-30T02:45:58Z</updated>
     <summary>Sub-Rosa listed S___ L__ on its leak site.</summary>
     <category term="Sub-Rosa"/>
-  </entry>
-  <entry>
-    <title>Blue Cross Blue Shield of Arizona — N0n</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/n0n/"/>
-    <id>tag:ransom.privtools.eu,2026-12-30:ed8e413db09920d6</id>
-    <updated>2026-12-30T00:25:51Z</updated>
-    <summary>N0n listed Blue Cross Blue Shield of Arizona (United States) on its leak site. Sector: Healthcare.</summary>
-    <category term="N0n"/>
-  </entry>
-  <entry>
-    <title>Blue Cross and Blue Shield of Texas — N0n</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/n0n/"/>
-    <id>tag:ransom.privtools.eu,2026-12-30:bae195f80cb119e7</id>
-    <updated>2026-12-30T00:25:11Z</updated>
-    <summary>N0n listed Blue Cross and Blue Shield of Texas (United States) on its leak site. Sector: Healthcare.</summary>
-    <category term="N0n"/>
-  </entry>
-  <entry>
-    <title>Blue Cross Blue Shield of Oklahoma — N0n</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/n0n/"/>
-    <id>tag:ransom.privtools.eu,2026-12-30:ff7ffe5910b453d7</id>
-    <updated>2026-12-30T00:24:36Z</updated>
-    <summary>N0n listed Blue Cross Blue Shield of Oklahoma (United States) on its leak site. Sector: Healthcare.</summary>
-    <category term="N0n"/>
-  </entry>
-  <entry>
-    <title>Blue Cross and Blue Shield of Montana — N0n</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/n0n/"/>
-    <id>tag:ransom.privtools.eu,2026-12-30:700c4c8c8a8043b5</id>
-    <updated>2026-12-30T00:24:00Z</updated>
-    <summary>N0n listed Blue Cross and Blue Shield of Montana (United States) on its leak site. Sector: Healthcare.</summary>
-    <category term="N0n"/>
-  </entry>
-  <entry>
-    <title>Fujifilm — Climax Inc</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/climax-inc/"/>
-    <id>tag:ransom.privtools.eu,2026-12-30:48fd24536482cc52</id>
-    <updated>2026-12-30T00:21:50Z</updated>
-    <summary>Climax Inc listed Fujifilm (Japan) on its leak site. Sector: Manufacturing.</summary>
-    <category term="Climax Inc"/>
-  </entry>
-  <entry>
-    <title>studiodechiara.eu — Lockbit5</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/lockbit5/"/>
-    <id>tag:ransom.privtools.eu,2026-12-29:4f06600935be2387</id>
-    <updated>2026-12-29T23:52:02Z</updated>
-    <summary>Lockbit5 listed studiodechiara.eu (Italy) on its leak site. Sector: Professional Services.</summary>
-    <category term="Lockbit5"/>
-  </entry>
-  <entry>
-    <title>Co-op Kyushu — Wasp</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/wasp/"/>
-    <id>tag:ransom.privtools.eu,2026-12-29:c34c5dc7f0506158</id>
-    <updated>2026-12-29T23:29:36Z</updated>
-    <summary>Wasp listed Co-op Kyushu (Japan) on its leak site. Sector: Retail &amp; E-Commerce.</summary>
-    <category term="Wasp"/>
-  </entry>
-  <entry>
-    <title>mccabes.com — 2027 Dataleaks</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/2027-dataleaks/"/>
-    <id>tag:ransom.privtools.eu,2026-12-29:149d9361743acf28</id>
-    <updated>2026-12-29T23:20:58Z</updated>
-    <summary>2027 Dataleaks listed mccabes.com (United States) on its leak site. Sector: Retail &amp; E-Commerce.</summary>
-    <category term="2027 Dataleaks"/>
-  </entry>
-  <entry>
-    <title>gpdgroup.com — 2027 Dataleaks</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/2027-dataleaks/"/>
-    <id>tag:ransom.privtools.eu,2026-12-29:6d91dfb7a6d94366</id>
-    <updated>2026-12-29T23:20:22Z</updated>
-    <summary>2027 Dataleaks listed gpdgroup.com (United States) on its leak site. Sector: Professional Services.</summary>
-    <category term="2027 Dataleaks"/>
-  </entry>
-  <entry>
-    <title>blendresorts.com — M3rx</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/m3rx/"/>
-    <id>tag:ransom.privtools.eu,2026-12-29:ea7b1305c2697191</id>
-    <updated>2026-12-29T22:05:54Z</updated>
-    <summary>M3rx listed blendresorts.com (Egypt) on its leak site. Sector: Hospitality.</summary>
-    <category term="M3rx"/>
-  </entry>
-  <entry>
-    <title>Oliva &amp; Associates CPAs — Insomnia</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/insomnia/"/>
-    <id>tag:ransom.privtools.eu,2026-12-29:54ca8fdae35b8b96</id>
-    <updated>2026-12-29T22:04:10Z</updated>
-    <summary>Insomnia listed Oliva &amp; Associates CPAs (United States) on its leak site. Sector: Professional Services.</summary>
-    <category term="Insomnia"/>
-  </entry>
-  <entry>
-    <title>Dorsey Trailer — Dark Project</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/dark-project/"/>
-    <id>tag:ransom.privtools.eu,2026-12-29:4e0bcdd85fc7c84b</id>
-    <updated>2026-12-29T21:21:37Z</updated>
-    <summary>Dark Project listed Dorsey Trailer (United States) on its leak site. Sector: Manufacturing.</summary>
-    <category term="Dark Project"/>
   </entry>
 </feed>
