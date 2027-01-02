@@ -5,12 +5,92 @@
   <link rel="self" type="application/atom+xml" href="https://ransom.privtools.eu/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
   <id>https://ransom.privtools.eu/</id>
-  <updated>2027-01-01T04:39:12Z</updated>
+  <updated>2027-01-01T15:30:56Z</updated>
   <author>
     <name>privtools</name>
     <uri>https://privtools.eu</uri>
   </author>
   <icon>https://ransom.privtools.eu/img/icon-192.png</icon>
+  <entry>
+    <title>T** — Paradox</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
+    <id>tag:ransom.privtools.eu,2027-01-01:345f8f02ebe752d8</id>
+    <updated>2027-01-01T15:30:56Z</updated>
+    <summary>Paradox listed T** on its leak site.</summary>
+    <category term="Paradox"/>
+  </entry>
+  <entry>
+    <title>Rishabh Instruments Pvt — Eclipse</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/eclipse/"/>
+    <id>tag:ransom.privtools.eu,2027-01-01:a86f958903a7aac1</id>
+    <updated>2027-01-01T12:23:02Z</updated>
+    <summary>Eclipse listed Rishabh Instruments Pvt (India) on its leak site. Sector: Manufacturing.</summary>
+    <category term="Eclipse"/>
+  </entry>
+  <entry>
+    <title>YTI — Eclipse</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/eclipse/"/>
+    <id>tag:ransom.privtools.eu,2027-01-01:c4ba34a28df3a42e</id>
+    <updated>2027-01-01T12:22:29Z</updated>
+    <summary>Eclipse listed YTI (United States) on its leak site. Sector: Transportation.</summary>
+    <category term="Eclipse"/>
+  </entry>
+  <entry>
+    <title>T*** — Paradox</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
+    <id>tag:ransom.privtools.eu,2027-01-01:6822d555c4d2a985</id>
+    <updated>2027-01-01T10:56:49Z</updated>
+    <summary>Paradox listed T*** on its leak site.</summary>
+    <category term="Paradox"/>
+  </entry>
+  <entry>
+    <title>Klinikk Hausken — Whitearmor</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/whitearmor/"/>
+    <id>tag:ransom.privtools.eu,2027-01-01:c89bb7292872218c</id>
+    <updated>2027-01-01T10:47:46Z</updated>
+    <summary>Whitearmor listed Klinikk Hausken (Norway) on its leak site. Sector: Healthcare.</summary>
+    <category term="Whitearmor"/>
+  </entry>
+  <entry>
+    <title>Thrustmaster — Whitearmor</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/whitearmor/"/>
+    <id>tag:ransom.privtools.eu,2027-01-01:b34a7c725801fd9e</id>
+    <updated>2027-01-01T10:47:26Z</updated>
+    <summary>Whitearmor listed Thrustmaster (United States) on its leak site. Sector: Technology.</summary>
+    <category term="Whitearmor"/>
+  </entry>
+  <entry>
+    <title>Lockton — Whitearmor</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/whitearmor/"/>
+    <id>tag:ransom.privtools.eu,2027-01-01:2623179e22c814d0</id>
+    <updated>2027-01-01T10:47:07Z</updated>
+    <summary>Whitearmor listed Lockton (United States) on its leak site. Sector: Financial Services.</summary>
+    <category term="Whitearmor"/>
+  </entry>
+  <entry>
+    <title>Stryker — Whitearmor</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/whitearmor/"/>
+    <id>tag:ransom.privtools.eu,2027-01-01:d40842256e386024</id>
+    <updated>2027-01-01T10:46:47Z</updated>
+    <summary>Whitearmor listed Stryker (United States) on its leak site. Sector: Healthcare.</summary>
+    <category term="Whitearmor"/>
+  </entry>
+  <entry>
+    <title>DFD Russell Medical — Incransom</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/incransom/"/>
+    <id>tag:ransom.privtools.eu,2027-01-01:5059e2c1ad887671</id>
+    <updated>2027-01-01T09:31:16Z</updated>
+    <summary>Incransom listed DFD Russell Medical (United States) on its leak site. Sector: Healthcare.</summary>
+    <category term="Incransom"/>
+  </entry>
+  <entry>
+    <title>API Healthcare (Symplr) — Wasp</title>
+    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/wasp/"/>
+    <id>tag:ransom.privtools.eu,2027-01-01:18bfd520de93c5c8</id>
+    <updated>2027-01-01T09:20:57Z</updated>
+    <summary>Wasp listed API Healthcare (Symplr) (United States) on its leak site. Sector: Healthcare.</summary>
+    <category term="Wasp"/>
+  </entry>
   <entry>
     <title>Carrington Colleges Group — Osiris</title>
     <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/osiris/"/>
@@ -330,85 +410,5 @@
     <updated>2026-12-30T10:01:39Z</updated>
     <summary>Red John listed RJ-015 Redacted on its leak site. Sector: Financial Services.</summary>
     <category term="Red John"/>
-  </entry>
-  <entry>
-    <title>Profex — Red John</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/red-john/"/>
-    <id>tag:ransom.privtools.eu,2026-12-30:e99bbb52f11f2a2b</id>
-    <updated>2026-12-30T10:01:07Z</updated>
-    <summary>Red John listed Profex on its leak site. Sector: Healthcare.</summary>
-    <category term="Red John"/>
-  </entry>
-  <entry>
-    <title>Chiesi — Red John</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/red-john/"/>
-    <id>tag:ransom.privtools.eu,2026-12-30:7da6eb9b80698406</id>
-    <updated>2026-12-30T10:00:32Z</updated>
-    <summary>Red John listed Chiesi (Italy) on its leak site. Sector: Healthcare.</summary>
-    <category term="Red John"/>
-  </entry>
-  <entry>
-    <title>AstraZeneca — Red John</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/red-john/"/>
-    <id>tag:ransom.privtools.eu,2026-12-30:32addb41487996db</id>
-    <updated>2026-12-30T09:59:57Z</updated>
-    <summary>Red John listed AstraZeneca (United Kingdom) on its leak site. Sector: Healthcare.</summary>
-    <category term="Red John"/>
-  </entry>
-  <entry>
-    <title>Takeda — Red John</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/red-john/"/>
-    <id>tag:ransom.privtools.eu,2026-12-30:a21d7e93862935fd</id>
-    <updated>2026-12-30T09:59:23Z</updated>
-    <summary>Red John listed Takeda (Japan) on its leak site. Sector: Healthcare.</summary>
-    <category term="Red John"/>
-  </entry>
-  <entry>
-    <title>Sanofi — Red John</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/red-john/"/>
-    <id>tag:ransom.privtools.eu,2026-12-30:eae46bbd659d2538</id>
-    <updated>2026-12-30T09:58:48Z</updated>
-    <summary>Red John listed Sanofi (France) on its leak site. Sector: Healthcare.</summary>
-    <category term="Red John"/>
-  </entry>
-  <entry>
-    <title>MIBA College — Nothing</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
-    <id>tag:ransom.privtools.eu,2026-12-30:4be385087a7c991b</id>
-    <updated>2026-12-30T09:38:03Z</updated>
-    <summary>Nothing listed MIBA College (Myanmar) on its leak site. Sector: Education.</summary>
-    <category term="Nothing"/>
-  </entry>
-  <entry>
-    <title>Softok2 — Exodus</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/exodus/"/>
-    <id>tag:ransom.privtools.eu,2026-12-30:25ba71e2df43bcf7</id>
-    <updated>2026-12-30T07:53:04Z</updated>
-    <summary>Exodus listed Softok2 (Mexico) on its leak site. Sector: Technology.</summary>
-    <category term="Exodus"/>
-  </entry>
-  <entry>
-    <title>CommonSpirit — OBSOFT</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/obsoft/"/>
-    <id>tag:ransom.privtools.eu,2026-12-30:bbe57546f0e8abfe</id>
-    <updated>2026-12-30T05:24:19Z</updated>
-    <summary>OBSOFT listed CommonSpirit (United States) on its leak site. Sector: Healthcare.</summary>
-    <category term="OBSOFT"/>
-  </entry>
-  <entry>
-    <title>Blue Cross and Blue Shield of Illinois — N0n</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/group/n0n/"/>
-    <id>tag:ransom.privtools.eu,2026-12-30:35d4ce99f5d5db5f</id>
-    <updated>2026-12-30T03:25:55Z</updated>
-    <summary>N0n listed Blue Cross and Blue Shield of Illinois (United States) on its leak site. Sector: Healthcare.</summary>
-    <category term="N0n"/>
-  </entry>
-  <entry>
-    <title>S___ L__ — Sub-Rosa</title>
-    <link rel="alternate" type="text/html" href="https://ransom.privtools.eu/"/>
-    <id>tag:ransom.privtools.eu,2026-12-30:a43092e700ad8316</id>
-    <updated>2026-12-30T02:45:58Z</updated>
-    <summary>Sub-Rosa listed S___ L__ on its leak site.</summary>
-    <category term="Sub-Rosa"/>
   </entry>
 </feed>
